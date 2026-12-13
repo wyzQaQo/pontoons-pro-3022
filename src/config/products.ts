@@ -1,3 +1,20 @@
+/* ── Optional SEO / editorial content on a category page ── */
+
+export interface CategoryTable {
+  caption?: string
+  rows: { label: string; value: string }[]
+}
+
+export interface CategoryContentBlock {
+  id: string
+  heading: string
+  intro?: string
+  paragraphs?: string[]
+  bullets?: string[]
+  table?: CategoryTable
+  note?: string
+}
+
 export interface ProductCategory {
   id: string
   name: string
@@ -5,6 +22,16 @@ export interface ProductCategory {
   description: string
   icon: string
   image: string
+  /** SEO title override; falls back to `name` when absent */
+  seoTitle?: string
+  /** SEO H1 override; falls back to `name` when absent */
+  seoH1?: string
+  /** Meta description override; falls back to `description` when absent */
+  seoDescription?: string
+  seoKeywords?: string[]
+  /** Long-form editorial sections rendered between the hero and the product grid */
+  contentSections?: CategoryContentBlock[]
+  faqs?: { question: string; answer: string }[]
 }
 
 export interface Product {
@@ -35,6 +62,122 @@ export const productCategories: ProductCategory[] = [
       "Premium HDPE modular floating dock systems for marinas, yacht clubs, residential waterfronts, and water sports facilities. Quick assembly, superior stability, 15+ year lifespan in tropical marine environments.",
     icon: "Anchor",
     image: "/images/categories/floating-docks.jpg",
+    seoTitle: "Modular Floating Docks & Pontoon Cube Systems",
+    seoDescription:
+      "Modular floating dock systems and HDPE pontoon cubes for marinas, residential waterfronts, and water sports. Anchor weight guidance, bottom-type selection, torque limits, and wave-height envelopes.",
+    seoKeywords: [
+      "modular floating dock",
+      "floating dock cubes",
+      "HDPE pontoon cubes",
+      "floating dock systems",
+      "pontoon cube dock",
+    ],
+    contentSections: [
+      {
+        id: "systems",
+        heading: "Modular Floating Dock Systems",
+        intro:
+          "A modular floating dock is assembled from interlocking HDPE pontoon cubes, so you can build a berth, swim platform, or walkway to your exact footprint without a fixed foundation. Because the whole structure floats, it tracks changing water levels automatically and needs no shore excavation.",
+        paragraphs: [
+          "The core unit is a blow-molded HDPE cube (50 x 50 x 40 cm in the PontoonPro PP-5050 line) that clips to its neighbours with galvanized pins at each corner. HDPE does not absorb water, so a sealed cube keeps its buoyancy for the life of the dock and is unaffected by freeze-thaw.",
+          "This is why modular docks are used for yacht marinas, residential waterfronts, jet-ski and PWC drive-on docks, swim platforms, and temporary event stages. Layouts can be re-arranged later — add a finger pier, widen a walkway, or remove a section — without rebuilding the foundation.",
+        ],
+        note: "Buoyancy and safety-factor figures on this page are manufacturer-published ratings for PontoonPro cubes; they are not independent engineering test results.",
+      },
+      {
+        id: "anchoring",
+        heading: "How to Anchor a Modular Floating Dock",
+        intro:
+          "Anchoring is the part of a floating dock that fails most often, and the failure is usually under-sizing the anchors. The table below is a practical weight guide for residential and light-commercial docks.",
+        table: {
+          caption: "Anchor weight and chain sizing for a typical residential floating dock.",
+          rows: [
+            { label: "Corner anchor, effective weight", value: "≥ 600 lb per corner" },
+            { label: "Side anchor", value: "450 lb each" },
+            { label: "Concrete block", value: "1,200 lb (lowered into position before the dock is floated over it)" },
+            { label: "Anchor spacing", value: "24–30 ft between anchor points" },
+            { label: "Chain length", value: "1.5–2× maximum water depth" },
+            { label: "Example — 8 ft water depth", value: "use 12–16 ft of chain" },
+            { label: "Chain slack", value: "1–2 ft of slack to absorb surge" },
+            { label: "Preferred pattern", value: "X-shaped cross-chaining between opposing corners" },
+          ],
+        },
+        note: "Values are sizing guidance for residential docks and should be re-checked for exposed, current-swept, or very large commercial sites.",
+      },
+      {
+        id: "bottom-type",
+        heading: "Choosing Anchors by Bottom Type",
+        intro: "The right anchor depends more on the bottom than on the dock. Match the anchor to the sediment.",
+        table: {
+          rows: [
+            { label: "Soft mud or silt", value: "Mushroom anchor, which sets by suction" },
+            { label: "Sand or gravel", value: "Concrete block or helical (screw) anchor" },
+            { label: "Rock or hard bottom", value: "Heavy concrete block or a purpose-made rock anchor" },
+          ],
+        },
+        note: "Bottom-type guidance is based on anchor manufacturers' published selection charts.",
+      },
+      {
+        id: "torque",
+        heading: "Installation Torque — Don't Over-Tighten",
+        paragraphs: [
+          "A common install mistake is to tighten the corner bolts until they stop. On a floating dock, over-tightening can distort the interlocking lugs and start hairline cracks in the HDPE.",
+          "Mod-U-Dock's assembly guidance is to tighten bolts “just snugly”. EZ Dock's manual states the nut must not be over-tightened and specifies a 15 ft-lb torque limit (manufacturer-published).",
+        ],
+        note: "Torque values are as published by each manufacturer; always confirm against the manual for the specific dock you are installing.",
+      },
+      {
+        id: "wave-height",
+        heading: "Wave Height Limits",
+        intro:
+          "Every modular dock has a wave-height envelope, and it is a warranty and recommendation threshold, not an independent engineering test.",
+        paragraphs: [
+          "Several systems (including EZ Dock) cite a 3 ft / 0.9 m significant-wave limit for use with railings and handrails. Cube Docks' FAQ states its systems are designed for wave heights under 3 ft. Above the recommended envelope, expect green water over the deck and higher loads on pins and anchors.",
+          "For hurricane or cyclone regions, no modular HDPE dock is cyclone-proof: the practical strategy is to remove the dock or reduce its windage and secure it with heavier anchors and shorter scope.",
+        ],
+      },
+      {
+        id: "cubes",
+        heading: "Floating Dock Cubes",
+        intro:
+          "Floating dock cubes are the building blocks themselves. A “cube dock” is any dock assembled from cubes rather than from a welded or framed module.",
+        paragraphs: [
+          "PontoonPro cubes are 100% virgin HDPE with UV stabilization, rated at 350 kg buoyancy per cube (single layer), 700 kg/m² in a double-layer stack, with a 4:1 design-to-ultimate safety factor. They assemble without tools — a rubber mallet seats the pins.",
+          "Because the material is inert, cubes are used in fresh, salt, and brackish water, and in cold climates where freeze-thaw would spall concrete or rot timber.",
+        ],
+        note: "Ratings are manufacturer-published for PontoonPro PP-5050 cubes.",
+      },
+      {
+        id: "access",
+        heading: "Access and Accessibility",
+        paragraphs: [
+          "If the dock must be accessible, design the ramp to the ADA slope limits: a maximum 1:12 ramp slope, a 36 in clear width (48 in is preferred), a maximum 1:48 cross slope, and a transition plate where the ramp meets the shore.",
+          "In cold climates, plan for removal or winterization. The Myers CAD winter dock policy and USACE ice-load reports describe how ice heave and expansion can lift or distort a dock left in over winter.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How many pontoon cubes do I need for a modular floating dock?",
+        answer:
+          "Roughly 4 cubes per square meter in a single layer (2 per m² in a double layer). Use the Buoyancy Calculator for a precise figure based on your footprint and load.",
+      },
+      {
+        question: "How long do HDPE floating dock cubes last?",
+        answer:
+          "Manufacturer service life is 15+ years in tropical marine UV (PontoonPro rating). HDPE does not absorb water, so buoyancy is retained for the life of the dock.",
+      },
+      {
+        question: "Can a modular floating dock stay in the water over winter?",
+        answer:
+          "Yes in many climates, but check ice-load guidance first. Where heavy ice forms, remove the dock or plan an ice-protection strategy; ice expansion and heave can lift or distort a dock left in place.",
+      },
+      {
+        question: "What is the difference between floating dock cubes and a welded dock?",
+        answer:
+          "Cube docks are assembled without welding from interlocking HDPE units, so they can be reconfigured and moved; welded modules are fixed-geometry and need a boat lift or crane to relocate.",
+      },
+    ],
   },
   {
     id: "industrial-platforms",
@@ -44,6 +187,125 @@ export const productCategories: ProductCategory[] = [
       "Heavy-duty floating platforms engineered for marine construction, dredging operations, floating restaurants, event venues, and helicopter landing pads. Rated for extreme loads and harsh offshore conditions.",
     icon: "Building2",
     image: "/images/categories/industrial-platforms.jpg",
+    seoTitle: "Floating Work Platforms for Marine Construction & Industrial Access",
+    seoH1: "Floating Work Platforms",
+    seoDescription:
+      "Floating work platforms for marine construction, dredging, and industrial access. Cantilever pile design limits, EN 14504 stability criteria, and PIANC performance specifications.",
+    seoKeywords: [
+      "floating work platform",
+      "floating work platforms",
+      "industrial floating platform",
+      "marine construction platform",
+      "heavy duty floating platform",
+    ],
+    contentSections: [
+      {
+        id: "intro",
+        heading: "Floating Work Platforms for Marine Construction",
+        intro:
+          "A floating work platform is a buoyant, modular platform that gives crews and equipment a stable working surface on the water. Because it floats rather than standing on piles, it can be relocated, reconfigured, and used where a fixed structure would be impractical or too expensive.",
+        paragraphs: [
+          "The typical build is an array of heavy-duty HDPE pontoons — in the PontoonPro range the PP-1000 (1,000 x 1,000 x 500 mm) with 1,000 kg buoyancy per unit — clipped together and fitted with an anti-skid deck. HDPE does not corrode in saltwater and does not absorb water, so buoyancy is retained for the life of the platform.",
+          "Common uses include marine construction access, dredging support, floating pump stations, barge-style work decks, floating restaurants, event stages, and helicopter landing pads. A modular platform can be assembled on site and disassembled or moved when the job moves.",
+        ],
+        note: "Buoyancy ratings are manufacturer-published for PontoonPro pontoons; they are not independent engineering test results.",
+      },
+      {
+        id: "pile-limit",
+        heading: "Cantilever Pile Design Limits — UFC 4-152-07",
+        intro:
+          "Where a platform must be moored to piles, the governing guidance is UFC 4-152-07 (design of piers and wharves), which sets the practical limit for cantilever (fixed) piles.",
+        table: {
+          caption: "Cantilever pile threshold and head clearance requirement (UFC 4-152-07).",
+          rows: [
+            { label: "Cantilever pile depth limit", value: "design high-water depth < 30 ft / 9 m (cantilever preferred below this)" },
+            { label: "Pile head elevation", value: "must extend above extreme high water + platform freeboard + wave/surge allowance" },
+            { label: "Failure mode avoided", value: "“float off the top” — a platform riding up and off the pile heads" },
+          ],
+        },
+        note: "UFC 4-152-07 is U.S. Department of Defense guidance; apply local codes where they are more demanding.",
+      },
+      {
+        id: "stability",
+        heading: "Stability Criteria (EN 14504:2024)",
+        intro:
+          "EN 14504:2024 quantifies the intact stability a floating platform should demonstrate. The values below are the standard's requirements, not a recommendation from a single manufacturer.",
+        table: {
+          caption: "EN 14504:2024 intact stability requirements.",
+          rows: [
+            { label: "Freeboard at max draft", value: "≥ 0.15 m" },
+            { label: "Safety distance", value: "≥ 0.30 m" },
+            { label: "Heel angle", value: "≤ 10°" },
+            { label: "Metacentric height (GM)", value: "≥ 0.15 m" },
+            { label: "After one-compartment damage", value: "residual freeboard and safety distance each ≥ 10 cm" },
+          ],
+        },
+        note: "EN 14504 is a European standard, not ISO, and its scope excludes recreational craft floating landing platforms. Confirm applicability to your platform type before using these values as a design basis.",
+      },
+      {
+        id: "materials",
+        heading: "Foam Core and Guide Materials",
+        paragraphs: [
+          "For platforms that must be positively buoyant even if the shell is damaged, use expanded polystyrene (EPS) foam fully encased in the float shell. UFC guidance requires the foam to be completely enclosed and to meet low water absorption: ASTM C272/C272M Method C, absorption < 3%, with recycled content < 10%.",
+          "Where a platform slides on guide piles, fit replaceable UHMW-PE wear pads on the guide face. UHMW-PE is self-lubricating and resists abrasion, and because the pads are a sacrificial, replaceable part, they protect the pile and the platform from galling.",
+        ],
+      },
+      {
+        id: "hurricane",
+        heading: "Extreme Weather Response — DMR Hurricane Timing",
+        paragraphs: [
+          "The DMR Clean and Resilient Marina Guidebook (Vol. I) identifies pre-storm removal or securing as the most dangerous and most critical task at a marina. The timing is explicit: start removal/securing at least 36–48 hours before an emergency evacuation notice, and complete it at least 24 hours before forecast landfall.",
+          "For a floating platform, that means the decision to reduce windage, add anchors, or disassemble must be made on a forecast, not on the storm's arrival. Waiting until the storm is close leaves no safe window to work on the water.",
+        ],
+      },
+      {
+        id: "pianc",
+        heading: "PIANC Performance Specification — 7 Required Items",
+        intro:
+          "PIANC guidance recommends that a performance specification for a floating facility cover seven areas. Use this as the checklist when you write a spec for a work platform.",
+        table: {
+          rows: [
+            { label: "1", value: "Materials" },
+            { label: "2", value: "Loads and Combinations" },
+            { label: "3", value: "Design Criteria and Tolerances" },
+            { label: "4", value: "Freeboard & Buoyancy" },
+            { label: "5", value: "Stability" },
+            { label: "6", value: "Connection System" },
+            { label: "7", value: "Warranty" },
+          ],
+        },
+        note: "PIANC design guidance also notes that berths with significant wave height < 1 ft are typical, and that tide ranges > 1 m with depths > 6 m favor a floating over a fixed structure.",
+      },
+      {
+        id: "mooring",
+        heading: "Permanent Mooring Considerations",
+        paragraphs: [
+          "A permanently moored floating platform cannot be moved before a storm the way a dock can be, so its mooring has to be designed for the worst case, not the average. ASCE 7 covers landside structures; it does not govern a floating body. Design the mooring for the site: carry out a metocean study (tide, wind, wave, current, and where relevant tsunami) and model the platform's six-degrees-of-freedom response before finalizing anchor layout.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is a floating work platform?",
+        answer:
+          "A modular buoyant platform of HDPE pontoons with an anti-skid deck, used as a stable working surface for marine construction, dredging support, pump stations, and industrial access on the water.",
+      },
+      {
+        question: "How many pontoons do I need for a work platform?",
+        answer:
+          "The PP-1000 provides 1,000 kg buoyancy per unit in a single layer. Use the Buoyancy Calculator with your deck size and total load (crew, equipment, and self-weight) to size the array.",
+      },
+      {
+        question: "Is a floating work platform stable in waves?",
+        answer:
+          "Stability depends on freeboard, GM, and heel limits. EN 14504:2024 requires freeboard ≥ 0.15 m, safety distance ≥ 0.30 m, heel ≤ 10°, and GM ≥ 0.15 m. Confirm your platform meets these before using it as a crewed work surface.",
+      },
+      {
+        question: "What is the cantilever pile limit for a floating platform?",
+        answer:
+          "UFC 4-152-07 prefers cantilever piles where the design high-water depth is under 30 ft / 9 m. The pile head must still extend above the extreme high water plus freeboard and wave/surge allowance so the platform cannot ride off the top.",
+      },
+    ],
   },
   {
     id: "floating-solar",
@@ -497,6 +759,10 @@ export const products: Product[] = [
     order: 8,
   },
 ]
+
+export function getCategoryBySlug(slug: string): ProductCategory | undefined {
+  return productCategories.find((c) => c.slug === slug)
+}
 
 export function getProductsByCategory(categoryId: string): Product[] {
   return products.filter((p) => p.categoryId === categoryId)
