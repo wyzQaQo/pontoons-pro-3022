@@ -13,6 +13,19 @@ import {
   Package,
 } from "lucide-react"
 
+// Product-card images are locally hosted WebP conversions of freely licensed
+// Wikimedia Commons photographs (attribution required under CC BY / CC BY-SA):
+//
+// - floating-dock.webp <- "DSC 8229 A sunlit floating dock stretches toward the
+//   horizon..." by PattayaPatrol, CC BY-SA 4.0
+//   https://commons.wikimedia.org/wiki/File:DSC_8229_A_sunlit_floating_dock_stretches_toward_the_horizon_leading_the_eye_to_a_lone_figure_and_a_distant_sailboat_under_a_clear_sky.jpg
+// - modular-pontoon.webp <- "DZ6 4058 A white tour boat with a canopy roof is
+//   moored at a floating dock made of modular plastic pontoons..." by
+//   PattayaPatrol, CC BY-SA 4.0
+//   https://commons.wikimedia.org/wiki/File:DZ6_4058_A_white_tour_boat_with_a_canopy_roof_is_moored_at_a_floating_dock_made_of_modular_plastic_pontoons_surrounded_by_the_calm_tree-lined_waters_of_a_mangrove_river_in_Rayong_Thailand_under_an_overcast_sky.jpg
+// - jet-ski-dock.webp <- "31 Jet Skis @ The Dock" by Summit Hopper, CC BY 2.0
+//   https://commons.wikimedia.org/wiki/File:31_Jet_Skis_%40_The_Dock.jpg
+
 const solutions = [
   {
     keyword: "Floating Dock",
@@ -30,7 +43,9 @@ const solutions = [
       { icon: <Shield size={14} />, value: "4:1", label: "Safety Factor" },
       { icon: <Ship size={14} />, value: "300+", label: "Marinas Built" },
     ],
-    productImage: "https://picsum.photos/seed/floating-dock/600/400",
+    productImage: "/images/solutions/floating-dock.webp",
+    imageAlt:
+      "Long modular floating dock extending toward the horizon, with a person walking along it and a distant sailboat under a clear sky",
   },
   {
     keyword: "Modular Pontoon",
@@ -48,7 +63,9 @@ const solutions = [
       { icon: <Package size={14} />, value: "5M+", label: "Produced" },
       { icon: <Shield size={14} />, value: "UV15", label: "Stabilized" },
     ],
-    productImage: "https://picsum.photos/seed/pontoon-cube/600/400",
+    productImage: "/images/solutions/modular-pontoon.webp",
+    imageAlt:
+      "White tour boat with a canopy roof moored at a floating dock made of blue modular plastic pontoon cubes on a tree-lined river",
   },
   {
     keyword: "Jet Ski Dock",
@@ -66,7 +83,9 @@ const solutions = [
       { icon: <Ruler size={14} />, value: "3.0x1.8m", label: "Platform Size" },
       { icon: <Shield size={14} />, value: "All Brands", label: "Compatible" },
     ],
-    productImage: "https://picsum.photos/seed/jetski-dock/600/400",
+    productImage: "/images/solutions/jet-ski-dock.webp",
+    imageAlt:
+      "Yellow personal watercraft tied alongside a floating dock while people prepare it on the water",
   },
 ]
 
@@ -116,7 +135,7 @@ export function CoreSolutionsSection() {
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
                     src={sol.productImage}
-                    alt={sol.title}
+                    alt={sol.imageAlt}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
