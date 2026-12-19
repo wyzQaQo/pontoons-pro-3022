@@ -30,6 +30,9 @@ jobs:
       - name: Run OpenNext Build
         run: npx opennextjs-cloudflare build --dangerouslyUseUnsupportedNextVersion || npx opennextjs-cloudflare build
 
+      - name: Populate static assets cache
+        run: npx opennextjs-cloudflare populateCache remote
+
       - name: Deploy to Cloudflare Workers
         run: npx wrangler deploy
         env:
