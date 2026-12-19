@@ -1,0 +1,80 @@
+---
+title: "How to Calculate Mooring Loads for Floating Solar Arrays"
+slug: "calculate-mooring-loads-floating-solar"
+description: "Step-by-step engineering methodology for determining wind, wave, and current loads on utility-scale floating PV installations. Includes worked examples and free calculation spreadsheet."
+publishedAt: "2026-04-28"
+author: "PontoonPro Engineering Team"
+category: "Solar Energy"
+featuredImage: "/images/solutions/modular-pontoon.webp"
+keywords: ["floating solar", "floating PV mooring", "mooring load calculation", "solar array anchoring", "floating platform engineering"]
+---
+
+Mooring is the critical engineering subsystem that keeps a floating solar (FPV) array in position against wind, wave, and current forces. This guide walks through the load calculation method with a worked example.
+
+## The Three Load Components
+
+A floating solar array experiences three primary environmental forces that must be resisted by the mooring system:
+
+1. **Wind load** — acts on the array, walkways, and above-water superstructure
+2. **Wave load** — oscillatory forces transferred through the floating platform
+3. **Current load** — drag forces from water flow past the pontoons
+
+## Calculating Wind Load
+
+The wind load on the array is given by:
+
+```text
+F_wind = 0.5 × ρ_air × C_d × A × V²
+```
+
+Where:
+
+- `ρ_air` is air density (1.225 kg/m³ at sea level)
+- `C_d` is the drag coefficient (typically 1.2–1.5 for a panel array)
+- `A` is the projected area normal to the wind
+- `V` is the design wind speed
+
+### Worked Example
+
+For a 1 MW array with 20,000 m² of panel area, at a 30 m/s design wind:
+
+```text
+F_wind = 0.5 × 1.225 × 1.3 × 20000 × 30²
+       = 0.5 × 1.225 × 1.3 × 20000 × 900
+       ≈ 14.3 MN
+```
+
+This is the governing load for a large array and typically dominates the mooring design.
+
+## Wave and Current Loads
+
+Wave loads are estimated from the significant wave height and period using the Morison equation for slender members. Current drag follows a similar form to wind drag but with water density (1000 kg/m³) and a reduced velocity.
+
+### Combined Design Load
+
+The mooring design load is the vector sum of the three components, with an appropriate safety factor:
+
+```text
+F_mooring = γ × √(F_wind² + F_wave² + F_current²)
+```
+
+A safety factor (γ) of 1.5–2.0 is typical for utility-scale FPV.
+
+## Mooring System Configuration
+
+| Mooring Type | Best For | Water Depth | Anchor |
+|---|---|---|---|
+| Multi-point (4–8 lines) | Open water | 5–30 m | Drag embedment |
+| Single-point (spread) | Narrow channels | >20 m | Suction pile |
+| Shore tie-back | Nearshore | <5 m | Deadweight |
+| Hybrid | Large arrays | Any | Mixed |
+
+## Key Design Considerations
+
+- **Slack versus taut lines** — slack lines allow the array to drift, reducing peak loads but increasing footprint
+- **Load sharing** — mooring lines must be sized so a single line failure does not cause progressive failure
+- **Anchor holding capacity** — must be verified against the geotechnical conditions of the lakebed
+
+## Free Calculation Tool
+
+A free spreadsheet implementing this methodology — including wind, wave, current, and combined-load calculation — is available on request from our engineering team. Contact us through the [contact page](/contact) and we will send it directly.
