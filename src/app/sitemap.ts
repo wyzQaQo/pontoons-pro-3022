@@ -1,5 +1,6 @@
 import { siteConfig } from "@/config/site"
 import { products, productCategories } from "@/config/products"
+import { getAllArticles } from "@/lib/articles"
 import type { MetadataRoute } from "next"
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -35,5 +36,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  return [...staticPages, ...categoryPages, ...productPages]
+  const articlePages = getAllArticles().map((article) => ({
+    url: `${baseUrl}/blog/${article.slug}`,
+    lastModified: article.date ? new Date(article.date) : new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }))
+
+  return [...staticPages, ...categoryPages, ...productPages, ...articlePages]
 }
