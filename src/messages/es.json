@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "homeTitle": "Pontones HDPE, Pasarelas FPV y Muelles de Trabajo",
+    "homeDesc": "Pontones modulares HMWHDPE con UV15, pasarelas O&M para solar flotante FPV y muelles para embarcaciones de trabajo con 350+ kg/m² y herrajes 316L.",
+    "productsTitle": "Catálogo de Pontones HDPE, Pasarelas FPV y Muelles",
+    "productsDesc": "Explore cubos flotantes HDPE, pasarelas de mantenimiento solar flotante FPV, muelles comerciales de trabajo y herrajes marinos de acero 316L.",
+    "industriesTitle": "Sectores Marinos y Solar Flotante | PontoonPro",
+    "industriesDesc": "Plataformas flotantes HDPE para plantas solares en embalses, puertos de trabajo, marinas deportivas e ingeniería costera.",
+    "aboutTitle": "Sobre PontoonPro | Infraestructura Flotante HDPE",
+    "aboutDesc": "Proveedor especializado en pontones modulares HMWHDPE UV15, pasarelas O&M fotovoltaicas flotantes y sistemas de fondeo en acero 316L.",
+    "factoryTitle": "Fabricación y Moldeo HMWHDPE | PontoonPro",
+    "factoryDesc": "Conozca nuestro proceso de moldeo por soplado en HMWHDPE virgen, control de flotabilidad por lote, verificación UV15 y embalaje de exportación.",
+    "qualityTitle": "Control de Calidad y Ensayos de Materiales",
+    "qualityDesc": "Protocolos de verificación HMWHDPE: envejecimiento UV ASTM G154, niebla salina ASTM B117, control de resina ISO 1183 y ensayos de carga por lote.",
+    "certificatesTitle": "Normas de Ingeniería y Referencias de Ensayo",
+    "certificatesDesc": "Referencias técnicas para polímeros y herrajes marinos: procesos ISO 9001, resistencia UV ASTM G154, ASTM B117 y conformidad RoHS/REACH.",
+    "resourcesTitle": "Recursos de Ingeniería Marina y Flotabilidad",
+    "resourcesDesc": "Acceda a la calculadora de flotabilidad, notas de fondeo solar flotante y guías técnicas de instalación para contratistas y equipos EPC.",
+    "calculatorTitle": "Calculadora de Flotabilidad para Pontones HDPE",
+    "calculatorDesc": "Calcule módulos HMWHDPE, pines de unión, pernos 316L, reserva de flotabilidad y volumen CBM para pasarelas FPV y muelles de trabajo.",
+    "contactTitle": "Solicitar Cotización Técnica | PontoonPro",
+    "contactDesc": "Contacte a nuestro equipo en sales@100pontoon.com o WhatsApp +1 (786) 408-2951 para pasarelas FPV, muelles de trabajo y pontones HDPE.",
+    "blogTitle": "Artículos Técnicos de Ingeniería Marina y FPV",
+    "blogDesc": "Guías técnicas sobre cargas de fondeo solar flotante, comparación HDPE frente a hormigón, estabilización UV15 y diseño de muelles.",
+    "privacyTitle": "Política de Privacidad | PontoonPro",
+    "privacyDesc": "Cómo PontoonPro (100pontoon.com) recopila, utiliza y protege los datos de solicitudes técnicas y cotizaciones B2B.",
+    "termsTitle": "Términos de Servicio | PontoonPro",
+    "termsDesc": "Condiciones aplicables a especificaciones técnicas, cotizaciones y uso del sitio web PontoonPro (100pontoon.com)."
+  },
+  "nav": {
+    "home": "Inicio",
+    "solutions": "Soluciones",
+    "industries": "Sectores",
+    "resources": "Recursos",
+    "about": "Empresa",
+    "contact": "Contacto",
+    "calculator": "Calculadora",
+    "getQuote": "Cotizar",
+    "menuToggle": "Abrir menú de navegación",
+    "languageLabel": "Idioma",
+    "sub": {
+      "fpvWalkways": "Pasarelas O&M FPV",
+      "workboatDocks": "Muelles de Trabajo",
+      "floatingDocks": "Muelles Flotantes",
+      "modularCubes": "Cubos Pontón HDPE",
+      "jetSkiDock": "Plataformas Moto de Agua",
+      "industrialPlatforms": "Plataformas Industriales",
+      "floatingSolar": "Solar Fotovoltaica Flotante",
+      "allProducts": "Todos los Productos",
+      "techLibrary": "Recursos Técnicos",
+      "blogGuides": "Artículos Técnicos",
+      "ourStory": "Sobre PontoonPro",
+      "manufacturing": "Proceso de Fabricación",
+      "qualityControl": "Control de Calidad",
+      "standards": "Normas y Ensayos"
+    }
+  },
+  "hero": {
+    "eyebrow": "Ingeniería en HMWHDPE UV15 Grado Marino y Alimentario",
+    "titlePrefix": "Sistemas Flotantes Modulares para",
+    "titleHighlight": "Solar FPV y Muelles Comerciales",
+    "description": "Pontones modulares de HMWHDPE estabilizado UV15, pasarelas O&M para fotovoltaica flotante (FPV) y muelles para embarcaciones de trabajo con 350+ kg/m² de flotabilidad, cubierta antideslizante, pines resistentes al oleaje y herrajes 316L.",
+    "primaryCta": "Solicitar Cotización Técnica",
+    "secondaryCta": "Calculadora de Flotabilidad",
+    "pills": {
+      "fpvWalkway": "Pasarelas O&M FPV",
+      "workboatDock": "Muelles de Trabajo",
+      "modularCube": "Cubos HDPE",
+      "floatingDock": "Muelles Marinos"
+    },
+    "specs": [
+      { "value": "350+ kg/m²", "label": "Flotabilidad Monocapa" },
+      { "value": "UV15", "label": "HMWHDPE Marino/Embalse" },
+      { "value": "Acero 316L", "label": "Herrajes de Fondeo" },
+      { "value": "4:1", "label": "Factor de Seguridad" }
+    ]
+  },
+  "coreSolutions": {
+    "eyebrow": "Sistemas Principales de Ingeniería",
+    "heading": "Plataformas Modulares HDPE de Uso Industrial",
+    "description": "Infraestructura O&M para solar flotante y muelles comerciales de alto servicio ensamblados sobre bloques interconectados de HMWHDPE UV15.",
+    "explore": "Ver Especificaciones",
+    "cards": [
+      {
+        "keyword": "Pasarela O&M FPV",
+        "title": "Pasarela Flotante Modular FPV O&M FW-500",
+        "subtitle": "Accesos de mantenimiento para plantas solares en embalses",
+        "description": "Pasarelas de HMWHDPE UV15 apto para embalses de agua, con canales integrados para cableado DC/AC, textura antideslizante en húmedo, pines flexibles ante oleaje y soportes de fondeo 316L.",
+        "href": "/products/fpv-om-walkway-fw500",
+        "image": "/images/products/fpv-walkway-1.webp",
+        "alt": "Pasarela flotante modular de HDPE para operación y mantenimiento de planta solar fotovoltaica sobre embalse",
+        "stats": [
+          { "value": "350 kg/m²", "label": "Flotabilidad" },
+          { "value": "COF ≥0,65", "label": "Antideslizante" },
+          { "value": "316L SS", "label": "Fondeo" }
+        ]
+      },
+      {
+        "keyword": "Muelle de Trabajo",
+        "title": "Muelle Flotante para Embarcaciones de Trabajo WB-700",
+        "subtitle": "Atraque reforzado para barcos de servicio y patrulla",
+        "description": "Muelle modular HMWHDPE configurable en doble capa hasta 700 kg/m² de flotabilidad con defensas perimetrales, pines de alto cortante y cornamusas marinas en acero inoxidable 316L.",
+        "href": "/products/workboat-berthing-dock-wb700",
+        "image": "/images/products/workboat-dock-1.webp",
+        "alt": "Embarcación comercial atracada junto a un muelle flotante modular de HDPE en aguas portuarias",
+        "stats": [
+          { "value": "700 kg/m²", "label": "Doble Capa" },
+          { "value": "50 kN", "label": "Cornamusas 316L" },
+          { "value": "Flexible", "label": "Unión Anti-Oleaje" }
+        ]
+      },
+      {
+        "keyword": "Pontón Modular",
+        "title": "Cubo Pontón Modular HDPE PP-5050",
+        "subtitle": "Módulo marino estándar de 500x500x400 mm",
+        "description": "Cubo flotante fabricado por soplado en HMWHDPE virgen con estabilización UV15, orejetas en 4 esquinas y 350 kg/m² de flotabilidad monocapa para marinas y pasarelas.",
+        "href": "/products/standard-modular-pontoon-pp5050",
+        "image": "/images/solutions/floating-dock.webp",
+        "alt": "Cubos modulares de HDPE interconectados formando una pasarela flotante recta sobre agua costera en calma",
+        "stats": [
+          { "value": "50x50x40cm", "label": "Dimensión" },
+          { "value": "350 kg/m²", "label": "Flotabilidad" },
+          { "value": "UV15", "label": "Estabilizado" }
+        ]
+      },
+      {
+        "keyword": "Plataforma Inversor FPV",
+        "title": "Plataforma Flotante para Inversores FPV FP-1200",
+        "subtitle": "Cubierta de alta reserva de flotabilidad para embalses",
+        "description": "Plataforma reforzada HDPE con 1000 kg/m² de flotabilidad para inversores solares, cajas combinadoras y carros de mantenimiento, equipada con puentes de cableado y rieles en acero 316L.",
+        "href": "/products/fpv-inverter-transformer-platform-fp1200",
+        "image": "/images/products/fpv-inverter-1.webp",
+        "alt": "Plataforma pontón modular de HDPE de alta flotabilidad diseñada para equipos solares flotantes en embalse",
+        "stats": [
+          { "value": "1000 kg/m²", "label": "Flotabilidad" },
+          { "value": "4:1", "label": "Seguridad" },
+          { "value": "UV15", "label": "Apto Embalse" }
+        ]
+      }
+    ]
+  },
+  "marquee": {
+    "label": "Normas de Referencia en Materiales e Ingeniería",
+    "items": [
+      "HMWHDPE Marino UV15",
+      "Baja Lixiviación en Embalses",
+      "Flotabilidad 350+ kg/m²",
+      "Herrajes Acero 316L",
+      "Ensayo UV ASTM G154",
+      "Niebla Salina ASTM B117",
+      "Gestión de Calidad ISO 9001",
+      "Control de Resina ISO 1183",
+      "Factor de Seguridad 4:1",
+      "Conformidad RoHS y REACH"
+    ]
+  },
+  "calculator": {
+    "eyebrow": "Herramienta de Dimensionamiento",
+    "heading": "Calculadora de Flotabilidad y Materiales",
+    "description": "Estime el número de módulos HMWHDPE, pines anti-oleaje, pernos laterales 316L, reserva de flotabilidad y volumen de contenedor para su proyecto.",
+    "dimensionsTitle": "Dimensiones de la Plataforma",
+    "dimensionsSubtitle": "Seleccione el perfil y las medidas requeridas",
+    "dockTypeLabel": "Perfil del Sistema",
+    "types": {
+      "fpv": "Pasarela O&M FPV",
+      "workboat": "Muelle de Trabajo",
+      "standard": "Muelle Estándar",
+      "industrial": "Plataforma Pesada"
+    },
+    "lengthLabel": "Longitud (metros)",
+    "widthLabel": "Ancho (metros)",
+    "generateRfq": "Solicitar Lista de Materiales y Cotización",
+    "resultsTitle": "Estimación de Materiales (BOM)",
+    "areaLabel": "Superficie Total",
+    "pontoonsLabel": "Módulos HDPE",
+    "buoyancyLabel": "Flotabilidad Total",
+    "tonsUnit": "t",
+    "pinsLabel": "Pines de Unión",
+    "boltsLabel": "Pernos Laterales 316L",
+    "cbmLabel": "Volumen Est. CBM",
+    "capacityHeading": "Orientación Operativa",
+    "capacityFpv": "Adecuada para acceso continuo de cuadrillas O&M, carros de limpieza de paneles y canalización de cableado DC/AC en embalses.",
+    "capacityWorkboat": "Configuración de doble capa dimensionada para atraque diario de embarcaciones de servicio, defensas de impacto y cornamusas 316L.",
+    "capacityStandard": "Muelle modular monocapa indicado para marinas, accesos peatonales costeros y embarcaciones ligeras.",
+    "capacityIndustrial": "Plataforma reforzada para skids de inversores, bombas marinas y equipos de mantenimiento pesado.",
+    "disclaimer": "Cálculo preliminar basado en flotabilidad nominal HMWHDPE con factor de seguridad 4:1. El diseño final de fondeo se confirma con los datos de su emplazamiento."
+  },
+  "features": {
+    "eyebrow": "Ventajas de Ingeniería",
+    "heading": "Diseñados para Servicio Marino y en Embalses",
+    "description": "Cada componente —desde resina HMWHDPE virgen UV15 hasta herrajes 316L— está especificado para exposición continua al sol, oleaje y ambiente salino.",
+    "items": [
+      {
+        "title": "HMWHDPE UV15 Grado Alimentario y Marino",
+        "description": "Fabricado en polietileno virgen de alto peso molecular estabilizado UV15, con baja lixiviación apta para embalses de agua y servicio marino prolongado."
+      },
+      {
+        "title": "Flotabilidad de 350+ a 1000 kg/m²",
+        "description": "Estructura hueca soplada que proporciona 350 kg/m² en capa simple, 700 kg/m² en doble capa y hasta 1000 kg/m² en módulos industriales reforzados."
+      },
+      {
+        "title": "Superficie Antideslizante de Alta Tracción",
+        "description": "Relieve radial y romboidal moldeado que evacua rápidamente el agua para ofrecer pisada firme a técnicos FPV y tripulaciones portuarias."
+      },
+      {
+        "title": "Pines de Conexión Resistentes al Oleaje",
+        "description": "Orejetas solapadas en cuatro esquinas con pines de alto cortante que absorben la flexión del oleaje y reducen la fatiga estructural en las uniones."
+      },
+      {
+        "title": "Herrajes de Fondeo en Acero 316L",
+        "description": "Cornamusas, pernos laterales, guías de pilotes y anclajes en acero inoxidable marino 316L frente a la corrosión en agua salobre y marina."
+      },
+      {
+        "title": "Montaje Modular Rápido en Obra",
+        "description": "Los módulos se ensamblan sin soldadura con herramientas manuales básicas, optimizan el llenado de contenedores y permiten ampliaciones futuras."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Sectores de Aplicación",
+    "heading": "Soluciones Flotantes para Cada Entorno Acuático",
+    "description": "Sistemas modulares de HDPE configurados para contratistas EPC de solar flotante, puertos comerciales, marinas y obras hidráulicas.",
+    "learnMore": "Explorar sector",
+    "items": [
+      {
+        "title": "Infraestructura O&M de Solar Flotante (FPV)",
+        "description": "Pasarelas de mantenimiento HMWHDPE, plataformas de inversores y puentes flotantes de cableado para centrales solares sobre embalses.",
+        "image": "/images/products/sp2000-1.webp",
+        "alt": "Planta solar fotovoltaica flotante a escala comercial con pasarelas modulares de HDPE sobre embalse"
+      },
+      {
+        "title": "Muelles para Embarcaciones de Trabajo y Puertos",
+        "description": "Muelles de doble capa con defensas EPDM y cornamusas 316L para barcos de patrulla, batimetría y mantenimiento portuario.",
+        "image": "/images/products/workboat-dock-2.webp",
+        "alt": "Sistema de muelle flotante comercial en HDPE dispuesto para el atraque de embarcaciones portuarias"
+      },
+      {
+        "title": "Marinas Deportivas y Accesos Costeros",
+        "description": "Pantalanes modulares ampliables, fingers de amarre y pasarelas de aluminio marino para clubes náuticos y zonas ribereñas.",
+        "image": "/images/industries/yacht-marina.webp",
+        "alt": "Pantalanes flotantes modulares con embarcaciones amarradas en una marina protegida"
+      },
+      {
+        "title": "Construcción Marina y Dragado",
+        "description": "Plataformas flotantes de trabajo de alta flotabilidad para bombeo, pilotaje, dragado y mantenimiento de obras hidráulicas.",
+        "image": "/images/industries/marine-construction.webp",
+        "alt": "Plataforma flotante modular de uso pesado desplegada para trabajos de construcción marina"
+      }
+    ]
+  },
+  "benchmarks": {
+    "eyebrow": "Parámetros Técnicos",
+    "heading": "Especificaciones Clave de Ingeniería",
+    "description": "Valores físicos verificables en cada sistema modular PontoonPro, inspeccionados por lote antes del despacho de exportación.",
+    "items": [
+      { "value": "350+ kg/m²", "label": "Flotabilidad Monocapa" },
+      { "value": "700 kg/m²", "label": "Capacidad Doble Capa" },
+      { "value": "-40°C / +80°C", "label": "Rango Térmico Operativo" },
+      { "value": "Acero 316L", "label": "Herrajes y Fondeo Marino" }
+    ]
+  },
+  "deploymentProfiles": {
+    "eyebrow": "Perfiles de Despliegue Técnico",
+    "heading": "Cómo Implementan el HDPE los Equipos EPC y Marinos",
+    "description": "Configuraciones representativas para embalses solares FPV, puertos de servicio y frentes costeros.",
+    "prev": "Perfil anterior",
+    "next": "Siguiente perfil",
+    "items": [
+      {
+        "sector": "EPC Solar Flotante",
+        "title": "Pasarela O&M y Corredor de Cableado en Embalse",
+        "summary": "Pasarela HMWHDPE UV15 de 1,5 m de ancho que enlaza islas fotovoltaicas con la subestación en orilla. Canales integrados separan el cableado DC del tránsito técnico y los soportes 316L absorben variaciones de nivel de 6 m.",
+        "specs": "Módulos FW-500 · 350 kg/m² · HMWHDPE UV15 · Fondeo 316L"
+      },
+      {
+        "sector": "Puerto Comercial",
+        "title": "Muelle de Doble Capa para Barcos de Servicio",
+        "summary": "Muelle HMWHDPE de 3,0 m de ancho en doble capa para embarque diario de lanchas de inspección y patrulla. Incorpora defensas continuas, pines de alto cortante y cornamusas fundidas en acero 316L de 50 kN.",
+        "specs": "WB-700 Doble Capa · 700 kg/m² · Cornamusas 316L · Defensas EPDM"
+      },
+      {
+        "sector": "Embalse Hidroeléctrico",
+        "title": "Plataforma Flotante de Inversores y Combinadores",
+        "summary": "Plataforma reforzada de 6 m × 8 m y 1000 kg/m² junto a los bloques fotovoltaicos para alojar inversores y equipos de mantenimiento, acortando recorridos DC y facilitando inspecciones periódicas.",
+        "specs": "Cubierta FP-1200 · 1000 kg/m² · Factor 4:1"
+      },
+      {
+        "sector": "Marina Costera",
+        "title": "Pantalán Modular con Plataforma Drive-On PWC",
+        "summary": "Pantalán peatonal PP-5050 combinado con plataformas JD-300 para motos de agua y pasarela articulada de aluminio AG-400. Construcción libre de corrosión y sin mantenimiento de pintura.",
+        "specs": "PP-5050 + JD-300 + AG-400 · Resistente a Agua Salada"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "¿Necesita Especificar su Sistema Flotante?",
+    "description": "Envíenos dimensiones, variación de nivel de agua y carga prevista para recibir un plano preliminar, lista de materiales y cotización CIF/FOB en 24 horas.",
+    "primary": "Solicitar Cotización Técnica",
+    "whatsapp": "WhatsApp +1 (786) 408-2951",
+    "directEmailPrefix": "O escriba directamente a nuestro equipo técnico en"
+  },
+  "popover": {
+    "triggerLabel": "Cotización Rápida",
+    "triggerAria": "Abrir tarjeta de consulta rápida",
+    "badge": "Ingeniería · Respuesta Directa",
+    "title": "¿Cotiza una Pasarela FPV o un Muelle Flotante?",
+    "subtitle": "Indíquenos medidas, aplicación (O&M FPV, barco de trabajo, marina) y puerto de destino.",
+    "emailLabel": "Correo de Ventas Técnicas",
+    "whatsappLabel": "Consultar por WhatsApp",
+    "formCta": "Abrir Formulario RFQ Completo",
+    "closeAria": "Cerrar tarjeta de consulta rápida"
+  },
+  "footer": {
+    "description": "Pontones modulares HMWHDPE UV15, pasarelas O&M para solar flotante FPV, muelles para embarcaciones de trabajo y herrajes marinos 316L.",
+    "productsHeading": "Productos",
+    "companyHeading": "Ingeniería",
+    "contactHeading": "Contacto Directo",
+    "fpvWalkways": "Pasarelas O&M FPV",
+    "workboatDocks": "Muelles de Trabajo",
+    "floatingDocks": "Muelles Flotantes",
+    "floatingSolar": "Solar Flotante FPV",
+    "accessories": "Herrajes 316L y Accesorios",
+    "aboutUs": "Sobre PontoonPro",
+    "manufacturing": "Fabricación",
+    "qualityControl": "Control de Calidad",
+    "standards": "Normas y Ensayos",
+    "blog": "Blog Técnico",
+    "calculator": "Calculadora de Flotabilidad",
+    "whatsappCta": "WhatsApp Directo",
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  },
+  "productsPage": {
+    "eyebrow": "Catálogo de Productos",
+    "heading": "Pontones HDPE, Pasarelas FPV y Muelles de Trabajo",
+    "description": "Sistemas flotantes HMWHDPE UV15 de especificación industrial, plataformas para inversores, muelles de atraque comercial y herrajes 316L.",
+    "searchPlaceholder": "Buscar por modelo, flotabilidad, FPV, muelle...",
+    "allCategories": "Todos los Sistemas",
+    "featuredBadge": "Destacado",
+    "blueOceanBadge": "Serie Ingeniería",
+    "noMatches": "No se encontraron sistemas flotantes para su filtro.",
+    "clearFilters": "Restablecer Filtros",
+    "backToProducts": "Volver al Catálogo",
+    "requestQuote": "Solicitar Cotización",
+    "tryCalculator": "Calculadora de Flotabilidad",
+    "datasheetHeading": "Documentación Técnica",
+    "requestDatasheet": "Solicitar Ficha Técnica y CAD (STEP/DWG)",
+    "specsHeading": "Especificaciones Técnicas",
+    "applicationsHeading": "Aplicaciones Principales",
+    "selectionGuideHeading": "Guía de Selección Técnica",
+    "faqHeading": "Preguntas Frecuentes",
+    "relatedHeading": "Sistemas Compatibles y Relacionados",
+    "categoryCountSuffix": "sistemas diseñados en esta categoría"
+  },
+  "contactPage": {
+    "eyebrow": "Solicitud Técnica (RFQ)",
+    "heading": "Solicite una Cotización de Ingeniería",
+    "description": "Comparta las dimensiones, carga requerida y condiciones del emplazamiento para recibir una lista de materiales y presupuesto en 24 horas.",
+    "emailLabel": "Correo de Ventas Técnicas",
+    "whatsappLabel": "WhatsApp y Teléfono",
+    "whatsappSub": "Atención directa con ingenieros de exportación",
+    "responseLabel": "Tiempo de Respuesta",
+    "responseValue": "En menos de 24 horas hábiles",
+    "validationHint": "Complete todos los campos obligatorios con un correo empresarial válido.",
+    "thankYouTitle": "Solicitud Preparada Correctamente",
+    "thankYouDesc": "Gracias por contactarnos. Nuestro equipo técnico atiende cotizaciones en sales@100pontoon.com. También puede enviar su resumen directamente por correo o WhatsApp.",
+    "openMailClient": "Enviar por Correo Electrónico",
+    "sendWhatsApp": "Enviar Resumen por WhatsApp",
+    "submitAnother": "Preparar Otra Consulta",
+    "fields": {
+      "name": "Nombre Completo *",
+      "namePlaceholder": "Ingrese su nombre completo",
+      "email": "Correo Empresarial *",
+      "emailPlaceholder": "nombre@empresa.com",
+      "company": "Empresa / Contratista EPC",
+      "companyPlaceholder": "Nombre de empresa o proyecto",
+      "phone": "Teléfono / WhatsApp",
+      "phonePlaceholder": "+1 (786) 408-2951",
+      "interest": "Categoría de Sistema",
+      "selectCategory": "Seleccione la categoría",
+      "interestFpv": "Pasarelas O&M FPV y Plataformas de Inversores",
+      "interestWorkboat": "Muelles Flotantes para Embarcaciones de Trabajo",
+      "interestMarina": "Muelles Modulares y Marinas",
+      "interestSolar": "Sistemas de Montaje Solar Flotante",
+      "interestHardware": "Herrajes de Fondeo 316L y Pasarelas",
+      "message": "Especificaciones del Proyecto *",
+      "messagePlaceholder": "Indique dimensiones (L × A), carga requerida (kg/m²), profundidad / oleaje, puerto de destino y cronograma estimado...",
+      "submit": "Enviar Solicitud de Ingeniería"
+    }
+  },
+  "subPages": {
+    "industriesEyebrow": "Sectores Atendidos",
+    "industriesHeading": "Infraestructura Flotante por Sector Marino",
+    "industriesDesc": "Desde embalses solares fotovoltaicos hasta puertos comerciales de trabajo, descubra el rendimiento de los sistemas modulares HMWHDPE UV15.",
+    "industriesCta": "Consultar Requisitos de su Sector",
+    "applicationsLabel": "Aplicaciones Habituales",
+    "aboutEyebrow": "Sobre PontoonPro",
+    "aboutHeading": "Infraestructura Marina Modular en HMWHDPE",
+    "aboutDesc": "Diseñamos pontones modulares, pasarelas O&M para solar flotante y muelles de trabajo con especificaciones verificables y soporte logístico internacional.",
+    "aboutCta": "Iniciar Solicitud RFQ",
+    "factoryEyebrow": "Fabricación",
+    "factoryHeading": "Proceso de Moldeo en HMWHDPE",
+    "factoryDesc": "Selección controlada de resina virgen, uniformidad de espesor de pared, verificación de flotabilidad por lote y embalaje optimizado para contenedor.",
+    "qualityEyebrow": "Control de Calidad",
+    "qualityHeading": "Ensayos por Lote y Verificación de Materiales",
+    "qualityDesc": "Inspección de resina entrante, tolerancias dimensionales, referencia de intemperie UV y control anticorrosión en herrajes 316L.",
+    "certsEyebrow": "Normas y Ensayos",
+    "certsHeading": "Normativa Técnica y Ensayos de Referencia",
+    "certsDesc": "Nuestros materiales y fijaciones se especifican según métodos internacionales reconocidos de polímeros y corrosión marina. Se emiten informes de lote bajo solicitud.",
+    "resourcesEyebrow": "Recursos de Ingeniería",
+    "resourcesHeading": "Herramientas y Guías para Proyectos Marinos",
+    "resourcesDesc": "Cálculo interactivo de flotabilidad, metodología de fondeo y comparativas de materiales para contratistas e ingenieros EPC.",
+    "blogEyebrow": "Biblioteca Técnica",
+    "blogHeading": "Artículos de Ingeniería Marina y Solar Flotante",
+    "blogDesc": "Guías prácticas sobre cargas de fondeo, estabilización UV15 en HMWHDPE, pasarelas O&M FPV y selección de muelles.",
+    "readArticle": "Leer artículo",
+    "backToBlog": "Volver a Artículos Técnicos"
+  }
+}

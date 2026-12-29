@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "homeTitle": "Modulare HDPE-Pontons, FPV-Wartungsstege & Arbeitsboot-Stege",
+    "homeDesc": "UV15-HMWHDPE-Schwimmpontons, FPV-Solar-Wartungsstege und Arbeitsboot-Schwimmstege mit 350+ kg/m² Auftrieb und 316L-Verankerung.",
+    "productsTitle": "HDPE-Pontons, FPV-Wartungsstege & Arbeitsboot-Schwimmstege",
+    "productsDesc": "Entdecken Sie modulare HDPE-Pontonelemente, Floating-PV-Wartungsstege, Arbeitsboot-Anleger und 316L-Edelstahl-Verankerungstechnik.",
+    "industriesTitle": "Branchen für Schwimmstege & Floating-PV-Anlagen | PontoonPro",
+    "industriesDesc": "Modulare HDPE-Schwimmplattformen für Floating-Solar-Speicherbecken, Arbeitshäfen, Marinas und Wasserbauprojekte.",
+    "aboutTitle": "Über PontoonPro | Modulare HDPE-Schwimmsysteme & Wasserbau",
+    "aboutDesc": "Technischer Anbieter für UV15-stabilisierte HMWHDPE-Pontons, FPV-O&M-Wartungsstege und 316L-Verankerungskomponenten weltweit.",
+    "factoryTitle": "HMWHDPE-Blasformfertigung & Qualitätssicherung | PontoonPro",
+    "factoryDesc": "Einblick in unsere HMWHDPE-Blasformproduktion, Chargen-Auftriebsprüfungen, UV15-Materialkontrolle und Containerverpackung.",
+    "qualityTitle": "Qualitätskontrolle & Werkstoffprüfungen für HDPE-Pontons",
+    "qualityDesc": "Dokumentierte HMWHDPE-Prüfungen nach ASTM G154 (UV), ASTM B117 (Salzsprühnebel), ISO 1183 Rohstoffkontrolle und Belastungstests.",
+    "certificatesTitle": "Technische Normen & Prüfmethoden für Schwimmsysteme",
+    "certificatesDesc": "Werkstoff- und Korrosionsreferenzen nach ISO 9001 Prozessführung, ASTM G154, ASTM B117 sowie RoHS- und REACH-Konformität.",
+    "resourcesTitle": "Ingenieur-Tools & Auftriebsrechner für HDPE-Schwimmstege",
+    "resourcesDesc": "Nutzen Sie den Auftriebsrechner, FPV-Verankerungshinweise und technische Montageleitfäden für EPC- und Wasserbauteams.",
+    "calculatorTitle": "Auftriebs- & Stücklistenrechner für HDPE-Schwimmpontons",
+    "calculatorDesc": "Berechnen Sie HMWHDPE-Module, Verbindungsbolzen, 316L-Schrauben, Auftriebsreserve und CBM-Frachtvolumen für FPV- und Arbeitsstege.",
+    "contactTitle": "Technisches Angebot für HDPE-Pontons anfordern | PontoonPro",
+    "contactDesc": "Kontaktieren Sie unser Team unter sales@100pontoon.com oder WhatsApp +1 (786) 408-2951 für FPV-Stege, Arbeitsstege und Pontons.",
+    "blogTitle": "Fachartikel zu Floating-PV, Verankerung & HDPE-Stegbau",
+    "blogDesc": "Praxisartikel zu FPV-Verankerungslasten, HDPE im Vergleich zu Betonstegen, UV15-Stabilisierung und gewerblicher Stegplanung.",
+    "privacyTitle": "Datenschutzhinweise für B2B-Anfragen | PontoonPro",
+    "privacyDesc": "Wie PontoonPro (100pontoon.com) technische Projektanfragen und Angebotsdaten verarbeitet und schützt.",
+    "termsTitle": "Nutzungsbedingungen & technische Hinweise | PontoonPro",
+    "termsDesc": "Bedingungen für technische Datenblätter, Projektangebote und die Nutzung der Website PontoonPro (100pontoon.com)."
+  },
+  "nav": {
+    "home": "Startseite",
+    "solutions": "Systeme",
+    "industries": "Branchen",
+    "resources": "Ressourcen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "calculator": "Auftriebsrechner",
+    "getQuote": "Angebot",
+    "menuToggle": "Navigationsmenü umschalten",
+    "languageLabel": "Sprache",
+    "sub": {
+      "fpvWalkways": "FPV-O&M-Wartungsstege",
+      "workboatDocks": "Arbeitsboot-Schwimmstege",
+      "floatingDocks": "Schwimmsteg-Systeme",
+      "modularCubes": "HDPE-Pontonwürfel",
+      "jetSkiDock": "Jet-Ski-Auffahrpontons",
+      "industrialPlatforms": "Industrieplattformen",
+      "floatingSolar": "Floating-Solar-PV",
+      "allProducts": "Alle Produkte",
+      "techLibrary": "Technische Ressourcen",
+      "blogGuides": "Fachartikel",
+      "ourStory": "Über PontoonPro",
+      "manufacturing": "Fertigungsprozess",
+      "qualityControl": "Qualitätskontrolle",
+      "standards": "Normen & Prüfungen"
+    }
+  },
+  "hero": {
+    "eyebrow": "UV15-HMWHDPE in Marine- und Trinkwasserspeicher-Qualität",
+    "titlePrefix": "Modulare Schwimmsysteme für",
+    "titleHighlight": "Floating-PV & Arbeitsboot-Stege",
+    "description": "UV15-stabilisierte modulare HMWHDPE-Pontons, FPV-Wartungsstege für schwimmende Solarparks und gewerbliche Arbeitsboot-Schwimmstege mit 350+ kg/m² Auftrieb, rutschfester Lauffläche, wellenfesten Verbindungsbolzen und 316L-Verankerung.",
+    "primaryCta": "Technisches Angebot anfordern",
+    "secondaryCta": "Auftriebsrechner öffnen",
+    "pills": {
+      "fpvWalkway": "FPV-Wartungsstege",
+      "workboatDock": "Arbeitsboot-Stege",
+      "modularCube": "HDPE-Pontonwürfel",
+      "floatingDock": "Marina-Stege"
+    },
+    "specs": [
+      { "value": "350+ kg/m²", "label": "Einlagiger Auftrieb" },
+      { "value": "UV15", "label": "Marine-/Speicher-HMWHDPE" },
+      { "value": "316L-Stahl", "label": "Verankerungshardware" },
+      { "value": "4:1", "label": "Sicherheitsfaktor" }
+    ]
+  },
+  "coreSolutions": {
+    "eyebrow": "Kernsysteme für Wasserbau & Energie",
+    "heading": "Modulare HDPE-Plattformen für gewerbliche Einsätze",
+    "description": "Wartungsstege für schwimmende Photovoltaikanlagen und belastbare Arbeitsboot-Anleger auf Basis verriegelter UV15-HMWHDPE-Module.",
+    "explore": "Spezifikationen ansehen",
+    "cards": [
+      {
+        "keyword": "FPV-Wartungssteg",
+        "title": "Modularer FPV-O&M-Wartungssteg FW-500",
+        "subtitle": "Begehbare Servicestege für schwimmende Solarparks",
+        "description": "Trinkwasserspeicher-geeignete UV15-HMWHDPE-Wartungsstege mit integrierten DC/AC-Kabelkanälen, rutschfester Nassprofilierung, wellenflexiblen Verbindungsbolzen und 316L-Verankerungsbeschlägen.",
+        "href": "/products/fpv-om-walkway-fw500",
+        "image": "/images/products/fpv-walkway-1.webp",
+        "alt": "Modularer HDPE-Wartungssteg einer schwimmenden Solaranlage auf einem Speicherbecken",
+        "stats": [
+          { "value": "350 kg/m²", "label": "Auftrieb" },
+          { "value": "COF ≥0,65", "label": "Rutschhemmung" },
+          { "value": "316L-Stahl", "label": "Verankerung" }
+        ]
+      },
+      {
+        "keyword": "Arbeitsboot-Steg",
+        "title": "Gewerblicher Arbeitsboot-Schwimmsteg WB-700",
+        "subtitle": "Robuster Anleger für Betriebs-, Kontroll- und Vermessungsboote",
+        "description": "Doppellagig konfigurierbarer HMWHDPE-Anleger bis 700 kg/m² Auftrieb mit Rammschutzfendern, schubfesten Verbindungsbolzen und gegossenen 316L-Festmacherklampen.",
+        "href": "/products/workboat-berthing-dock-wb700",
+        "image": "/images/products/workboat-dock-1.webp",
+        "alt": "Gewerbliches Arbeitsboot vertäut an einem modularen HDPE-Schwimmsteg im Hafenbecken",
+        "stats": [
+          { "value": "700 kg/m²", "label": "Doppellagig" },
+          { "value": "50 kN", "label": "316L-Klampen" },
+          { "value": "Wellenflex", "label": "Bolzenverbindung" }
+        ]
+      },
+      {
+        "keyword": "Modularer Ponton",
+        "title": "HDPE-Standard-Pontonwürfel PP-5050",
+        "subtitle": "Standardmodul 500x500x400 mm für den Stegbau",
+        "description": "Blasgeformter HMWHDPE-Pontonwürfel aus Neuware mit UV15-Stabilisierung, 4-Eck-Verbindungslaschen und 350 kg/m² einlagigem Auftrieb für Marinas und Zugangsstege.",
+        "href": "/products/standard-modular-pontoon-pp5050",
+        "image": "/images/solutions/floating-dock.webp",
+        "alt": "Verriegelte modulare HDPE-Schwimmpontons als gerader Steg über ruhigem Küstengewässer",
+        "stats": [
+          { "value": "50x50x40cm", "label": "Modulmaß" },
+          { "value": "350 kg/m²", "label": "Auftrieb" },
+          { "value": "UV15", "label": "Stabilisiert" }
+        ]
+      },
+      {
+        "keyword": "FPV-Wechselrichter-Deck",
+        "title": "FPV-Wechselrichter- & Kabelplattform FP-1200",
+        "subtitle": "Hochauftriebs-Servicedeck für Speicherbecken",
+        "description": "Verstärkte HDPE-Plattform mit 1.000 kg/m² Auftriebsreserve für Strang- und Zentralwechselrichter, Generatoranschlusskästen und O&M-Geräte mit Kabelbrücken und 316L-Schienen.",
+        "href": "/products/fpv-inverter-transformer-platform-fp1200",
+        "image": "/images/products/fpv-inverter-1.webp",
+        "alt": "Modulare HDPE-Schwimmplattform mit hohem Auftrieb für Wechselrichtertechnik auf einem Solarbecken",
+        "stats": [
+          { "value": "1.000 kg/m²", "label": "Auftrieb" },
+          { "value": "4:1", "label": "Sicherheit" },
+          { "value": "UV15", "label": "Speichertauglich" }
+        ]
+      }
+    ]
+  },
+  "marquee": {
+    "label": "Werkstoff- & Prüfstandards im Wasserbau",
+    "items": [
+      "UV15 Marine-HMWHDPE",
+      "Speichergeeignete Neuware",
+      "350+ kg/m² Auftrieb",
+      "316L-Edelstahl-Verankerung",
+      "ASTM G154 UV-Prüfung",
+      "ASTM B117 Salzsprühnebel",
+      "ISO 9001 Prozessführung",
+      "ISO 1183 Rohstoffprüfung",
+      "4:1 Sicherheitsfaktor",
+      "RoHS- & REACH-konform"
+    ]
+  },
+  "calculator": {
+    "eyebrow": "Auslegungswerkzeug",
+    "heading": "Auftriebs- & Stücklistenrechner",
+    "description": "Ermitteln Sie benötigte HMWHDPE-Module, wellenfeste Verbindungsbolzen, 316L-Seitenschrauben, Gesamtauftrieb und Versandvolumen für Ihren Steg.",
+    "dimensionsTitle": "Plattformabmessungen",
+    "dimensionsSubtitle": "Wählen Sie Systemprofil und Grundfläche",
+    "dockTypeLabel": "Systemprofil",
+    "types": {
+      "fpv": "FPV-Wartungssteg",
+      "workboat": "Arbeitsboot-Steg",
+      "standard": "Standard-Steg",
+      "industrial": "Schwerlast-Deck"
+    },
+    "lengthLabel": "Länge (Meter)",
+    "widthLabel": "Breite (Meter)",
+    "generateRfq": "Stückliste & Angebot anfordern",
+    "resultsTitle": "Vorläufige Stückliste (BOM)",
+    "areaLabel": "Deckfläche",
+    "pontoonsLabel": "HDPE-Module",
+    "buoyancyLabel": "Gesamtauftrieb",
+    "tonsUnit": "t",
+    "pinsLabel": "Verbindungsbolzen",
+    "boltsLabel": "316L-Seitenschrauben",
+    "cbmLabel": "Gesch. Fracht-CBM",
+    "capacityHeading": "Einsatzhinweis",
+    "capacityFpv": "Ausgelegt für sicheren O&M-Personalzugang, Modulreinigungswagen und geführte DC/AC-Kabeltrassen auf Speicherbecken.",
+    "capacityWorkboat": "Doppellagige Auslegung für das tägliche Anlegen von Betriebs- und Kontrollbooten mit Fendern und 316L-Klampen.",
+    "capacityStandard": "Einlagiger modularer Schwimmsteg für Marinas, Uferzugänge und leichte Wasserfahrzeuge.",
+    "capacityIndustrial": "Verstärkte Hochauftriebs-Plattform für Wechselrichter-Skids, Pumpenaggregate und Wartungstechnik.",
+    "disclaimer": "Vorauslegung auf Basis des Nennauftriebs bei 4:1 Sicherheitsfaktor. Die endgültige Verankerungs- und Wellenlastberechnung erfolgt mit Ihren Standortdaten."
+  },
+  "features": {
+    "eyebrow": "Technische Merkmale",
+    "heading": "Ausgelegt für dauerhaften Wasser- und Marineeinsatz",
+    "description": "Jede Komponente – vom UV15-HMWHDPE-Granulat bis zur 316L-Verankerung – ist auf Sonne, Wellenschlag und Salznebel abgestimmt.",
+    "items": [
+      {
+        "title": "UV15-HMWHDPE in Marine- & Speicherqualität",
+        "description": "Blasgeformt aus hochmolekularem HDPE-Neugranulat mit UV15-Stabilisierung und geringer Auslaugung für Trinkwasserbecken und Küstengewässer."
+      },
+      {
+        "title": "350+ bis 1.000 kg/m² Auftriebsleistung",
+        "description": "Konstanter Hohlkörperauftrieb mit 350 kg/m² einlagig, 700 kg/m² doppellagig und bis zu 1.000 kg/m² bei verstärkten Schwerlastmodulen."
+      },
+      {
+        "title": "Rutschfeste Profilierung bei Nässe",
+        "description": "Eingeformtes Rauten- und Radialprofil lässt Spritzwasser zügig ablaufen und bietet FPV-Technikern sowie Bootsbesatzungen sicheren Halt."
+      },
+      {
+        "title": "Wellenfeste Verbindungsbolzen",
+        "description": "Vierfach überlappende Verbindungslaschen mit hochfesten Steckbolzen folgen der Wellenbewegung und verhindern starre Ermüdungsbrüche."
+      },
+      {
+        "title": "316L-Edelstahl-Verankerungshardware",
+        "description": "Korrosionsbeständige 316L-Klampen, Seitenschrauben, Pfahlführungen und Ankerösen für Brack- und Meerwasserumgebungen."
+      },
+      {
+        "title": "Schnelle modulare Montage vor Ort",
+        "description": "Schweißfreie Montage mit einfachem Handwerkzeug, optimierte Containerbeladung und jederzeit erweiterbare oder umbaubare Geometrien."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Einsatzbereiche",
+    "heading": "Modulare Schwimmsysteme für jeden Wassersektor",
+    "description": "Individuell konfigurierbare HDPE-Plattformen für Floating-PV-EPCs, Arbeitshäfen, Marinas und Wasserbauunternehmen.",
+    "learnMore": "Bereich ansehen",
+    "items": [
+      {
+        "title": "Floating-Solar (FPV) O&M-Infrastruktur",
+        "description": "HMWHDPE-Wartungsstege, Wechselrichter-Servicedecks und schwimmende Kabelbrücken für Photovoltaikanlagen auf Speicherbecken.",
+        "image": "/images/products/sp2000-1.webp",
+        "alt": "Schwimmende Photovoltaikanlage mit modularen HDPE-Wartungsstegen auf einem Stausee"
+      },
+      {
+        "title": "Arbeitsboot-Anleger & Gewerbebetriebshäfen",
+        "description": "Doppellagige Schwimmstege mit EPDM-Fendern und 316L-Klampen für Vermessungs-, Behörden- und Serviceboote.",
+        "image": "/images/products/workboat-dock-2.webp",
+        "alt": "Gewerbliches HDPE-Schwimmstegsystem für das Anlegen von Hafen- und Arbeitsbooten"
+      },
+      {
+        "title": "Yachthäfen & Uferzugänge",
+        "description": "Erweiterbare Hauptstege, Fingerstege und Aluminium-Zugangsgangways für Binnen- und Küstenmarinas.",
+        "image": "/images/industries/yacht-marina.webp",
+        "alt": "Modulare Schwimmponton-Liegeplätze mit vertäuten Booten in einem geschützten Hafen"
+      },
+      {
+        "title": "Wasserbau & Baggerplattformen",
+        "description": "Hochauftriebs-Arbeitsplattformen für Pumpen, Rohrleitungsführung, Rammarbeiten und gewässernahe Baustellen.",
+        "image": "/images/industries/marine-construction.webp",
+        "alt": "Schwerlast-Schwimmpontonplattform im Einsatz für Wasserbau- und Montagearbeiten"
+      }
+    ]
+  },
+  "benchmarks": {
+    "eyebrow": "Technische Kennwerte",
+    "heading": "Zentrale Konstruktionsparameter im Überblick",
+    "description": "Nachvollziehbare physikalische Kennwerte für jedes PontoonPro-System – chargenweise vor dem Exportversand geprüft.",
+    "items": [
+      { "value": "350+ kg/m²", "label": "Einlagiger Auftrieb" },
+      { "value": "700 kg/m²", "label": "Doppellagige Tragkraft" },
+      { "value": "-40°C / +80°C", "label": "Einsatztemperatur" },
+      { "value": "316L-Stahl", "label": "Marine-Verankerung" }
+    ]
+  },
+  "deploymentProfiles": {
+    "eyebrow": "Praxiskonfigurationen",
+    "heading": "Typische Einsatzprofile für EPC- und Hafenprojekte",
+    "description": "Praxisnahe Systemkonfigurationen für Floating-Solar-Becken, Arbeitshäfen und Küstenanlagen.",
+    "prev": "Vorheriges Profil",
+    "next": "Nächstes Profil",
+    "items": [
+      {
+        "sector": "Floating-Solar-EPC",
+        "title": "FPV-Wartungssteg & Kabeltrasse im Speicherbecken",
+        "summary": "1,5 m breiter UV15-HMWHDPE-Wartungssteg zwischen schwimmenden PV-Feldern und der Uferschaltanlage. Integrierte Kanäle trennen DC-Leitungen vom Laufbereich, während 316L-Halterungen 6 m Wasserstandsschwankung ausgleichen.",
+        "specs": "FW-500 Module · 350 kg/m² · UV15-HMWHDPE · 316L-Verankerung"
+      },
+      {
+        "sector": "Arbeitshafen",
+        "title": "Doppellagiger Anleger für Arbeits- & Vermessungsboote",
+        "summary": "3,0 m breiter doppellagiger HMWHDPE-Steg für den täglichen Betrieb von Aluminium-Servicebooten. Ausgestattet mit umlaufenden Fendern, schubfesten Bolzen und 50-kN-Klampen aus 316L-Edelstahl.",
+        "specs": "WB-700 Doppellagig · 700 kg/m² · 316L-Klampen · EPDM-Fender"
+      },
+      {
+        "sector": "Kraftwerksbecken",
+        "title": "Schwimmendes Wechselrichter- & Verteilerdeck",
+        "summary": "6 m × 8 m große verstärkte 1.000-kg/m²-Plattform direkt neben den Solarfeldern für Strangwechselrichter und Wartungswagen – reduziert DC-Leitungsverluste und erleichtert Inspektionen.",
+        "specs": "FP-1200 Deck · 1.000 kg/m² · Sicherheitsfaktor 4:1"
+      },
+      {
+        "sector": "Küstenmarina",
+        "title": "Modularer Hauptsteg mit Jet-Ski-Auffahrponton",
+        "summary": "Kombination aus PP-5050-Hauptsteg, JD-300-Auffahrmodulen und selbstanpassender Aluminium-Gangway AG-400. Korrosionsfreie Ausführung ohne Holzsplitter und ohne laufenden Korrosionsschutzanstrich.",
+        "specs": "PP-5050 + JD-300 + AG-400 · Seewasserbeständig"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Planen Sie ein Schwimmsteg- oder FPV-Projekt?",
+    "description": "Senden Sie uns Ihre Abmessungen, Wasserstandsschwankungen und Lastanforderungen – Sie erhalten innerhalb von 24 Stunden eine Vorauslegung, Stückliste und CIF/FOB-Offerte.",
+    "primary": "Technisches Angebot anfordern",
+    "whatsapp": "WhatsApp +1 (786) 408-2951",
+    "directEmailPrefix": "Oder schreiben Sie unserem Ingenieurteam direkt an"
+  },
+  "popover": {
+    "triggerLabel": "Schnellanfrage",
+    "triggerAria": "Schnellanfrage-Karte öffnen",
+    "badge": "Technischer Vertrieb · Direktantwort",
+    "title": "Angebot für FPV-Steg oder Arbeitsboot-Steg?",
+    "subtitle": "Nennen Sie uns Maße, Einsatzbereich (FPV-O&M, Arbeitsboot, Marina) und Zielhafen.",
+    "emailLabel": "E-Mail an technischen Vertrieb",
+    "whatsappLabel": "Direkt via WhatsApp anfragen",
+    "formCta": "Zum vollständigen RFQ-Formular",
+    "closeAria": "Schnellanfrage-Karte schließen"
+  },
+  "footer": {
+    "description": "Modulare UV15-HMWHDPE-Schwimmpontons, FPV-Solar-Wartungsstege, gewerbliche Arbeitsboot-Anleger und 316L-Verankerungshardware.",
+    "productsHeading": "Produkte",
+    "companyHeading": "Technik",
+    "contactHeading": "Direktkontakt",
+    "fpvWalkways": "FPV-Wartungsstege",
+    "workboatDocks": "Arbeitsboot-Stege",
+    "floatingDocks": "Schwimmstege",
+    "floatingSolar": "Floating-Solar-PV",
+    "accessories": "316L-Zubehör & Verankerung",
+    "aboutUs": "Über PontoonPro",
+    "manufacturing": "Fertigung",
+    "qualityControl": "Qualitätskontrolle",
+    "standards": "Normen & Prüfungen",
+    "blog": "Fachblog",
+    "calculator": "Auftriebsrechner",
+    "whatsappCta": "WhatsApp Direkt",
+    "rights": "Alle Rechte vorbehalten.",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen"
+  },
+  "productsPage": {
+    "eyebrow": "Produktkatalog",
+    "heading": "HDPE-Pontons, FPV-Wartungsstege & Arbeitsboot-Stege",
+    "description": "Industrielle UV15-HMWHDPE-Schwimmsysteme, Wechselrichter-Plattformen, gewerbliche Anleger und 316L-Verankerungstechnik.",
+    "searchPlaceholder": "Nach Modell, Auftrieb, FPV oder Arbeitsboot suchen...",
+    "allCategories": "Alle Systeme",
+    "featuredBadge": "Empfohlen",
+    "blueOceanBadge": "Ingenieur-Serie",
+    "noMatches": "Keine Schwimmsysteme entsprechen Ihrem Filter.",
+    "clearFilters": "Filter zurücksetzen",
+    "backToProducts": "Zurück zum Katalog",
+    "requestQuote": "Angebot anfordern",
+    "tryCalculator": "Auftriebsrechner",
+    "datasheetHeading": "Technische Unterlagen",
+    "requestDatasheet": "Datenblatt & CAD (STEP/DWG) anfordern",
+    "specsHeading": "Technische Spezifikationen",
+    "applicationsHeading": "Typische Anwendungen",
+    "selectionGuideHeading": "Technischer Auswahlleitfaden",
+    "faqHeading": "Häufig gestellte Fragen",
+    "relatedHeading": "Kompatible & ergänzende Systeme",
+    "categoryCountSuffix": "technische Systeme in dieser Kategorie"
+  },
+  "contactPage": {
+    "eyebrow": "Technische Anfrage (RFQ)",
+    "heading": "Technisches Projektangebot anfordern",
+    "description": "Übermitteln Sie uns Maße, Lastprofil und Gewässerbedingungen – Sie erhalten innerhalb von 24 Stunden eine strukturierte Stückliste und Frachtschätzung.",
+    "emailLabel": "E-Mail Technischer Vertrieb",
+    "whatsappLabel": "WhatsApp & Telefon",
+    "whatsappSub": "Direkter Austausch mit Exportingenieuren",
+    "responseLabel": "Reaktionszeit",
+    "responseValue": "Innerhalb von 24 Werktagsstunden",
+    "validationHint": "Bitte füllen Sie alle Pflichtfelder mit einer gültigen geschäftlichen E-Mail-Adresse aus.",
+    "thankYouTitle": "Anfrage erfolgreich vorbereitet",
+    "thankYouDesc": "Vielen Dank. Unser Ingenieurteam bearbeitet Projektanfragen unter sales@100pontoon.com. Sie können Ihre Zusammenfassung auch direkt per E-Mail oder WhatsApp senden.",
+    "openMailClient": "Per E-Mail-Programm senden",
+    "sendWhatsApp": "Per WhatsApp übermitteln",
+    "submitAnother": "Weitere Anfrage vorbereiten",
+    "fields": {
+      "name": "Vollständiger Name *",
+      "namePlaceholder": "Ihr Vor- und Nachname",
+      "email": "Geschäftliche E-Mail *",
+      "emailPlaceholder": "name@unternehmen.de",
+      "company": "Unternehmen / EPC-Organisation",
+      "companyPlaceholder": "Firmen- oder Projektname",
+      "phone": "Telefon / WhatsApp",
+      "phonePlaceholder": "+1 (786) 408-2951",
+      "interest": "Systemkategorie",
+      "selectCategory": "Zielsystem auswählen",
+      "interestFpv": "FPV-O&M-Wartungsstege & Wechselrichter-Decks",
+      "interestWorkboat": "Gewerbliche Arbeitsboot-Schwimmstege",
+      "interestMarina": "Modulare Schwimmstege & Marinas",
+      "interestSolar": "Floating-Solar-PV-Trägersysteme",
+      "interestHardware": "316L-Verankerung & Aluminium-Gangways",
+      "message": "Projektspezifikationen *",
+      "messagePlaceholder": "Bitte nennen Sie Maße (L × B), Nutzlast (kg/m²), Wassertiefe / Wellenhöhe, Zielhafen und gewünschten Liefertermin...",
+      "submit": "Technische Anfrage absenden"
+    }
+  },
+  "subPages": {
+    "industriesEyebrow": "Branchen",
+    "industriesHeading": "Schwimmende Infrastruktur für jeden Wassersektor",
+    "industriesDesc": "Von Floating-Solar-Speicherbecken bis zu gewerblichen Arbeitshäfen – erfahren Sie, wie modulare UV15-HMWHDPE-Systeme im Einsatz überzeugen.",
+    "industriesCta": "Projektanforderungen besprechen",
+    "applicationsLabel": "Typische Anwendungen",
+    "aboutEyebrow": "Über PontoonPro",
+    "aboutHeading": "Präzise HMWHDPE-Schwimmsysteme für den Wasserbau",
+    "aboutDesc": "Wir liefern modulare Schwimmpontons, FPV-Wartungsstege und Arbeitsboot-Anleger mit nachvollziehbaren physikalischen Kennwerten und weltweiter Exportlogistik.",
+    "aboutCta": "Projektanfrage starten",
+    "factoryEyebrow": "Fertigung",
+    "factoryHeading": "Blasform-Fertigungsprozess für HMWHDPE",
+    "factoryDesc": "Kontrollierte Neuwarenauswahl, gleichmäßige Wandstärken, Chargen-Auftriebsprüfungen und containeroptimierte Exportverpackung.",
+    "qualityEyebrow": "Qualitätskontrolle",
+    "qualityHeading": "Chargenprüfungen & Werkstoffverifikation",
+    "qualityDesc": "Wareneingangsprüfung der HDPE-Chargen, Maßkontrolle, UV-Referenzprüfungen und Korrosionskontrolle der 316L-Komponenten.",
+    "certsEyebrow": "Normen & Prüfungen",
+    "certsHeading": "Technische Normen & Prüfreferenzen",
+    "certsDesc": "Unsere Kunststoffe und Verbindungselemente orientieren sich an anerkannten internationalen Prüfverfahren. Chargenbezogene Prüfberichte sind projektbezogen verfügbar.",
+    "resourcesEyebrow": "Ingenieur-Ressourcen",
+    "resourcesHeading": "Werkzeuge & Leitfäden für Wasserbauprojekte",
+    "resourcesDesc": "Interaktiver Auftriebsrechner, Verankerungsgrundlagen und Werkstoffvergleiche für Planungsbüros und EPC-Teams.",
+    "blogEyebrow": "Fachbibliothek",
+    "blogHeading": "Fachartikel zu Wasserbau & Floating-Solar",
+    "blogDesc": "Praxisbeiträge zu Verankerungslasten, UV15-HMWHDPE-Stabilisierung, FPV-O&M-Zugängen und der Materialwahl im Stegbau.",
+    "readArticle": "Artikel lesen",
+    "backToBlog": "Zurück zu den Fachartikeln"
+  }
+}

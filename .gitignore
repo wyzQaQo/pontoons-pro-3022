@@ -1,7 +1,13 @@
 node_modules/
 .next/
+.open-next/
+.wrangler/
 out/
 dist/
 .vercel/
+tsconfig.tsbuildinfo
 *.log
 .DS_Store
+.env*
+_contact_sheet*.jpg
+_img_manifest*.json

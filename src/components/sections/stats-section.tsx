@@ -2,42 +2,46 @@
 
 import { motion } from "motion/react"
 import { SectionHeading } from "@/components/ui/section-heading"
-import { AnimatedCounter } from "@/components/ui/animated-counter"
-import { Globe, Building2, Package, Anchor } from "lucide-react"
+import { Gauge, Layers, Thermometer, Anchor } from "lucide-react"
+import type { Locale } from "@/lib/i18n"
+import { getMessages } from "@/lib/messages"
 
-const stats = [
-  { icon: <Globe size={24} />, value: 60, suffix: "+", label: "Countries Served" },
-  { icon: <Building2 size={24} />, value: 1200, suffix: "+", label: "Projects Delivered" },
-  { icon: <Package size={24} />, value: 5000000, suffix: "+", label: "Pontoons Produced" },
-  { icon: <Anchor size={24} />, value: 300, suffix: "+", label: "Marina Installations" },
+const icons = [
+  <Gauge key="gauge" size={24} aria-hidden="true" />,
+  <Layers key="layers" size={24} aria-hidden="true" />,
+  <Thermometer key="temp" size={24} aria-hidden="true" />,
+  <Anchor key="anchor" size={24} aria-hidden="true" />,
 ]
 
-export function StatsSection() {
+export function StatsSection({ locale = "en" }: { locale?: Locale }) {
+  const b = getMessages(locale).benchmarks
+
   return (
-    <section className="relative py-24 md:py-32">
+    <section className="relative py-20 md:py-28 cv-auto">
       <div className="absolute inset-0 ocean-radial pointer-events-none" />
       <div className="max-w-[1400px] mx-auto px-4 md:px-8">
         <SectionHeading
-          heading="Trusted Worldwide"
-          description="From private beach villas in the Maldives to utility-scale infrastructure in the Middle East, our pontoons float on every continent."
+          eyebrow={b.eyebrow}
+          heading={b.heading}
+          description={b.description}
           align="center"
         />
 
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-          {stats.map((stat, i) => (
+        <div className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-5 max-w-5xl mx-auto">
+          {b.items.map((stat, i) => (
             <motion.div
               key={stat.label}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.4, delay: i * 0.1 }}
+              transition={{ duration: 0.4, delay: i * 0.08 }}
               className="glass-card p-6 text-center group"
             >
               <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4 text-primary group-hover:bg-primary/15 transition-colors">
-                {stat.icon}
+                {icons[i % icons.length]}
               </div>
-              <AnimatedCounter end={stat.value} suffix={stat.suffix} className="text-3xl md:text-4xl" />
-              <p className="text-xs text-white/40 mt-2">{stat.label}</p>
+              <p className="text-2xl md:text-3xl font-bold text-gradient">{stat.value}</p>
+              <p className="text-xs text-white/50 mt-2">{stat.label}</p>
             </motion.div>
           ))}
         </div>

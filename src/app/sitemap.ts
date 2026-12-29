@@ -1,47 +1,79 @@
-import { siteConfig } from "@/config/site"
 import { products, productCategories } from "@/config/products"
 import { getAllArticles } from "@/lib/articles"
+import { SUPPORTED_LOCALES, absoluteLocaleUrl, type Locale } from "@/lib/i18n"
 import type { MetadataRoute } from "next"
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = siteConfig.url
+function buildHreflangMap(path: string): Record<string, string> {
+  return {
+    en: absoluteLocaleUrl("en", path),
+    es: absoluteLocaleUrl("es", path),
+    fr: absoluteLocaleUrl("fr", path),
+    de: absoluteLocaleUrl("de", path),
+    "x-default": absoluteLocaleUrl("en", path),
+  }
+}
 
-  const staticPages = [
-    { url: baseUrl, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 1 },
-    { url: `${baseUrl}/products`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.9 },
-    { url: `${baseUrl}/industries`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.7 },
-    { url: `${baseUrl}/about`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.7 },
-    { url: `${baseUrl}/factory`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.6 },
-    { url: `${baseUrl}/quality`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.6 },
-    { url: `${baseUrl}/certificates`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.6 },
-    { url: `${baseUrl}/resources`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.8 },
-    { url: `${baseUrl}/resources/calculator`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 },
-    { url: `${baseUrl}/contact`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 },
-    { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 },
-    { url: `${baseUrl}/privacy-policy`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.3 },
-    { url: `${baseUrl}/terms-of-service`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.3 },
+function expandLocalizedEntries(
+  path: string,
+  changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"],
+  priority: number,
+  lastModified: Date = new Date()
+): MetadataRoute.Sitemap {
+  const languages = buildHreflangMap(path)
+  return SUPPORTED_LOCALES.map((locale: Locale) => ({
+    url: absoluteLocaleUrl(locale, path),
+    lastModified,
+    changeFrequency,
+    priority: locale === "en" ? priority : Number(Math.max(0.3, priority - 0.05).toFixed(2)),
+    alternates: { languages },
+  }))
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const staticDefs: {
+    path: string
+    freq: MetadataRoute.Sitemap[number]["changeFrequency"]
+    priority: number
+  }[] = [
+    { path: "/", freq: "weekly", priority: 1.0 },
+    { path: "/products", freq: "weekly", priority: 0.9 },
+    { path: "/industries", freq: "monthly", priority: 0.8 },
+    { path: "/about", freq: "monthly", priority: 0.7 },
+    { path: "/factory", freq: "monthly", priority: 0.6 },
+    { path: "/quality", freq: "monthly", priority: 0.6 },
+    { path: "/certificates", freq: "monthly", priority: 0.6 },
+    { path: "/resources", freq: "weekly", priority: 0.8 },
+    { path: "/resources/calculator", freq: "monthly", priority: 0.85 },
+    { path: "/contact", freq: "monthly", priority: 0.85 },
+    { path: "/blog", freq: "weekly", priority: 0.75 },
+    { path: "/privacy-policy", freq: "yearly", priority: 0.3 },
+    { path: "/terms-of-service", freq: "yearly", priority: 0.3 },
   ]
 
-  const categoryPages = productCategories.map((cat) => ({
-    url: `${baseUrl}/products/${cat.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "weekly" as const,
-    priority: 0.8,
-  }))
+  const staticEntries = staticDefs.flatMap((d) =>
+    expandLocalizedEntries(d.path, d.freq, d.priority)
+  )
 
-  const productPages = products.map((product) => ({
-    url: `${baseUrl}/products/${product.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }))
+  const categoryEntries = productCategories.flatMap((cat) =>
+    expandLocalizedEntries(`/products/${cat.slug}`, "weekly", 0.85)
+  )
 
-  const articlePages = getAllArticles().map((article) => ({
-    url: `${baseUrl}/blog/${article.slug}`,
-    lastModified: article.date ? new Date(article.date) : new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }))
+  const productEntries = products.flatMap((product) =>
+    expandLocalizedEntries(
+      `/products/${product.slug}`,
+      "monthly",
+      product.blueOcean ? 0.9 : 0.75
+    )
+  )
 
-  return [...staticPages, ...categoryPages, ...productPages, ...articlePages]
+  const articleEntries = getAllArticles().flatMap((article) =>
+    expandLocalizedEntries(
+      `/blog/${article.slug}`,
+      "monthly",
+      0.7,
+      article.date ? new Date(article.date) : new Date()
+    )
+  )
+
+  return [...staticEntries, ...categoryEntries, ...productEntries, ...articleEntries]
 }

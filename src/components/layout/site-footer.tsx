@@ -1,76 +1,208 @@
 import Link from "next/link"
 import { siteConfig } from "@/config/site"
-import { Anchor, Mail, Phone, MapPin } from "lucide-react"
+import { SUPPORTED_LOCALES, LOCALE_LABELS, localePath, type Locale } from "@/lib/i18n"
+import { getMessages } from "@/lib/messages"
+import { Anchor, Mail, MessageCircle, Globe } from "lucide-react"
 
-export function SiteFooter() {
+export function SiteFooter({ locale }: { locale: Locale }) {
+  const f = getMessages(locale).footer
+
   return (
-    <footer className="border-t border-white/5 bg-background">
-      <div className="max-w-[1400px] mx-auto px-4 md:px-8 py-16 md:py-24">
+    <footer className="border-t border-white/5 bg-background cv-auto">
+      <div className="max-w-[1400px] mx-auto px-4 md:px-8 py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           <div className="lg:col-span-2">
-            <Link href="/" className="flex items-center gap-2.5 mb-4">
+            <Link href={localePath(locale, "/")} className="flex items-center gap-2.5 mb-4">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-                <Anchor size={16} className="text-white" />
+                <Anchor size={16} className="text-white" aria-hidden="true" />
               </div>
-              <span className="text-lg font-bold">{siteConfig.name}<span className="text-primary">.</span></span>
+              <span className="text-lg font-bold">
+                {siteConfig.name}
+                <span className="text-primary">.</span>
+              </span>
             </Link>
-            <p className="text-sm text-white/40 max-w-sm leading-relaxed mb-6">
-              Premium HDPE modular floating pontoon systems for marinas, resorts, floating solar farms, and industrial marine platforms worldwide.
-            </p>
-            <div className="flex items-center gap-3">
-              <a href={siteConfig.links.linkedin} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full glass flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="LinkedIn">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-white/50"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
-              </a>
-              <a href={siteConfig.links.youtube} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full glass flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="YouTube">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-white/50"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29.94 29.94 0 0 0 1 12a29.94 29.94 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.94 2C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2A29.94 29.94 0 0 0 23 12a29.94 29.94 0 0 0-.46-5.58z" /><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" /></svg>
-              </a>
+            <p className="text-sm text-white/50 max-w-sm leading-relaxed mb-6">{f.description}</p>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <Globe size={14} className="text-white/40" aria-hidden="true" />
+              {SUPPORTED_LOCALES.map((loc) => (
+                <Link
+                  key={loc}
+                  href={localePath(loc, "/")}
+                  hrefLang={loc}
+                  className={`px-2.5 py-1 rounded-full text-xs font-medium transition-colors ${
+                    loc === locale
+                      ? "bg-primary/15 text-primary border border-primary/25"
+                      : "glass text-white/55 hover:text-white"
+                  }`}
+                >
+                  {LOCALE_LABELS[loc].native}
+                </Link>
+              ))}
             </div>
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/30 mb-4">Products</h4>
-            <ul className="space-y-3">
-              <li><Link href="/products/floating-docks" className="text-sm text-white/50 hover:text-white transition-colors">Floating Docks</Link></li>
-              <li><Link href="/products/industrial-platforms" className="text-sm text-white/50 hover:text-white transition-colors">Industrial Platforms</Link></li>
-              <li><Link href="/products/floating-solar" className="text-sm text-white/50 hover:text-white transition-colors">Floating Solar PV</Link></li>
-              <li><Link href="/products/accessories" className="text-sm text-white/50 hover:text-white transition-colors">Accessories</Link></li>
+            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/35 mb-4">
+              {f.productsHeading}
+            </h3>
+            <ul className="space-y-2.5">
+              <li>
+                <Link
+                  href={localePath(locale, "/products/fpv-om-walkway-fw500")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.fpvWalkways}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/products/workboat-berthing-dock-wb700")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.workboatDocks}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/products/floating-docks")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.floatingDocks}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/products/floating-solar")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.floatingSolar}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/products/accessories")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.accessories}
+                </Link>
+              </li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/30 mb-4">Company</h4>
-            <ul className="space-y-3">
-              <li><Link href="/about" className="text-sm text-white/50 hover:text-white transition-colors">About Us</Link></li>
-              <li><Link href="/factory" className="text-sm text-white/50 hover:text-white transition-colors">Factory Tour</Link></li>
-              <li><Link href="/quality" className="text-sm text-white/50 hover:text-white transition-colors">Quality Control</Link></li>
-              <li><Link href="/certificates" className="text-sm text-white/50 hover:text-white transition-colors">Certifications</Link></li>
-              <li><Link href="/blog" className="text-sm text-white/50 hover:text-white transition-colors">Blog</Link></li>
+            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/35 mb-4">
+              {f.companyHeading}
+            </h3>
+            <ul className="space-y-2.5">
+              <li>
+                <Link
+                  href={localePath(locale, "/about")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.aboutUs}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/factory")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.manufacturing}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/quality")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.qualityControl}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/certificates")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.standards}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/resources/calculator")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.calculator}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={localePath(locale, "/blog")}
+                  className="text-sm text-white/55 hover:text-white transition-colors"
+                >
+                  {f.blog}
+                </Link>
+              </li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/30 mb-4">Contact</h4>
+            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white/35 mb-4">
+              {f.contactHeading}
+            </h3>
             <ul className="space-y-3">
-              <li className="flex items-center gap-2 text-sm text-white/50">
-                <Mail size={13} /> {siteConfig.contact.email}
+              <li>
+                <a
+                  href={`mailto:${siteConfig.contact.email}`}
+                  className="flex items-center gap-2 text-sm text-white/65 hover:text-primary transition-colors"
+                >
+                  <Mail size={14} className="text-primary shrink-0" aria-hidden="true" />
+                  <span>{siteConfig.contact.email}</span>
+                </a>
               </li>
-              <li className="flex items-center gap-2 text-sm text-white/50">
-                <Phone size={13} /> {siteConfig.contact.phone}
+              <li>
+                <a
+                  href={siteConfig.contact.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-sm text-white/65 hover:text-emerald-400 transition-colors"
+                >
+                  <MessageCircle size={14} className="text-emerald-400 shrink-0" aria-hidden="true" />
+                  <span>{siteConfig.contact.whatsappDisplay}</span>
+                </a>
               </li>
-              <li className="flex items-start gap-2 text-sm text-white/50">
-                <MapPin size={13} className="mt-0.5 shrink-0" /> {siteConfig.contact.address}
+              <li className="pt-1">
+                <a
+                  href={siteConfig.contact.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20 transition-colors"
+                >
+                  <MessageCircle size={13} aria-hidden="true" />
+                  {f.whatsappCta}
+                </a>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-white/25">
-            &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+          <p className="text-xs text-white/35">
+            &copy; {new Date().getFullYear()} {siteConfig.name} ({siteConfig.domain}). {f.rights}
           </p>
           <div className="flex items-center gap-6">
-            <Link href="/privacy-policy" className="text-xs text-white/25 hover:text-white/40 transition-colors">Privacy Policy</Link>
-            <Link href="/terms-of-service" className="text-xs text-white/25 hover:text-white/40 transition-colors">Terms of Service</Link>
+            <Link
+              href={localePath(locale, "/privacy-policy")}
+              className="text-xs text-white/35 hover:text-white/65 transition-colors"
+            >
+              {f.privacy}
+            </Link>
+            <Link
+              href={localePath(locale, "/terms-of-service")}
+              className="text-xs text-white/35 hover:text-white/65 transition-colors"
+            >
+              {f.terms}
+            </Link>
           </div>
         </div>
       </div>

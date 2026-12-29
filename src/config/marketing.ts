@@ -1,5 +1,3 @@
-import { siteConfig } from "./site"
-
 export interface NavItem {
   title: string
   href: string
@@ -22,12 +20,14 @@ export const marketingConfig: MarketingConfig = {
       title: "Solutions",
       href: "/products",
       children: [
+        { title: "FPV O&M Walkways", href: "/products/fpv-om-walkway-fw500" },
+        { title: "Workboat Floating Docks", href: "/products/workboat-berthing-dock-wb700" },
+        { title: "Floating Solar PV", href: "/products/floating-solar" },
+        { title: "─", href: "#divider" },
         { title: "Floating Dock Systems", href: "/products/floating-docks" },
         { title: "Modular Pontoon Cubes", href: "/products/standard-modular-pontoon-pp5050" },
         { title: "Jet Ski Drive-On Docks", href: "/products/jet-ski-drive-on-dock-jd300" },
-        { title: "─", href: "#" },
         { title: "Industrial Platforms", href: "/products/industrial-platforms" },
-        { title: "Floating Solar PV", href: "/products/floating-solar" },
         { title: "All Products", href: "/products" },
       ],
     },
@@ -39,20 +39,19 @@ export const marketingConfig: MarketingConfig = {
       title: "Resources",
       href: "/resources",
       children: [
-        { title: "Technical Library", href: "/resources" },
+        { title: "Engineering Resources", href: "/resources" },
         { title: "Buoyancy Calculator", href: "/resources/calculator" },
-        { title: "Installation Guides", href: "/resources/installation" },
-        { title: "Case Studies", href: "/resources/case-studies" },
+        { title: "Technical Articles", href: "/blog" },
       ],
     },
     {
       title: "About",
       href: "/about",
       children: [
-        { title: "Our Story", href: "/about" },
-        { title: "Factory Tour", href: "/factory" },
+        { title: "About PontoonPro", href: "/about" },
+        { title: "Manufacturing Process", href: "/factory" },
         { title: "Quality Control", href: "/quality" },
-        { title: "Certifications", href: "/certificates" },
+        { title: "Standards & Testing", href: "/certificates" },
       ],
     },
     {

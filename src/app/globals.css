@@ -11,8 +11,8 @@
   --color-accent-glow: rgba(255, 107, 53, 0.3);
   --color-success: #10B981;
   --color-text-primary: #FFFFFF;
-  --color-text-secondary: rgba(255, 255, 255, 0.6);
-  --color-text-muted: rgba(255, 255, 255, 0.35);
+  --color-text-secondary: rgba(255, 255, 255, 0.65);
+  --color-text-muted: rgba(255, 255, 255, 0.4);
   --color-border: rgba(255, 255, 255, 0.08);
   --color-border-strong: rgba(255, 255, 255, 0.15);
   --color-glass-bg: rgba(255, 255, 255, 0.03);
@@ -23,6 +23,17 @@
   --radius-card: 16px;
   --radius-button: 9999px;
   --radius-input: 8px;
+}
+
+/* 1. Cross-document View Transitions (Modern Web Guidance) */
+@view-transition {
+  navigation: auto;
+}
+
+/* 4. Smooth intrinsic size animations for <details> disclosures */
+:root {
+  interpolate-size: allow-keywords;
+  color-scheme: dark;
 }
 
 * {
@@ -39,6 +50,141 @@ body {
   background-color: var(--color-background);
   color: var(--color-text-primary);
   overflow-x: hidden;
+}
+
+/* 2. Modern balanced headings and pretty paragraphs */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* 3. Content-visibility for below-the-fold sections */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* 4b. Smooth <details> height animation with interpolate-size */
+details.mwg-details::details-content {
+  block-size: 0;
+  overflow: clip;
+  opacity: 0;
+  transition:
+    block-size 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.25s ease,
+    content-visibility 0.3s allow-discrete;
+}
+
+details.mwg-details[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
+
+/* 5. Modern form validation (:user-invalid / :has(:user-invalid)) & auto-growing textarea */
+textarea.mwg-textarea,
+form textarea {
+  field-sizing: content;
+  min-block-size: 7.5rem;
+  max-block-size: 24rem;
+}
+
+form :is(input, select, textarea):user-invalid {
+  border-color: rgba(248, 113, 113, 0.75);
+  box-shadow: 0 0 0 2px rgba(248, 113, 113, 0.18);
+}
+
+form :is(input, select, textarea):user-valid {
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+form:has(:user-invalid) .form-validation-hint {
+  display: block;
+}
+
+/* 6. Container queries for modular card wrappers */
+.card-cq {
+  container-type: inline-size;
+}
+
+@container (max-width: 340px) {
+  .card-cq-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 7a. Pure CSS Scroll-Driven Progress Indicator */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 70;
+  background: linear-gradient(90deg, #00D4FF 0%, #0077B6 55%, #FF6B35 100%);
+  transform-origin: 0% 50%;
+  transform: scaleX(0);
+  pointer-events: none;
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  .scroll-progress-bar {
+    display: block;
+    animation: mwg-scroll-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+@keyframes mwg-scroll-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* 7b. Native Popover ("auto") Quick Inquiry Card */
+.quick-inquiry-popover {
+  margin: 0;
+  inset: auto 1.25rem 5.5rem auto;
+  width: min(22rem, calc(100vw - 2.5rem));
+  padding: 0;
+  border: 1px solid rgba(0, 212, 255, 0.25);
+  border-radius: 1.25rem;
+  background: rgba(10, 22, 40, 0.96);
+  color: #ffffff;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  transition:
+    opacity 0.22s ease,
+    transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+    overlay 0.22s allow-discrete,
+    display 0.22s allow-discrete;
+}
+
+.quick-inquiry-popover:popover-open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .quick-inquiry-popover:popover-open {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+.quick-inquiry-popover::backdrop {
+  background: rgba(5, 13, 20, 0.35);
 }
 
 ::selection {
@@ -69,7 +215,7 @@ body {
 }
 
 .glass-strong {
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(10, 22, 40, 0.92);
   backdrop-filter: blur(32px) saturate(180%);
   -webkit-backdrop-filter: blur(32px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -198,27 +344,6 @@ body {
     transform: scale(1);
   }
 }
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-12px); }
-}
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
-  }
-  50% {
-    box-shadow: 0 0 40px rgba(0, 212, 255, 0.3);
-  }
-}
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
-}
-@keyframes wave {
-  0%, 100% { transform: translateY(0) rotate(0deg); }
-  25% { transform: translateY(-4px) rotate(0.5deg); }
-  75% { transform: translateY(4px) rotate(-0.5deg); }
-}
 
 .animate-fade-up {
   animation: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -229,37 +354,14 @@ body {
 .animate-scale-in {
   animation: scale-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-.animate-pulse-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
-}
-.animate-wave {
-  animation: wave 8s ease-in-out infinite;
-}
-
-/* Stagger children */
-.stagger-children > * {
-  opacity: 0;
-  animation: fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-.stagger-children > *:nth-child(1) { animation-delay: 0.05s; }
-.stagger-children > *:nth-child(2) { animation-delay: 0.1s; }
-.stagger-children > *:nth-child(3) { animation-delay: 0.15s; }
-.stagger-children > *:nth-child(4) { animation-delay: 0.2s; }
-.stagger-children > *:nth-child(5) { animation-delay: 0.25s; }
-.stagger-children > *:nth-child(6) { animation-delay: 0.3s; }
-.stagger-children > *:nth-child(7) { animation-delay: 0.35s; }
-.stagger-children > *:nth-child(8) { animation-delay: 0.4s; }
 
 /* Section spacing */
 .section-padding {
-  padding: 96px 0;
+  padding: 88px 0;
 }
 @media (min-width: 768px) {
   .section-padding {
-    padding: 128px 0;
+    padding: 112px 0;
   }
 }
 
@@ -311,11 +413,21 @@ body {
   opacity: 1;
 }
 
+/* Reduced motion protection for all modern & custom animations */
 @media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
-  .noise-overlay { display: none; }
+  .scroll-progress-bar {
+    display: none !important;
+  }
+  .noise-overlay {
+    display: none;
+  }
 }

@@ -1,16 +1,18 @@
-import { BuoyancyCalculator } from "@/components/interactive/buoyancy-calculator"
 import type { Metadata } from "next"
-import { siteConfig } from "@/config/site"
+import { BuoyancyCalculator } from "@/components/interactive/buoyancy-calculator"
+import { buildSectionMetadata } from "@/lib/metadata-helpers"
 
-export const metadata: Metadata = {
-  title: "Buoyancy & Area Calculator",
-  description: "Calculate required HDPE pontoons, connectors, load capacity, and estimated shipping volume for any floating platform dimensions. Generate a complete RFQ in one click.",
-}
+export const metadata: Metadata = buildSectionMetadata(
+  "en",
+  "/resources/calculator",
+  "calculatorTitle",
+  "calculatorDesc"
+)
 
 export default function CalculatorPage() {
   return (
-    <div className="pt-24">
-      <BuoyancyCalculator />
+    <div className="pt-20">
+      <BuoyancyCalculator locale="en" />
     </div>
   )
 }

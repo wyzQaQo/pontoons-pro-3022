@@ -1,61 +1,50 @@
 "use client"
 
 import Link from "next/link"
-import { Anchor, Box, Waves, ArrowRight } from "lucide-react"
+import { Sun, Ship, Box, Anchor, ArrowRight } from "lucide-react"
+import { localePath, type Locale } from "@/lib/i18n"
+import { getMessages } from "@/lib/messages"
 
-const pillarLinks = [
-  {
-    keyword: "Floating Dock Systems",
-    anchor: "floating dock systems for marinas and waterfronts",
-    href: "/products/floating-docks",
-    description:
-      "Complete modular floating dock solutions for yacht marinas, residential waterfronts, and commercial applications.",
-    icon: <Anchor size={18} />,
-    color: "text-primary border-primary/20 hover:border-primary/50",
-  },
-  {
-    keyword: "Modular Pontoon Cubes",
-    anchor: "HDPE modular pontoon cubes (50x50x40cm)",
-    href: "/products/standard-modular-pontoon-pp5050",
-    description:
-      "The industry-standard building block. Virgin HDPE, UV15 stabilized, 350kg buoyancy per unit.",
-    icon: <Box size={18} />,
-    color: "text-accent border-accent/20 hover:border-accent/50",
-  },
-  {
-    keyword: "Jet Ski Drive-On Docks",
-    anchor: "jet ski and PWC drive-on docking platforms",
-    href: "/products/jet-ski-drive-on-dock-jd300",
-    description:
-      "Sloped-entry docking for personal watercraft. Keep your hull completely out of water, zero maintenance.",
-    icon: <Waves size={18} />,
-    color: "text-secondary border-secondary/20 hover:border-secondary/50",
-  },
+const linkIcons = [
+  <Sun key="sun" size={18} aria-hidden="true" />,
+  <Ship key="ship" size={18} aria-hidden="true" />,
+  <Box key="box" size={18} aria-hidden="true" />,
+  <Anchor key="anchor" size={18} aria-hidden="true" />,
 ]
 
-export function InternalLinkingSection({ excludeSlug }: { excludeSlug?: string }) {
-  const links = pillarLinks.filter((l) => l.href !== excludeSlug)
+export function InternalLinkingSection({
+  excludeSlug,
+  locale = "en",
+}: {
+  excludeSlug?: string
+  locale?: Locale
+}) {
+  const m = getMessages(locale)
+  const links = m.coreSolutions.cards.filter((card) => card.href !== excludeSlug)
 
   return (
     <div className="mb-20">
-      <h2 className="text-xl font-bold mb-6">Explore Related PontoonPro Solutions</h2>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {links.map((link) => (
+      <h2 className="text-xl font-bold mb-6">{m.productsPage.relatedHeading}</h2>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {links.slice(0, 3).map((card, i) => (
           <Link
-            key={link.keyword}
-            href={link.href}
-            className={`group glass-card p-5 flex items-start gap-4 border transition-all duration-300 ${link.color}`}
+            key={card.href}
+            href={localePath(locale, card.href)}
+            className="group glass-card p-5 flex items-start gap-4 border border-white/10 hover:border-primary/40 transition-all duration-300"
           >
-            <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center shrink-0 mt-0.5">
-              {link.icon}
+            <div className="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0 mt-0.5">
+              {linkIcons[i % linkIcons.length]}
             </div>
             <div className="min-w-0">
-              <h4 className="font-semibold text-sm mb-1 group-hover:text-white transition-colors">
-                {link.keyword}
-              </h4>
-              <p className="text-xs text-white/40 leading-relaxed mb-2">{link.description}</p>
-              <span className="text-xs font-medium flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity translate-x-0 group-hover:translate-x-1 transition-transform">
-                View {link.anchor} <ArrowRight size={12} />
+              <h3 className="font-semibold text-sm mb-1 group-hover:text-primary transition-colors">
+                {card.title}
+              </h3>
+              <p className="text-xs text-white/45 leading-relaxed mb-2 line-clamp-2">
+                {card.description}
+              </p>
+              <span className="text-xs font-semibold text-primary inline-flex items-center gap-1">
+                {m.coreSolutions.explore}
+                <ArrowRight size={12} className="transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
               </span>
             </div>
           </Link>

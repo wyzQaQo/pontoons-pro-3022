@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "homeTitle": "Modular HDPE Pontoons, FPV Walkways & Workboat Docks",
+    "homeDesc": "UV15 HMWHDPE modular floating pontoons, floating solar FPV O&M walkways, and commercial workboat docks with 350+ kg/m² buoyancy and 316L mooring.",
+    "productsTitle": "HDPE Pontoons, FPV Walkways & Workboat Docks Catalog",
+    "productsDesc": "Explore modular HDPE pontoon cubes, floating solar FPV O&M walkways, commercial workboat docks, and 316L marine mooring hardware.",
+    "industriesTitle": "Marine & Floating Solar Industries | PontoonPro",
+    "industriesDesc": "Modular HDPE floating platforms for utility-scale floating solar reservoirs, commercial workboat ports, marinas, and waterfront infrastructure.",
+    "aboutTitle": "About PontoonPro | HDPE Marine Infrastructure",
+    "aboutDesc": "Engineering-focused supplier of UV15-stabilized HMWHDPE modular pontoons, FPV O&M walkways, and 316L marine mooring systems worldwide.",
+    "factoryTitle": "HMWHDPE Manufacturing & Molding Workflow",
+    "factoryDesc": "Inspect our virgin HMWHDPE blow-molding workflow, batch buoyancy load checks, UV15 resin verification, and export container packaging.",
+    "qualityTitle": "Quality Control & Material Testing Standards",
+    "qualityDesc": "Review our HMWHDPE material verification protocols: ASTM G154 UV weathering, ASTM B117 salt spray, ISO 1183 resin checks, and batch load testing.",
+    "certificatesTitle": "Engineering Standards & Compliance Testing",
+    "certificatesDesc": "Marine polymer and hardware testing reference covering ISO 9001 quality management, ASTM G154 UV resistance, ASTM B117 salt spray, and RoHS/REACH.",
+    "resourcesTitle": "Marine Engineering Resources & Buoyancy Tools",
+    "resourcesDesc": "Access our buoyancy calculator, FPV mooring design notes, and HDPE pontoon installation guides for marine contractors and EPC teams.",
+    "calculatorTitle": "HDPE Pontoon Buoyancy & Area Calculator",
+    "calculatorDesc": "Calculate required HMWHDPE pontoons, interlocking pins, 316L side bolts, buoyancy reserve, and shipping CBM for FPV walkways and workboat docks.",
+    "contactTitle": "Request Engineering Quote | PontoonPro",
+    "contactDesc": "Contact our marine engineering team at sales@100pontoon.com or WhatsApp +1 (786) 408-2951 for FPV walkways, workboat docks, and pontoon quotes.",
+    "blogTitle": "Marine & Floating Solar Engineering Guides",
+    "blogDesc": "Technical articles on floating solar mooring loads, HDPE vs concrete docks, UV15 marine polymer longevity, and commercial dock design.",
+    "privacyTitle": "Privacy Policy | PontoonPro",
+    "privacyDesc": "How PontoonPro (100pontoon.com) collects, processes, and safeguards B2B engineering inquiry and quotation data.",
+    "termsTitle": "Terms of Service | PontoonPro",
+    "termsDesc": "Terms governing technical specifications, quotations, and use of the PontoonPro (100pontoon.com) website."
+  },
+  "nav": {
+    "home": "Home",
+    "solutions": "Solutions",
+    "industries": "Industries",
+    "resources": "Resources",
+    "about": "About",
+    "contact": "Contact",
+    "calculator": "Buoyancy Calculator",
+    "getQuote": "Get Quote",
+    "menuToggle": "Toggle navigation menu",
+    "languageLabel": "Language",
+    "sub": {
+      "fpvWalkways": "FPV O&M Walkways",
+      "workboatDocks": "Workboat Floating Docks",
+      "floatingDocks": "Floating Dock Systems",
+      "modularCubes": "HDPE Pontoon Cubes",
+      "jetSkiDock": "Jet Ski Drive-On Docks",
+      "industrialPlatforms": "Industrial Platforms",
+      "floatingSolar": "Floating Solar PV",
+      "allProducts": "All Products",
+      "techLibrary": "Engineering Resources",
+      "blogGuides": "Technical Articles",
+      "ourStory": "About PontoonPro",
+      "manufacturing": "Manufacturing Process",
+      "qualityControl": "Quality Control",
+      "standards": "Testing & Standards"
+    }
+  },
+  "hero": {
+    "eyebrow": "UV15 Marine & Food-Grade HMWHDPE Engineering",
+    "titlePrefix": "Modular Floating Systems for",
+    "titleHighlight": "FPV Solar & Commercial Docks",
+    "description": "Engineered UV15-stabilized HMWHDPE floating pontoons, floating solar (FPV) O&M walkways, and commercial workboat docks with 350+ kg/m² buoyancy, anti-slip decks, wave-resistant pins, and 316L mooring hardware.",
+    "primaryCta": "Request Engineering Quote",
+    "secondaryCta": "Buoyancy Calculator",
+    "pills": {
+      "fpvWalkway": "FPV O&M Walkways",
+      "workboatDock": "Workboat Docks",
+      "modularCube": "HDPE Pontoon Cubes",
+      "floatingDock": "Marina Docks"
+    },
+    "specs": [
+      { "value": "350+ kg/m²", "label": "Single-Layer Buoyancy" },
+      { "value": "UV15", "label": "Food/Marine HMWHDPE" },
+      { "value": "316L SS", "label": "Marine Mooring Hardware" },
+      { "value": "4:1", "label": "Design Safety Factor" }
+    ]
+  },
+  "coreSolutions": {
+    "eyebrow": "Core Engineering Systems",
+    "heading": "Purpose-Built Modular HDPE Platforms",
+    "description": "Blue-ocean floating solar O&M infrastructure and heavy-duty commercial workboat docks built on interlocking UV15 HMWHDPE blocks.",
+    "explore": "View Specifications",
+    "cards": [
+      {
+        "keyword": "FPV O&M Walkway",
+        "title": "FPV O&M Modular Floating Walkway FW-500",
+        "subtitle": "Utility-scale floating solar maintenance catwalks",
+        "description": "Drinking-water-safe UV15 HMWHDPE O&M walkways with integrated DC/AC cable routing, molded anti-slip wet grip, wave-damping interlocking pins, and 316L mooring brackets.",
+        "href": "/products/fpv-om-walkway-fw500",
+        "image": "/images/products/fpv-walkway-1.webp",
+        "alt": "Modular HDPE floating solar FPV O&M maintenance walkway spanning across a water reservoir",
+        "stats": [
+          { "value": "350 kg/m²", "label": "Buoyancy" },
+          { "value": "COF ≥0.65", "label": "Wet Anti-Slip" },
+          { "value": "316L SS", "label": "Anchoring" }
+        ]
+      },
+      {
+        "keyword": "Workboat Dock",
+        "title": "Commercial Workboat Floating Dock WB-700",
+        "subtitle": "Heavy-duty berthing for utility & service craft",
+        "description": "Double-layer capable HMWHDPE berthing dock rated up to 700 kg/m² buoyancy with impact rub-rails, high-shear locking pins, and 316L cast mooring cleats for harbor and patrol craft.",
+        "href": "/products/workboat-berthing-dock-wb700",
+        "image": "/images/products/workboat-dock-1.webp",
+        "alt": "Commercial workboat moored alongside a modular HDPE floating dock in harbor waters",
+        "stats": [
+          { "value": "700 kg/m²", "label": "Double-Layer" },
+          { "value": "50 kN", "label": "316L Cleats" },
+          { "value": "Wave-Flex", "label": "Pin Joints" }
+        ]
+      },
+      {
+        "keyword": "Modular Pontoon",
+        "title": "HDPE Modular Pontoon Cube PP-5050",
+        "subtitle": "Standard 500x500x400 mm marine building block",
+        "description": "Blow-molded virgin HMWHDPE pontoon cube with UV15 stabilization, 4-corner interlocking lugs, and 350 kg/m² single-layer buoyancy for marinas, walkways, and waterfront platforms.",
+        "href": "/products/standard-modular-pontoon-pp5050",
+        "image": "/images/solutions/floating-dock.webp",
+        "alt": "Interlocking modular HDPE pontoon cubes forming a straight floating walkway across calm coastal water",
+        "stats": [
+          { "value": "50x50x40cm", "label": "Module Size" },
+          { "value": "350 kg/m²", "label": "Buoyancy" },
+          { "value": "UV15", "label": "Stabilized" }
+        ]
+      },
+      {
+        "keyword": "FPV Inverter Deck",
+        "title": "FPV Inverter & Cable-Routing Deck FP-1200",
+        "subtitle": "High-reserve floating service platform for reservoirs",
+        "description": "Reinforced 1,000 kg/m² reserve-buoyancy HDPE service deck for central/string inverters, combiner skids, and O&M carts with recessed cable bridges and 316L mounting rails.",
+        "href": "/products/fpv-inverter-transformer-platform-fp1200",
+        "image": "/images/products/fpv-inverter-1.webp",
+        "alt": "High-buoyancy modular HDPE pontoon platform supporting floating solar power equipment on a reservoir",
+        "stats": [
+          { "value": "1,000 kg/m²", "label": "Buoyancy" },
+          { "value": "4:1", "label": "Safety Factor" },
+          { "value": "UV15", "label": "Reservoir Safe" }
+        ]
+      }
+    ]
+  },
+  "marquee": {
+    "label": "Material & Engineering Reference Standards",
+    "items": [
+      "UV15 Marine HMWHDPE",
+      "Food-Grade Low Leachate",
+      "350+ kg/m² Buoyancy",
+      "316L Stainless Mooring",
+      "ASTM G154 UV Tested",
+      "ASTM B117 Salt Spray",
+      "ISO 9001 Process Control",
+      "ISO 1183 Resin QC",
+      "4:1 Safety Factor",
+      "RoHS & REACH Compliant"
+    ]
+  },
+  "calculator": {
+    "eyebrow": "Engineering Sizing Tool",
+    "heading": "Buoyancy & Bill-of-Materials Calculator",
+    "description": "Estimate required HMWHDPE modules, wave-resistant connecting pins, 316L side bolts, reserve buoyancy, and container volume for your floating dock or FPV walkway.",
+    "dimensionsTitle": "Platform Dimensions",
+    "dimensionsSubtitle": "Select system profile and footprint",
+    "dockTypeLabel": "System Profile",
+    "types": {
+      "fpv": "FPV O&M Walkway",
+      "workboat": "Workboat Dock",
+      "standard": "Standard Dock",
+      "industrial": "Heavy Platform"
+    },
+    "lengthLabel": "Length (meters)",
+    "widthLabel": "Width (meters)",
+    "generateRfq": "Request BOM & Engineering Quote",
+    "resultsTitle": "Estimated Bill of Materials",
+    "areaLabel": "Deck Area",
+    "pontoonsLabel": "HDPE Modules",
+    "buoyancyLabel": "Total Buoyancy",
+    "tonsUnit": "tons",
+    "pinsLabel": "Locking Pins",
+    "boltsLabel": "316L Side Bolts",
+    "cbmLabel": "Est. Shipping CBM",
+    "capacityHeading": "Operational Guidance",
+    "capacityFpv": "Supports continuous O&M crew access, panel-washing carts, and integrated DC/AC cable routing along reservoirs.",
+    "capacityWorkboat": "Double-layer workboat profile sized for commercial utility craft berthing, impact fenders, and 316L cleats.",
+    "capacityStandard": "Single-layer modular dock suitable for marinas, waterfront walkways, and personal watercraft access.",
+    "capacityIndustrial": "Reinforced heavy-duty pontoon platform sized for inverter skids, marine pumps, and maintenance equipment.",
+    "disclaimer": "Preliminary sizing based on nominal HMWHDPE module buoyancy with a 4:1 structural safety factor. Final mooring and wave-load calculations are confirmed with your site data."
+  },
+  "features": {
+    "eyebrow": "Engineering Advantages",
+    "heading": "Built for Continuous Marine & Reservoir Service",
+    "description": "Every component—from virgin UV15 HMWHDPE resin to 316L stainless mooring hardware—is specified for long-term exposure to sun, waves, and salt spray.",
+    "items": [
+      {
+        "title": "UV15 Food & Marine-Grade HMWHDPE",
+        "description": "Blow-molded from virgin high-molecular-weight HDPE with UV15 stabilization and low-leachate compliance suitable for drinking-water reservoirs and coastal waters."
+      },
+      {
+        "title": "350+ to 1,000 kg/m² Buoyancy",
+        "description": "Consistent hollow-core buoyancy delivers 350 kg/m² in single-layer configuration, 700 kg/m² double-layer, and up to 1,000 kg/m² on reinforced industrial modules."
+      },
+      {
+        "title": "High-Traction Anti-Slip Deck",
+        "description": "Molded diamond and radial tread surfaces shed water quickly to maintain reliable footing for FPV maintenance technicians and commercial boat crews in wet conditions."
+      },
+      {
+        "title": "Wave-Resistant Interlocking Pins",
+        "description": "Four-corner overlapping lugs with high-shear connecting pins flex cleanly under wind chop and boat wake, preventing rigid fatigue cracks at joints."
+      },
+      {
+        "title": "316L Stainless Mooring Hardware",
+        "description": "Corrosion-resistant 316L stainless steel cleats, side-tie bolts, pile guide brackets, and anchoring interfaces engineered for brackish and seawater exposure."
+      },
+      {
+        "title": "Rapid Modular Field Assembly",
+        "description": "Interlocking modules assemble on-site with simple hand tools, nest efficiently into standard sea containers, and expand or reconfigure without welding."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Target Applications",
+    "heading": "Engineered Across Marine & Reservoir Sectors",
+    "description": "Modular HDPE floating platforms tailored for floating solar EPCs, commercial harbors, marinas, and waterfront operators.",
+    "learnMore": "Explore sector",
+    "items": [
+      {
+        "title": "Floating Solar (FPV) O&M Infrastructure",
+        "description": "Modular HMWHDPE maintenance walkways, inverter service decks, and floating cable bridges for utility-scale reservoir solar plants.",
+        "image": "/images/products/sp2000-1.webp",
+        "alt": "Utility-scale floating solar photovoltaic array with modular HDPE maintenance walkways on a reservoir"
+      },
+      {
+        "title": "Commercial Workboat & Harbor Docks",
+        "description": "Double-layer heavy-duty berthing docks with EPDM fenders and 316L cleats for patrol boats, survey vessels, and port service crews.",
+        "image": "/images/products/workboat-dock-2.webp",
+        "alt": "Commercial floating pontoon dock system arranged for workboat and harbor craft berthing"
+      },
+      {
+        "title": "Yacht Marinas & Waterfront Access",
+        "description": "Expandable modular floating piers, finger berths, and aluminum access gangways built for coastal and inland marinas.",
+        "image": "/images/industries/yacht-marina.webp",
+        "alt": "Modular floating pontoon marina berths accommodating boats along calm harbor waters"
+      },
+      {
+        "title": "Marine Construction & Dredging Platforms",
+        "description": "High-buoyancy modular work barges and floating pipe/pump platforms engineered for coastal engineering and dredging operations.",
+        "image": "/images/industries/marine-construction.webp",
+        "alt": "Heavy-duty modular floating pontoon work platform deployed for marine construction operations"
+      }
+    ]
+  },
+  "benchmarks": {
+    "eyebrow": "Technical Benchmarks",
+    "heading": "Core Engineering Specifications at a Glance",
+    "description": "Verifiable physical parameters behind every PontoonPro modular system—tested at batch level before export dispatch.",
+    "items": [
+      { "value": "350+ kg/m²", "label": "Single-Layer Reserve Buoyancy" },
+      { "value": "700 kg/m²", "label": "Double-Layer Workboat Capacity" },
+      { "value": "-40°C / +80°C", "label": "Operating Temperature Range" },
+      { "value": "316L SS", "label": "Marine Mooring & Fastener Grade" }
+    ]
+  },
+  "deploymentProfiles": {
+    "eyebrow": "Field Deployment Profiles",
+    "heading": "How EPC & Marine Teams Deploy Modular HDPE",
+    "description": "Representative engineering configurations for floating solar reservoirs, commercial harbors, and coastal waterfronts.",
+    "prev": "Previous profile",
+    "next": "Next profile",
+    "items": [
+      {
+        "sector": "Floating Solar EPC",
+        "title": "Reservoir FPV O&M Catwalk & Cable Corridor",
+        "summary": "1.5 m wide UV15 food-grade HMWHDPE walkway connecting floating PV islands to shore-side switchgear. Integrated cable troughs separate DC home-runs from technician foot traffic, while 316L mooring brackets handle 6 m seasonal water-level drawdown.",
+        "specs": "FW-500 Modules · 350 kg/m² · UV15 HMWHDPE · 316L Mooring"
+      },
+      {
+        "sector": "Commercial Harbor",
+        "title": "Double-Layer Workboat & Survey Craft Berth",
+        "summary": "3.0 m wide double-layer HMWHDPE dock configured for daily boarding of aluminum patrol and hydrographic survey vessels. Equipped with continuous HDPE rub-rails, wave-damping high-shear pins, and 50 kN cast 316L mooring cleats.",
+        "specs": "WB-700 Double-Layer · 700 kg/m² · 316L Cleats · EPDM Fenders"
+      },
+      {
+        "sector": "Utility Reservoir",
+        "title": "Floating Inverter & Combiner Service Deck",
+        "summary": "6 m × 8 m reinforced 1,000 kg/m² floating equipment platform supporting string inverters and O&M tool carts directly adjacent to solar arrays, reducing DC cable run losses and simplifying routine maintenance access.",
+        "specs": "FP-1200 Heavy Deck · 1,000 kg/m² · 4:1 Safety Factor"
+      },
+      {
+        "sector": "Coastal Marina",
+        "title": "Modular Marina Pier & PWC Drive-On Slip",
+        "summary": "Combined PP-5050 pedestrian main pier with integrated JD-300 drive-on PWC docks and AG-400 self-adjusting aluminum gangway. Zero-rust construction eliminates timber splintering and annual anti-corrosion painting.",
+        "specs": "PP-5050 + JD-300 + AG-400 · Saltwater Resistant"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Specify Your Floating System?",
+    "description": "Send your dimensions, water-level variation, and load profile to receive a preliminary layout, Bill of Materials, and CIF/FOB quotation within 24 hours.",
+    "primary": "Request Engineering Quote",
+    "whatsapp": "WhatsApp +1 (786) 408-2951",
+    "directEmailPrefix": "Or email our engineering desk directly at"
+  },
+  "popover": {
+    "triggerLabel": "Quick Quote",
+    "triggerAria": "Open quick inquiry card",
+    "badge": "Engineering Desk · Direct Response",
+    "title": "Need a Floating Dock or FPV Walkway Quote?",
+    "subtitle": "Share platform size, application (FPV O&M, workboat, marina), and port of destination.",
+    "emailLabel": "Email Engineering Sales",
+    "whatsappLabel": "Chat on WhatsApp",
+    "formCta": "Open Full RFQ Form",
+    "closeAria": "Close quick inquiry card"
+  },
+  "footer": {
+    "description": "Modular UV15 HMWHDPE floating pontoons, floating solar FPV O&M walkways, commercial workboat docks, and 316L marine mooring hardware.",
+    "productsHeading": "Products",
+    "companyHeading": "Engineering",
+    "contactHeading": "Direct Contact",
+    "fpvWalkways": "FPV O&M Walkways",
+    "workboatDocks": "Workboat Docks",
+    "floatingDocks": "Floating Docks",
+    "floatingSolar": "Floating Solar PV",
+    "accessories": "316L Hardware & Accessories",
+    "aboutUs": "About PontoonPro",
+    "manufacturing": "Manufacturing",
+    "qualityControl": "Quality Control",
+    "standards": "Standards & Testing",
+    "blog": "Technical Blog",
+    "calculator": "Buoyancy Calculator",
+    "whatsappCta": "WhatsApp Direct",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "productsPage": {
+    "eyebrow": "Product Catalog",
+    "heading": "Modular HDPE Pontoons, FPV Walkways & Workboat Docks",
+    "description": "Engineering-grade UV15 HMWHDPE floating systems, inverter service decks, commercial berthing docks, and 316L mooring hardware.",
+    "searchPlaceholder": "Search by model, buoyancy, FPV, workboat...",
+    "allCategories": "All Systems",
+    "featuredBadge": "Featured",
+    "blueOceanBadge": "Engineered Series",
+    "noMatches": "No floating systems match your search filter.",
+    "clearFilters": "Reset Filters",
+    "backToProducts": "Back to All Products",
+    "requestQuote": "Request Quote",
+    "tryCalculator": "Buoyancy Calculator",
+    "datasheetHeading": "Engineering Documentation",
+    "requestDatasheet": "Request Datasheet & CAD (STEP/DWG)",
+    "specsHeading": "Technical Specifications",
+    "applicationsHeading": "Primary Applications",
+    "selectionGuideHeading": "Engineering Selection Guide",
+    "faqHeading": "Frequently Asked Questions",
+    "relatedHeading": "Compatible & Related Systems",
+    "categoryCountSuffix": "engineered systems in this category"
+  },
+  "contactPage": {
+    "eyebrow": "Engineering RFQ",
+    "heading": "Request a Technical Quotation",
+    "description": "Share your footprint, load requirement, and water conditions to receive a structured BOM and shipping estimate within 24 hours.",
+    "emailLabel": "Engineering Sales Email",
+    "whatsappLabel": "WhatsApp & Phone",
+    "whatsappSub": "Direct chat with export engineers",
+    "responseLabel": "Response SLA",
+    "responseValue": "Within 24 business hours",
+    "validationHint": "Please complete all required fields with a valid business email address.",
+    "thankYouTitle": "Inquiry Prepared Successfully",
+    "thankYouDesc": "Thank you. Our engineering team reviews project inquiries at sales@100pontoon.com. You can also send your summary directly via email or WhatsApp below for immediate follow-up.",
+    "openMailClient": "Send via Email Client",
+    "sendWhatsApp": "Send Summary via WhatsApp",
+    "submitAnother": "Prepare Another Inquiry",
+    "fields": {
+      "name": "Full Name *",
+      "namePlaceholder": "Enter your full name",
+      "email": "Business Email *",
+      "emailPlaceholder": "name@company.com",
+      "company": "Company / EPC Organization",
+      "companyPlaceholder": "Company or project name",
+      "phone": "Phone / WhatsApp",
+      "phonePlaceholder": "+1 (786) 408-2951",
+      "interest": "System Category",
+      "selectCategory": "Select target system",
+      "interestFpv": "FPV O&M Walkways & Inverter Platforms",
+      "interestWorkboat": "Commercial Workboat Floating Docks",
+      "interestMarina": "Modular Floating Docks & Marinas",
+      "interestSolar": "Floating Solar PV Mounting Systems",
+      "interestHardware": "316L Mooring Hardware & Gangways",
+      "message": "Project Specifications *",
+      "messagePlaceholder": "Share dimensions (L x W), required load (kg/m²), water depth / wave conditions, destination port, and target delivery schedule...",
+      "submit": "Submit Engineering Inquiry"
+    }
+  },
+  "subPages": {
+    "industriesEyebrow": "Industries Served",
+    "industriesHeading": "Floating Infrastructure Across Marine Sectors",
+    "industriesDesc": "From utility-scale floating solar reservoirs to commercial workboat harbors, explore how modular UV15 HMWHDPE systems perform in demanding environments.",
+    "industriesCta": "Discuss Your Sector Requirements",
+    "applicationsLabel": "Typical Applications",
+    "aboutEyebrow": "About PontoonPro",
+    "aboutHeading": "Precision HMWHDPE Marine Infrastructure",
+    "aboutDesc": "We engineer modular floating pontoon systems, floating solar O&M walkways, and commercial workboat docks with transparent physical specifications and export logistics support.",
+    "aboutCta": "Start Your Engineering RFQ",
+    "factoryEyebrow": "Manufacturing",
+    "factoryHeading": "Blow-Molded HMWHDPE Production Workflow",
+    "factoryDesc": "Controlled resin selection, uniform wall-thickness molding, batch buoyancy checks, and container-optimized export packing.",
+    "qualityEyebrow": "Quality Control",
+    "qualityHeading": "Batch-Level Testing & Material Verification",
+    "qualityDesc": "Documented incoming resin verification, dimensional tolerance inspection, UV weathering reference testing, and corrosion checks on 316L hardware.",
+    "certsEyebrow": "Standards & Testing",
+    "certsHeading": "Engineering Standards & Compliance Reference",
+    "certsDesc": "Our materials and fasteners are specified against recognized international polymer, corrosion, and marine engineering test methods. Third-party batch reports can be arranged per project.",
+    "resourcesEyebrow": "Engineering Resources",
+    "resourcesHeading": "Tools & Technical Guides for Marine Projects",
+    "resourcesDesc": "Interactive buoyancy sizing, mooring calculation guides, and material comparisons for contractors and EPC engineers.",
+    "blogEyebrow": "Technical Library",
+    "blogHeading": "Marine & Floating Solar Engineering Articles",
+    "blogDesc": "Practical guides on mooring loads, HMWHDPE UV15 stabilization, floating solar O&M access, and dock material selection.",
+    "readArticle": "Read article",
+    "backToBlog": "Back to Technical Articles"
+  }
+}

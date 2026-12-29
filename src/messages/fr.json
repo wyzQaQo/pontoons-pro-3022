@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "homeTitle": "Pontons PEHD, Passerelles FPV et Quais de Travail",
+    "homeDesc": "Pontons modulaires HMWHDPE UV15, passerelles O&M photovoltaïque flottant et quais bateaux de travail avec 350+ kg/m² de flottabilité et ancrage 316L.",
+    "productsTitle": "Catalogue Pontons PEHD, Passerelles FPV et Quais",
+    "productsDesc": "Découvrez nos cubes pontons PEHD, passerelles O&M solaires flottantes FPV, quais commerciaux pour bateaux de travail et accastillage inox 316L.",
+    "industriesTitle": "Secteurs Maritimes et Solaire Flottant | PontoonPro",
+    "industriesDesc": "Plateformes flottantes PEHD pour centrales solaires sur réservoirs, ports de service, marinas et chantiers maritimes.",
+    "aboutTitle": "À propos de PontoonPro | Infrastructures PEHD",
+    "aboutDesc": "Spécialiste des pontons modulaires HMWHDPE UV15, passerelles O&M photovoltaïque flottant et systèmes d'ancrage marin en acier inoxydable 316L.",
+    "factoryTitle": "Fabrication et Soufflage HMWHDPE | PontoonPro",
+    "factoryDesc": "Découvrez notre procédé de moulage par soufflage HMWHDPE vierge, les essais de flottabilité par lot, le contrôle UV15 et le colisage maritime.",
+    "qualityTitle": "Contrôle Qualité et Essais Matériaux PEHD",
+    "qualityDesc": "Protocoles de vérification HMWHDPE\u202f: vieillissement UV ASTM G154, brouillard salin ASTM B117, contrôle résine ISO 1183 et essais de charge par lot.",
+    "certificatesTitle": "Normes d'Ingénierie et Référentiels d'Essais",
+    "certificatesDesc": "Références techniques pour polymères et visserie marine\u202f: gestion qualité ISO 9001, résistance UV ASTM G154, ASTM B117 et conformité RoHS/REACH.",
+    "resourcesTitle": "Ressources d'Ingénierie Marine et Flottabilité",
+    "resourcesDesc": "Accédez au calculateur de flottabilité, aux guides d'ancrage solaire flottant et aux manuels de montage pour bureaux d'études et EPC.",
+    "calculatorTitle": "Calculateur de Flottabilité Pontons PEHD",
+    "calculatorDesc": "Estimez les modules HMWHDPE, axes de liaison, boulons 316L, réserve de flottabilité et volume CBM pour passerelles FPV et quais de travail.",
+    "contactTitle": "Demander un Devis Technique | PontoonPro",
+    "contactDesc": "Contactez notre bureau d'études à sales@100pontoon.com ou sur WhatsApp +1 (786) 408-2951 pour passerelles FPV, quais et pontons PEHD.",
+    "blogTitle": "Guides Techniques Marine et Solaire Flottant",
+    "blogDesc": "Articles d'ingénierie sur les efforts d'ancrage solaire flottant, le choix PEHD vs béton, la stabilisation UV15 et la conception de quais.",
+    "privacyTitle": "Politique de Confidentialité | PontoonPro",
+    "privacyDesc": "Comment PontoonPro (100pontoon.com) collecte, traite et protège vos données de demande de devis technique B2B.",
+    "termsTitle": "Conditions d'Utilisation | PontoonPro",
+    "termsDesc": "Conditions régissant les fiches techniques, devis et l'utilisation du site internet PontoonPro (100pontoon.com)."
+  },
+  "nav": {
+    "home": "Accueil",
+    "solutions": "Solutions",
+    "industries": "Secteurs",
+    "resources": "Ressources",
+    "about": "Société",
+    "contact": "Contact",
+    "calculator": "Calculateur",
+    "getQuote": "Devis",
+    "menuToggle": "Ouvrir le menu de navigation",
+    "languageLabel": "Langue",
+    "sub": {
+      "fpvWalkways": "Passerelles O&M FPV",
+      "workboatDocks": "Quais Bateaux de Travail",
+      "floatingDocks": "Quais Flottants",
+      "modularCubes": "Cubes Pontons PEHD",
+      "jetSkiDock": "Pontons Jet-Ski",
+      "industrialPlatforms": "Plateformes Industrielles",
+      "floatingSolar": "Photovoltaïque Flottant",
+      "allProducts": "Tous les Produits",
+      "techLibrary": "Ressources Techniques",
+      "blogGuides": "Articles Techniques",
+      "ourStory": "À propos de PontoonPro",
+      "manufacturing": "Procédé de Fabrication",
+      "qualityControl": "Contrôle Qualité",
+      "standards": "Normes et Essais"
+    }
+  },
+  "hero": {
+    "eyebrow": "Ingénierie HMWHDPE UV15 Qualité Marine et Alimentaire",
+    "titlePrefix": "Systèmes Flottants Modulaires pour",
+    "titleHighlight": "Solaire FPV et Quais Commerciaux",
+    "description": "Pontons modulaires en HMWHDPE stabilisé UV15, passerelles O&M pour centrales solaires flottantes (FPV) et quais pour bateaux de travail avec 350+ kg/m² de flottabilité, pont antidérapant, axes anti-houle et accastillage 316L.",
+    "primaryCta": "Demander un Devis Technique",
+    "secondaryCta": "Calculateur de Flottabilité",
+    "pills": {
+      "fpvWalkway": "Passerelles O&M FPV",
+      "workboatDock": "Quais de Travail",
+      "modularCube": "Cubes PEHD",
+      "floatingDock": "Quais de Marina"
+    },
+    "specs": [
+      { "value": "350+ kg/m²", "label": "Flottabilité Simple Couche" },
+      { "value": "UV15", "label": "HMWHDPE Marin/Réservoir" },
+      { "value": "Inox 316L", "label": "Ancrage et Visserie" },
+      { "value": "4:1", "label": "Coefficient de Sécurité" }
+    ]
+  },
+  "coreSolutions": {
+    "eyebrow": "Systèmes d'Ingénierie Clés",
+    "heading": "Plateformes Modulaires PEHD Haute Résistance",
+    "description": "Infrastructures O&M pour photovoltaïque flottant et quais de travail portuaires assemblés sur blocs HMWHDPE UV15 emboîtables.",
+    "explore": "Voir les Spécifications",
+    "cards": [
+      {
+        "keyword": "Passerelle O&M FPV",
+        "title": "Passerelle Flottante Modulaire FPV O&M FW-500",
+        "subtitle": "Circulations techniques pour centrales solaires sur eau",
+        "description": "Passerelles HMWHDPE UV15 compatibles avec les réservoirs d'eau potable, dotées de goulottes câbles DC/AC, surface antidérapante humide, axes souples anti-vagues et fixations 316L.",
+        "href": "/products/fpv-om-walkway-fw500",
+        "image": "/images/products/fpv-walkway-1.webp",
+        "alt": "Passerelle flottante modulaire en PEHD dédiée à la maintenance d'une centrale solaire flottante sur réservoir",
+        "stats": [
+          { "value": "350 kg/m²", "label": "Flottabilité" },
+          { "value": "COF ≥0,65", "label": "Antidérapant" },
+          { "value": "Inox 316L", "label": "Ancrage" }
+        ]
+      },
+      {
+        "keyword": "Quai de Travail",
+        "title": "Quai Flottant pour Bateaux de Travail WB-700",
+        "subtitle": "Accostage renforcé pour vedettes et navires de service",
+        "description": "Quai modulaire HMWHDPE en double couche jusqu'à 700 kg/m² de flottabilité avec défenses d'accostage, axes à haut cisaillement et taquets d'amarrage en inox 316L.",
+        "href": "/products/workboat-berthing-dock-wb700",
+        "image": "/images/products/workboat-dock-1.webp",
+        "alt": "Bateau de travail commercial amarré le long d'un quai flottant modulaire en PEHD en zone portuaire",
+        "stats": [
+          { "value": "700 kg/m²", "label": "Double Couche" },
+          { "value": "50 kN", "label": "Taquets 316L" },
+          { "value": "Souple", "label": "Liaison Anti-Houle" }
+        ]
+      },
+      {
+        "keyword": "Ponton Modulaire",
+        "title": "Cube Ponton Modulaire PEHD PP-5050",
+        "subtitle": "Bloc marin standard de 500x500x400 mm",
+        "description": "Cube flottant soufflé en HMWHDPE vierge stabilisé UV15 avec 4 oreilles d'assemblage et 350 kg/m² de flottabilité simple couche pour marinas et appontements.",
+        "href": "/products/standard-modular-pontoon-pp5050",
+        "image": "/images/solutions/floating-dock.webp",
+        "alt": "Cubes pontons modulaires en PEHD assemblés en passerelle rectiligne sur une eau côtière calme",
+        "stats": [
+          { "value": "50x50x40cm", "label": "Format" },
+          { "value": "350 kg/m²", "label": "Flottabilité" },
+          { "value": "UV15", "label": "Stabilisé" }
+        ]
+      },
+      {
+        "keyword": "Plateforme Onduleur FPV",
+        "title": "Plateforme Flottante Onduleurs FPV FP-1200",
+        "subtitle": "Pont de service à forte réserve de flottabilité",
+        "description": "Plateforme renforcée PEHD de 1 000 kg/m² pour onduleurs solaires, coffrets de jonction et chariots O&M avec chemins de câbles encastrés et rails inox 316L.",
+        "href": "/products/fpv-inverter-transformer-platform-fp1200",
+        "image": "/images/products/fpv-inverter-1.webp",
+        "alt": "Plateforme ponton modulaire en PEHD haute flottabilité supportant des équipements photovoltaïques flottants",
+        "stats": [
+          { "value": "1 000 kg/m²", "label": "Flottabilité" },
+          { "value": "4:1", "label": "Sécurité" },
+          { "value": "UV15", "label": "Réservoir Sûr" }
+        ]
+      }
+    ]
+  },
+  "marquee": {
+    "label": "Référentiels Matériaux et Ingénierie Marine",
+    "items": [
+      "HMWHDPE Marin UV15",
+      "Faible Lixiviation Réservoir",
+      "Flottabilité 350+ kg/m²",
+      "Accastillage Inox 316L",
+      "Essai UV ASTM G154",
+      "Brouillard Salin ASTM B117",
+      "Processus Qualité ISO 9001",
+      "Contrôle Résine ISO 1183",
+      "Coefficient de Sécurité 4:1",
+      "Conformité RoHS et REACH"
+    ]
+  },
+  "calculator": {
+    "eyebrow": "Outil de Dimensionnement",
+    "heading": "Calculateur de Flottabilité et Nomenclature",
+    "description": "Estimez le nombre de modules HMWHDPE, axes anti-houle, boulons latéraux 316L, réserve de flottabilité et volume d'expédition CBM de votre projet.",
+    "dimensionsTitle": "Dimensions de la Plateforme",
+    "dimensionsSubtitle": "Choisissez le profil et l'emprise souhaités",
+    "dockTypeLabel": "Profil du Système",
+    "types": {
+      "fpv": "Passerelle O&M FPV",
+      "workboat": "Quai de Travail",
+      "standard": "Quai Standard",
+      "industrial": "Plateforme Lourde"
+    },
+    "lengthLabel": "Longueur (mètres)",
+    "widthLabel": "Largeur (mètres)",
+    "generateRfq": "Demander Nomenclature et Devis",
+    "resultsTitle": "Nomenclature Estimée (BOM)",
+    "areaLabel": "Surface Totale",
+    "pontoonsLabel": "Modules PEHD",
+    "buoyancyLabel": "Flottabilité Totale",
+    "tonsUnit": "t",
+    "pinsLabel": "Axes de Liaison",
+    "boltsLabel": "Boulons Inox 316L",
+    "cbmLabel": "Volume Est. CBM",
+    "capacityHeading": "Recommandation d'Exploitation",
+    "capacityFpv": "Adaptée à la circulation des équipes O&M, aux chariots de nettoyage de modules et au cheminement des câbles DC/AC sur réservoir.",
+    "capacityWorkboat": "Profil double couche dimensionné pour l'accostage quotidien de navires de servitude, défenses d'impact et taquets 316L.",
+    "capacityStandard": "Appontement modulaire simple couche destiné aux marinas, accès piétons côtiers et embarcations légères.",
+    "capacityIndustrial": "Plateforme renforcée dimensionnée pour skids d'onduleurs, groupes de pompage et matériels de chantier.",
+    "disclaimer": "Pré-dimensionnement fondé sur la flottabilité nominale HMWHDPE avec coefficient de sécurité 4:1. L'étude finale d'ancrage est confirmée selon les données du site."
+  },
+  "features": {
+    "eyebrow": "Atouts d'Ingénierie",
+    "heading": "Conçus pour le Service Continu en Milieu Aquatique",
+    "description": "Chaque composant — de la résine HMWHDPE vierge UV15 à la visserie inox 316L — est spécifié pour résister durablement aux UV, au clapot et aux embruns.",
+    "items": [
+      {
+        "title": "HMWHDPE UV15 Qualité Alimentaire et Marine",
+        "description": "Moulé par soufflage en polyéthylène vierge à haut poids moléculaire stabilisé UV15, compatible avec les réservoirs d'eau et le milieu marin."
+      },
+      {
+        "title": "Flottabilité de 350+ à 1 000 kg/m²",
+        "description": "Structure creuse homogène offrant 350 kg/m² en simple couche, 700 kg/m² en double couche et jusqu'à 1 000 kg/m² sur modules industriels renforcés."
+      },
+      {
+        "title": "Surface Antidérapante Haute Adhérence",
+        "description": "Relief moulé drainant rapidement l'eau afin de sécuriser les déplacements des techniciens FPV et équipages portuaires sur pont mouillé."
+      },
+      {
+        "title": "Axes de Liaison Résistants aux Vagues",
+        "description": "Oreilles superposées aux quatre coins et axes à fort cisaillement absorbant la houle sans créer de fissuration par fatigue rigide."
+      },
+      {
+        "title": "Ancrage et Accastillage Inox 316L",
+        "description": "Taquets, boulons latéraux, guides sur pieux et pattes d'amarrage en acier inoxydable marin 316L contre la corrosion en eau saumâtre ou salée."
+      },
+      {
+        "title": "Assemblage Modulaire Rapide sur Site",
+        "description": "Montage sans soudure à l'aide d'outils manuels simples, gerbage optimisé en conteneur maritime et extension aisée selon l'évolution du site."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Secteurs d'Application",
+    "heading": "Solutions Flottantes pour Chaque Milieu Marin",
+    "description": "Systèmes modulaires en PEHD conçus pour les EPC solaires flottants, ports de servitude, marinas et travaux hydrauliques.",
+    "learnMore": "Découvrir le secteur",
+    "items": [
+      {
+        "title": "Infrastructures O&M Solaire Flottant (FPV)",
+        "description": "Passerelles techniques HMWHDPE, plateformes onduleurs et ponts câbles flottants pour centrales photovoltaïques sur plans d'eau.",
+        "image": "/images/products/sp2000-1.webp",
+        "alt": "Centrale solaire photovoltaïque flottante équipée de passerelles modulaires PEHD sur un réservoir"
+      },
+      {
+        "title": "Quais pour Bateaux de Travail et Ports",
+        "description": "Quais double couche avec défenses EPDM et taquets 316L pour vedettes d'inspection, bateaux hydrographiques et équipages portuaires.",
+        "image": "/images/products/workboat-dock-2.webp",
+        "alt": "Quai flottant commercial modulaire en PEHD aménagé pour l'accostage de navires portuaires"
+      },
+      {
+        "title": "Marinas et Accès Nautiques Côtiers",
+        "description": "Appontements modulaires évolutifs, catways d'amarrage et passerelles en aluminium marin pour ports de plaisance et bases nautiques.",
+        "image": "/images/industries/yacht-marina.webp",
+        "alt": "Pontons flottants modulaires formant des postes d'amarrage dans une marina abritée"
+      },
+      {
+        "title": "Travaux Maritimes et Dragage",
+        "description": "Barges modulaires et plateformes de pompage à forte flottabilité pour chantiers côtiers, battage et dragage.",
+        "image": "/images/industries/marine-construction.webp",
+        "alt": "Plateforme de travail flottante modulaire haute capacité déployée pour des travaux maritimes"
+      }
+    ]
+  },
+  "benchmarks": {
+    "eyebrow": "Repères Techniques",
+    "heading": "Paramètres Clés d'Ingénierie",
+    "description": "Caractéristiques physiques vérifiables sur chaque système modulaire PontoonPro, contrôlées par lot avant expédition.",
+    "items": [
+      { "value": "350+ kg/m²", "label": "Flottabilité Simple Couche" },
+      { "value": "700 kg/m²", "label": "Capacité Double Couche" },
+      { "value": "-40°C / +80°C", "label": "Plage Thermique d'Emploi" },
+      { "value": "Inox 316L", "label": "Nuance d'Ancrage Marin" }
+    ]
+  },
+  "deploymentProfiles": {
+    "eyebrow": "Configurations de Déploiement",
+    "heading": "Comment les Équipes EPC et Maritimes Déploient le PEHD",
+    "description": "Configurations représentatives sur réservoirs solaires FPV, ports de service et plans d'eau côtiers.",
+    "prev": "Configuration précédente",
+    "next": "Configuration suivante",
+    "items": [
+      {
+        "sector": "EPC Solaire Flottant",
+        "title": "Passerelle O&M et Couloir Câbles sur Réservoir",
+        "summary": "Passerelle HMWHDPE UV15 de 1,5 m de largeur reliant les îlots photovoltaïques au poste de livraison en berge. Les goulottes séparent les câbles DC des cheminements piétons et les pattes 316L suivent 6 m de marnage saisonnier.",
+        "specs": "Modules FW-500 · 350 kg/m² · HMWHDPE UV15 · Ancrage 316L"
+      },
+      {
+        "sector": "Port de Servitude",
+        "title": "Quai Double Couche pour Vedettes de Travail",
+        "summary": "Quai HMWHDPE double couche de 3,0 m dédié à l'embarquement quotidien de vedettes de surveillance et d'hydrographie. Équipé de défenses continues, d'axes haut cisaillement et de taquets inox 316L de 50 kN.",
+        "specs": "WB-700 Double Couche · 700 kg/m² · Taquets 316L · Défenses EPDM"
+      },
+      {
+        "sector": "Réservoir Industriel",
+        "title": "Plateforme Flottante Onduleurs et Boîtes de Jonction",
+        "summary": "Plateforme renforcée 6 m × 8 m à 1 000 kg/m² installée à proximité des champs PV pour supporter onduleurs et chariots de maintenance, limitant les pertes DC et simplifiant les interventions.",
+        "specs": "Pont FP-1200 · 1 000 kg/m² · Sécurité 4:1"
+      },
+      {
+        "sector": "Marina Côtière",
+        "title": "Appontement Modulaire et Rampe Jet-Ski",
+        "summary": "Appontement principal PP-5050 associé aux plateformes drive-on JD-300 et à la passerelle aluminium auto-articulée AG-400. Conception anticorrosion supprimant les échardes et les reprises de peinture.",
+        "specs": "PP-5050 + JD-300 + AG-400 · Résistant Eau Salée"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Prêt à Spécifier Votre Système Flottant\u202f?",
+    "description": "Transmettez-nous vos dimensions, votre marnage et vos charges d'exploitation pour recevoir un plan préliminaire, une nomenclature et un devis CIF/FOB sous 24 heures.",
+    "primary": "Demander un Devis Technique",
+    "whatsapp": "WhatsApp +1 (786) 408-2951",
+    "directEmailPrefix": "Ou écrivez directement à notre bureau d'études\u202f:"
+  },
+  "popover": {
+    "triggerLabel": "Devis Rapide",
+    "triggerAria": "Ouvrir la carte de demande rapide",
+    "badge": "Bureau d'Études · Réponse Directe",
+    "title": "Besoin d'un Devis Quai ou Passerelle FPV\u202f?",
+    "subtitle": "Précisez les dimensions, l'usage (O&M FPV, bateau de travail, marina) et le port de destination.",
+    "emailLabel": "E-mail Ventes Techniques",
+    "whatsappLabel": "Discuter sur WhatsApp",
+    "formCta": "Ouvrir le Formulaire RFQ Complet",
+    "closeAria": "Fermer la carte de demande rapide"
+  },
+  "footer": {
+    "description": "Pontons modulaires HMWHDPE UV15, passerelles O&M pour photovoltaïque flottant, quais bateaux de travail et accastillage marin inox 316L.",
+    "productsHeading": "Produits",
+    "companyHeading": "Ingénierie",
+    "contactHeading": "Contact Direct",
+    "fpvWalkways": "Passerelles O&M FPV",
+    "workboatDocks": "Quais de Travail",
+    "floatingDocks": "Quais Flottants",
+    "floatingSolar": "Solaire Flottant FPV",
+    "accessories": "Accastillage 316L",
+    "aboutUs": "À propos",
+    "manufacturing": "Fabrication",
+    "qualityControl": "Contrôle Qualité",
+    "standards": "Normes et Essais",
+    "blog": "Blog Technique",
+    "calculator": "Calculateur",
+    "whatsappCta": "WhatsApp Direct",
+    "rights": "Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'Utilisation"
+  },
+  "productsPage": {
+    "eyebrow": "Catalogue Produits",
+    "heading": "Pontons PEHD, Passerelles FPV et Quais de Travail",
+    "description": "Systèmes flottants HMWHDPE UV15 de grade industriel, plateformes onduleurs, quais portuaires et accastillage inox 316L.",
+    "searchPlaceholder": "Rechercher modèle, flottabilité, FPV, quai...",
+    "allCategories": "Tous les Systèmes",
+    "featuredBadge": "Sélection",
+    "blueOceanBadge": "Série Ingénierie",
+    "noMatches": "Aucun système flottant ne correspond à votre recherche.",
+    "clearFilters": "Réinitialiser",
+    "backToProducts": "Retour au Catalogue",
+    "requestQuote": "Demander un Devis",
+    "tryCalculator": "Calculateur de Flottabilité",
+    "datasheetHeading": "Documentation Technique",
+    "requestDatasheet": "Demander Fiche Technique et CAO (STEP/DWG)",
+    "specsHeading": "Caractéristiques Techniques",
+    "applicationsHeading": "Applications Principales",
+    "selectionGuideHeading": "Guide de Sélection Technique",
+    "faqHeading": "Questions Fréquentes",
+    "relatedHeading": "Systèmes Compatibles et Associés",
+    "categoryCountSuffix": "systèmes d'ingénierie dans cette catégorie"
+  },
+  "contactPage": {
+    "eyebrow": "Demande Technique (RFQ)",
+    "heading": "Demandez un Devis d'Ingénierie",
+    "description": "Indiquez vos dimensions, charges utiles et conditions nautiques pour recevoir une nomenclature détaillée et un chiffrage sous 24 heures.",
+    "emailLabel": "E-mail Ventes Techniques",
+    "whatsappLabel": "WhatsApp et Téléphone",
+    "whatsappSub": "Échange direct avec nos ingénieurs export",
+    "responseLabel": "Délai de Réponse",
+    "responseValue": "Sous 24 heures ouvrées",
+    "validationHint": "Veuillez renseigner tous les champs obligatoires avec une adresse e-mail professionnelle valide.",
+    "thankYouTitle": "Demande Préparée avec Succès",
+    "thankYouDesc": "Merci. Notre bureau d'études traite les demandes à sales@100pontoon.com. Vous pouvez également transmettre votre récapitulatif directement par e-mail ou WhatsApp.",
+    "openMailClient": "Envoyer par E-mail",
+    "sendWhatsApp": "Envoyer via WhatsApp",
+    "submitAnother": "Préparer une Autre Demande",
+    "fields": {
+      "name": "Nom Complet *",
+      "namePlaceholder": "Votre nom complet",
+      "email": "E-mail Professionnel *",
+      "emailPlaceholder": "nom@entreprise.com",
+      "company": "Entreprise / Organisation EPC",
+      "companyPlaceholder": "Nom de société ou projet",
+      "phone": "Téléphone / WhatsApp",
+      "phonePlaceholder": "+1 (786) 408-2951",
+      "interest": "Catégorie de Système",
+      "selectCategory": "Sélectionnez une catégorie",
+      "interestFpv": "Passerelles O&M FPV et Plateformes Onduleurs",
+      "interestWorkboat": "Quais Flottants pour Bateaux de Travail",
+      "interestMarina": "Quais Modulaires et Marinas",
+      "interestSolar": "Systèmes Solaires Photovoltaïques Flottants",
+      "interestHardware": "Ancrage 316L et Passerelles Aluminium",
+      "message": "Spécifications du Projet *",
+      "messagePlaceholder": "Précisez dimensions (L × l), charge utile (kg/m²), profondeur / houle, port de livraison et calendrier visé...",
+      "submit": "Envoyer la Demande Technique"
+    }
+  },
+  "subPages": {
+    "industriesEyebrow": "Secteurs Desservis",
+    "industriesHeading": "Infrastructures Flottantes par Secteur Marin",
+    "industriesDesc": "Des réservoirs solaires flottants aux ports de bateaux de travail, découvrez l'usage de nos systèmes modulaires HMWHDPE UV15.",
+    "industriesCta": "Discuter de Votre Secteur",
+    "applicationsLabel": "Applications Courantes",
+    "aboutEyebrow": "À propos de PontoonPro",
+    "aboutHeading": "Infrastructures Marines Modulaires en HMWHDPE",
+    "aboutDesc": "Nous concevons des pontons modulaires, passerelles O&M FPV et quais de travail avec des caractéristiques vérifiables et un accompagnement export complet.",
+    "aboutCta": "Démarrer Votre Demande RFQ",
+    "factoryEyebrow": "Fabrication",
+    "factoryHeading": "Procédé de Moulage par Soufflage HMWHDPE",
+    "factoryDesc": "Sélection rigoureuse de résine vierge, maîtrise d'épaisseur de paroi, contrôles de flottabilité par lot et colisage conteneur optimisé.",
+    "qualityEyebrow": "Contrôle Qualité",
+    "qualityHeading": "Essais par Lot et Vérification Matériaux",
+    "qualityDesc": "Contrôle des résines entrantes, tolérances dimensionnelles, essais de vieillissement UV de référence et vérification anticorrosion 316L.",
+    "certsEyebrow": "Normes et Essais",
+    "certsHeading": "Normes d'Ingénierie et Méthodes d'Essais",
+    "certsDesc": "Nos polymères et fixations sont spécifiés selon des méthodes internationales reconnues. Des rapports d'essais tiers par lot peuvent être organisés selon votre cahier des charges.",
+    "resourcesEyebrow": "Ressources Techniques",
+    "resourcesHeading": "Outils et Guides pour Projets Maritimes",
+    "resourcesDesc": "Calculateur interactif de flottabilité, principes d'ancrage et comparatifs matériaux pour bureaux d'études et entreprises EPC.",
+    "blogEyebrow": "Bibliothèque Technique",
+    "blogHeading": "Articles d'Ingénierie Marine et Solaire Flottant",
+    "blogDesc": "Guides pratiques sur les charges d'ancrage, la stabilisation UV15 du HMWHDPE, les passerelles O&M FPV et le choix des matériaux de quai.",
+    "readArticle": "Lire l'article",
+    "backToBlog": "Retour aux Articles Techniques"
+  }
+}
