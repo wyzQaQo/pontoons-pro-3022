@@ -10,9 +10,6 @@ import {
   absoluteLocaleUrl,
 } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
-
-export const dynamicParams = false
-
 export function generateStaticParams() {
   return NON_DEFAULT_LOCALES.map((locale) => ({ locale }))
 }
