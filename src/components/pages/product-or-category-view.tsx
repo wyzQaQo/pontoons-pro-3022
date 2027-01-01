@@ -209,6 +209,30 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
               ))}
             </div>
 
+            <p className="text-sm text-white/55 leading-relaxed mb-8">
+              Every {product.name} is blow-molded on our own HMWHDPE line — follow the{" "}
+              <Link href={localePath(locale, "/factory")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                blow-molding production workflow
+              </Link>
+              , review the{" "}
+              <Link href={localePath(locale, "/quality")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                batch-level testing and material verification
+              </Link>
+              , and check the{" "}
+              <Link href={localePath(locale, "/certificates")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                ISO 9001, ASTM G154 and ASTM B117 certificates
+              </Link>
+              . Load tables, sizing guides and the buoyancy calculator are in our{" "}
+              <Link href={localePath(locale, "/resources")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                marine project technical resources
+              </Link>
+              , and you can read{" "}
+              <Link href={localePath(locale, "/about")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                about our floating dock company
+              </Link>
+              .
+            </p>
+
             <div className="flex flex-wrap gap-3 mb-8">
               <Link
                 href={`${localePath(locale, "/contact")}?product=${encodeURIComponent(product.name)}`}

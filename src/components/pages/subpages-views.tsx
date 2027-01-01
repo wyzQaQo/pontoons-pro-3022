@@ -369,6 +369,30 @@ export function AboutView({ locale }: { locale: Locale }) {
           ))}
         </div>
 
+        <p className="text-white/55 leading-relaxed max-w-5xl mx-auto text-center mb-16">
+          Every project we ship starts with a specific floating dock system. If you are comparing options, our
+          {" "}
+          <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Modular Floating Docks
+          </Link>
+          {" "}
+          family — from the standard 500×500×400 mm{" "}
+          <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            HDPE Modular Pontoon Cube PP-5050
+          </Link>
+          {" "}
+          to the 1,000 kg/m²{" "}
+          <Link href={localePath(locale, "/products/heavy-duty-industrial-pontoon-pp1000")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Heavy-Duty Industrial Pontoon PP-1000
+          </Link>
+          {" "}
+          — is built on the same UV15-stabilized HMWHDPE platform described on our{" "}
+          <Link href={localePath(locale, "/blog")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            engineering blog
+          </Link>
+          .
+        </p>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16 max-w-5xl mx-auto">
           {pillars.map((val, i) => (
             <div key={val.title} className="glass-card p-6">
@@ -538,6 +562,26 @@ export function FactoryView({ locale }: { locale: Locale }) {
             </div>
           ))}
         </div>
+
+        <p className="text-white/55 leading-relaxed max-w-4xl mx-auto mt-10 text-center">
+          The same blow-molding and kitting line produces every dock system we ship. Browse the
+          {" "}
+          <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Modular Floating Docks
+          </Link>
+          {" "}
+          catalog — including the 350 kg/m²{" "}
+          <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            HDPE Modular Pontoon Cube PP-5050
+          </Link>
+          {" "}
+          and the 1,000 kg/m²{" "}
+          <Link href={localePath(locale, "/products/heavy-duty-industrial-pontoon-pp1000")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Heavy-Duty Industrial Pontoon PP-1000
+          </Link>
+          {" "}
+          — so you can match the factory spec to your project's load rating before you request a quote.
+        </p>
       </div>
     </div>
   )
@@ -712,6 +756,28 @@ export function QualityView({ locale }: { locale: Locale }) {
             </div>
           ))}
         </div>
+
+        <p className="text-white/55 leading-relaxed max-w-5xl mx-auto text-center mt-16">
+          These same verification methods apply to every dock system in our
+          {" "}
+          <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Modular Floating Docks
+          </Link>
+          {" "}
+          range. The UV15 package that passes ASTM G154 is what gives the
+          {" "}
+          <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            HDPE Modular Pontoon Cube PP-5050
+          </Link>
+          {" "}
+          its 15-year UV warranty, and the ASTM B117 benchmark governs the
+          {" "}
+          <Link href={localePath(locale, "/products/mooring-cleat-anchor-kit-mc500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            316L Mooring Cleat & Anchor Kit MC-500
+          </Link>
+          {" "}
+          hardware that holds it all in place.
+        </p>
       </div>
     </div>
   )
@@ -903,6 +969,33 @@ export function CertificatesView({ locale }: { locale: Locale }) {
             </div>
           ))}
         </div>
+
+        <p className="text-white/55 leading-relaxed max-w-5xl mx-auto text-center mt-16">
+          These standards apply to every dock system we ship. The ISO 9001 process reference covers the
+          {" "}
+          <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Modular Floating Docks
+          </Link>
+          {" "}
+          and the
+          {" "}
+          <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            FPV O&M Walkway FW-500
+          </Link>
+          {" "}
+          line, the ASTM G154 UV weathering protocol is the basis of the UV15 warranty, and the ASTM B117 salt-spray benchmark governs the
+          {" "}
+          <Link href={localePath(locale, "/products/mooring-cleat-anchor-kit-mc500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            316L Mooring Cleat &amp; Anchor Kit MC-500
+          </Link>
+          {" "}
+          and other marine hardware. If your project requires a specific certificate pack, request it through our
+          {" "}
+          <Link href={localePath(locale, "/contact")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            contact page
+          </Link>
+          .
+        </p>
       </div>
     </div>
   )

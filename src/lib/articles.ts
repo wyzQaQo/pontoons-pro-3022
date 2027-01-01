@@ -11,6 +11,8 @@ export interface Article {
   featuredImage?: string
   keywords: string[]
   content: string
+  /** 文章正文中的本地化内链映射（源绝对路径 -> 本地化路径）。仅在 getArticleContent 中使用。 */
+  localizedLinks?: Record<string, string>
 }
 
 /**
@@ -75,4 +77,34 @@ export function getAllArticles(): Article[] {
 
 export function getArticleBySlug(slug: string): Article | undefined {
   return getAllArticles().find((a) => a.slug === slug)
+}
+
+/**
+ * 返回文章正文，按 locale 重写内链路径。
+ *
+ * 背景：content/articles/*.mdx 用绝对路径写内链（如 /products/...、/contact），
+ * 而非默认语言（en）的路由前缀在根目录、其余语言在 /{locale}/。
+ * 为了让同一篇 MDX 在 4 个语言版本中都指向正确的本地化页面，
+ * 由本函数在运行时把正文里的站内链接改写为 localePath 的结果。
+ *
+ * 只重写站内相对路径（/products、/contact、/blog、/resources、/industries、/about、
+ * /factory、/quality、/certificates、/terms-of-service、/privacy-policy），
+ * 不动 http(s) 外链、锚点、mailto 与代码块。
+ */
+import { localePath, type Locale } from "@/lib/i18n"
+
+const INTERNAL_PREFIX_RE =
+  /^\/(products|contact|blog|resources|industries|about|factory|quality|certificates|terms-of-service|privacy-policy)(\/|$)/
+
+export function getArticleContent(slug: string, locale: Locale): string | undefined {
+  const article = getArticleBySlug(slug)
+  if (!article) return undefined
+  return article.content.replace(
+    /\[([^\]]+)\]\(([^)]+)\)/g,
+    (_m, label: string, href: string) => {
+      const trimmed = href.trim()
+      if (!INTERNAL_PREFIX_RE.test(trimmed)) return _m
+      return `[${label}](${localePath(locale, trimmed)})`
+    }
+  )
 }
