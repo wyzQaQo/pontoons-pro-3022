@@ -69,10 +69,22 @@
       "floatingDock": "Muelles Marinos"
     },
     "specs": [
-      { "value": "350+ kg/m²", "label": "Flotabilidad Monocapa" },
-      { "value": "UV15", "label": "HMWHDPE Marino/Embalse" },
-      { "value": "Acero 316L", "label": "Herrajes de Fondeo" },
-      { "value": "4:1", "label": "Factor de Seguridad" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Flotabilidad Monocapa"
+      },
+      {
+        "value": "UV15",
+        "label": "HMWHDPE Marino/Embalse"
+      },
+      {
+        "value": "Acero 316L",
+        "label": "Herrajes de Fondeo"
+      },
+      {
+        "value": "4:1",
+        "label": "Factor de Seguridad"
+      }
     ]
   },
   "coreSolutions": {
@@ -90,9 +102,18 @@
         "image": "/images/products/fpv-walkway-1.webp",
         "alt": "Pasarela flotante modular de HDPE para operación y mantenimiento de planta solar fotovoltaica sobre embalse",
         "stats": [
-          { "value": "350 kg/m²", "label": "Flotabilidad" },
-          { "value": "COF ≥0,65", "label": "Antideslizante" },
-          { "value": "316L SS", "label": "Fondeo" }
+          {
+            "value": "350 kg/m²",
+            "label": "Flotabilidad"
+          },
+          {
+            "value": "COF ≥0,65",
+            "label": "Antideslizante"
+          },
+          {
+            "value": "316L SS",
+            "label": "Fondeo"
+          }
         ]
       },
       {
@@ -104,9 +125,18 @@
         "image": "/images/products/workboat-dock-1.webp",
         "alt": "Embarcación comercial atracada junto a un muelle flotante modular de HDPE en aguas portuarias",
         "stats": [
-          { "value": "700 kg/m²", "label": "Doble Capa" },
-          { "value": "50 kN", "label": "Cornamusas 316L" },
-          { "value": "Flexible", "label": "Unión Anti-Oleaje" }
+          {
+            "value": "700 kg/m²",
+            "label": "Doble Capa"
+          },
+          {
+            "value": "50 kN",
+            "label": "Cornamusas 316L"
+          },
+          {
+            "value": "Flexible",
+            "label": "Unión Anti-Oleaje"
+          }
         ]
       },
       {
@@ -118,9 +148,18 @@
         "image": "/images/solutions/floating-dock.webp",
         "alt": "Cubos modulares de HDPE interconectados formando una pasarela flotante recta sobre agua costera en calma",
         "stats": [
-          { "value": "50x50x40cm", "label": "Dimensión" },
-          { "value": "350 kg/m²", "label": "Flotabilidad" },
-          { "value": "UV15", "label": "Estabilizado" }
+          {
+            "value": "50x50x40cm",
+            "label": "Dimensión"
+          },
+          {
+            "value": "350 kg/m²",
+            "label": "Flotabilidad"
+          },
+          {
+            "value": "UV15",
+            "label": "Estabilizado"
+          }
         ]
       },
       {
@@ -132,9 +171,18 @@
         "image": "/images/products/fpv-inverter-1.webp",
         "alt": "Plataforma pontón modular de HDPE de alta flotabilidad diseñada para equipos solares flotantes en embalse",
         "stats": [
-          { "value": "1000 kg/m²", "label": "Flotabilidad" },
-          { "value": "4:1", "label": "Seguridad" },
-          { "value": "UV15", "label": "Apto Embalse" }
+          {
+            "value": "1000 kg/m²",
+            "label": "Flotabilidad"
+          },
+          {
+            "value": "4:1",
+            "label": "Seguridad"
+          },
+          {
+            "value": "UV15",
+            "label": "Apto Embalse"
+          }
         ]
       }
     ]
@@ -253,10 +301,22 @@
     "heading": "Especificaciones Clave de Ingeniería",
     "description": "Valores físicos verificables en cada sistema modular PontoonPro, inspeccionados por lote antes del despacho de exportación.",
     "items": [
-      { "value": "350+ kg/m²", "label": "Flotabilidad Monocapa" },
-      { "value": "700 kg/m²", "label": "Capacidad Doble Capa" },
-      { "value": "-40°C / +80°C", "label": "Rango Térmico Operativo" },
-      { "value": "Acero 316L", "label": "Herrajes y Fondeo Marino" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Flotabilidad Monocapa"
+      },
+      {
+        "value": "700 kg/m²",
+        "label": "Capacidad Doble Capa"
+      },
+      {
+        "value": "-40°C / +80°C",
+        "label": "Rango Térmico Operativo"
+      },
+      {
+        "value": "Acero 316L",
+        "label": "Herrajes y Fondeo Marino"
+      }
     ]
   },
   "deploymentProfiles": {
@@ -416,5 +476,11 @@
     "blogDesc": "Guías prácticas sobre cargas de fondeo, estabilización UV15 en HMWHDPE, pasarelas O&M FPV y selección de muelles.",
     "readArticle": "Leer artículo",
     "backToBlog": "Volver a Artículos Técnicos"
+  },
+  "internalLinks": {
+    "relatedSystems": "Sistemas relacionados: ",
+    "exploreSystems": "Explora nuestros sistemas flotantes: ",
+    "compareSystems": "Compara con sistemas flotantes relacionados: ",
+    "seeAll": "Ver todos los sistemas flotantes: "
   }
 }

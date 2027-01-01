@@ -189,6 +189,7 @@ const SECTOR_CONTENT: Record<Locale, LocalizedItem[]> = {
 
 export function IndustriesView({ locale }: { locale: Locale }) {
   const s = getMessages(locale).subPages
+  const m = getMessages(locale)
   const items = SECTOR_CONTENT[locale]
   const icons = [
     <Sun key="sun" size={24} aria-hidden="true" />,
@@ -207,7 +208,23 @@ export function IndustriesView({ locale }: { locale: Locale }) {
             {s.industriesEyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.industriesHeading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{s.industriesDesc}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {s.industriesDesc}
+            {" "}
+            {m.internalLinks.exploreSystems}
+            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Modular Floating Docks
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              FPV O&M Modular Floating Walkway FW-500
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/workboat-berthing-dock-wb700")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Commercial Workboat Floating Dock WB-700
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -341,6 +358,7 @@ const ABOUT_PILLARS: Record<Locale, LocalizedItem[]> = {
 export function AboutView({ locale }: { locale: Locale }) {
   const s = getMessages(locale).subPages
   const b = getMessages(locale).benchmarks
+  const m = getMessages(locale)
   const pillars = ABOUT_PILLARS[locale]
   const icons = [
     <Shield key="s" size={22} aria-hidden="true" />,
@@ -357,7 +375,23 @@ export function AboutView({ locale }: { locale: Locale }) {
             {s.aboutEyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.aboutHeading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{s.aboutDesc}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {s.aboutDesc}
+            {" "}
+            {m.internalLinks.exploreSystems}
+            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Modular Floating Docks
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              HDPE Modular Pontoon Cube PP-5050
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/heavy-duty-industrial-pontoon-pp1000")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Heavy-Duty Industrial Pontoon PP-1000
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16 max-w-4xl mx-auto">
@@ -529,6 +563,7 @@ const FACTORY_STEPS: Record<Locale, LocalizedItem[]> = {
 
 export function FactoryView({ locale }: { locale: Locale }) {
   const s = getMessages(locale).subPages
+  const m = getMessages(locale)
   const steps = FACTORY_STEPS[locale]
   const icons = [
     <Cog key="1" size={22} aria-hidden="true" />,
@@ -546,7 +581,23 @@ export function FactoryView({ locale }: { locale: Locale }) {
             {s.factoryEyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.factoryHeading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{s.factoryDesc}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {s.factoryDesc}
+            {" "}
+            {m.internalLinks.exploreSystems}
+            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Modular Floating Docks
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              HDPE Modular Pontoon Cube PP-5050
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/workboat-berthing-dock-wb700")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Commercial Workboat Floating Dock WB-700
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="max-w-4xl mx-auto space-y-5">
@@ -720,6 +771,7 @@ const QUALITY_TESTS: Record<Locale, LocalizedItem[]> = {
 
 export function QualityView({ locale }: { locale: Locale }) {
   const s = getMessages(locale).subPages
+  const m = getMessages(locale)
   const tests = QUALITY_TESTS[locale]
   const icons = [
     <Gauge key="1" size={20} aria-hidden="true" />,
@@ -737,7 +789,23 @@ export function QualityView({ locale }: { locale: Locale }) {
             {s.qualityEyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.qualityHeading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{s.qualityDesc}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {s.qualityDesc}
+            {" "}
+            {m.internalLinks.exploreSystems}
+            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Modular Floating Docks
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              HDPE Modular Pontoon Cube PP-5050
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/mooring-cleat-anchor-kit-mc500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              316L Mooring Cleat & Anchor Kit MC-500
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -940,6 +1008,7 @@ const STANDARDS_ITEMS: Record<Locale, LocalizedItem[]> = {
 
 export function CertificatesView({ locale }: { locale: Locale }) {
   const s = getMessages(locale).subPages
+  const m = getMessages(locale)
   const certs = STANDARDS_ITEMS[locale]
 
   return (
@@ -950,7 +1019,23 @@ export function CertificatesView({ locale }: { locale: Locale }) {
             {s.certsEyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.certsHeading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{s.certsDesc}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {s.certsDesc}
+            {" "}
+            {m.internalLinks.exploreSystems}
+            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Modular Floating Docks
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              FPV O&M Modular Floating Walkway FW-500
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/mooring-cleat-anchor-kit-mc500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              316L Mooring Cleat & Anchor Kit MC-500
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -1046,7 +1131,23 @@ export function ResourcesView({ locale }: { locale: Locale }) {
             {s.resourcesEyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.resourcesHeading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{s.resourcesDesc}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {s.resourcesDesc}
+            {" "}
+            {m.internalLinks.exploreSystems}
+            <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              FPV O&M Modular Floating Walkway FW-500
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/workboat-berthing-dock-wb700")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Commercial Workboat Floating Dock WB-700
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              HDPE Modular Pontoon Cube PP-5050
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">

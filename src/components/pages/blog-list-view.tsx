@@ -6,6 +6,7 @@ import { getMessages } from "@/lib/messages"
 
 export function BlogListView({ locale }: { locale: Locale }) {
   const s = getMessages(locale).subPages
+  const m = getMessages(locale)
   const articles = getAllArticles()
 
   return (
@@ -16,7 +17,23 @@ export function BlogListView({ locale }: { locale: Locale }) {
             {s.blogEyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.blogHeading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{s.blogDesc}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {s.blogDesc}
+            {" "}
+            {m.internalLinks.exploreSystems}
+            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Modular Floating Docks
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              FPV O&M Modular Floating Walkway FW-500
+            </Link>
+            ,{" "}
+            <Link href={localePath(locale, "/products/workboat-berthing-dock-wb700")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              Commercial Workboat Floating Dock WB-700
+            </Link>
+            .
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">

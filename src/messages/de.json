@@ -69,10 +69,22 @@
       "floatingDock": "Marina-Stege"
     },
     "specs": [
-      { "value": "350+ kg/m²", "label": "Einlagiger Auftrieb" },
-      { "value": "UV15", "label": "Marine-/Speicher-HMWHDPE" },
-      { "value": "316L-Stahl", "label": "Verankerungshardware" },
-      { "value": "4:1", "label": "Sicherheitsfaktor" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Einlagiger Auftrieb"
+      },
+      {
+        "value": "UV15",
+        "label": "Marine-/Speicher-HMWHDPE"
+      },
+      {
+        "value": "316L-Stahl",
+        "label": "Verankerungshardware"
+      },
+      {
+        "value": "4:1",
+        "label": "Sicherheitsfaktor"
+      }
     ]
   },
   "coreSolutions": {
@@ -90,9 +102,18 @@
         "image": "/images/products/fpv-walkway-1.webp",
         "alt": "Modularer HDPE-Wartungssteg einer schwimmenden Solaranlage auf einem Speicherbecken",
         "stats": [
-          { "value": "350 kg/m²", "label": "Auftrieb" },
-          { "value": "COF ≥0,65", "label": "Rutschhemmung" },
-          { "value": "316L-Stahl", "label": "Verankerung" }
+          {
+            "value": "350 kg/m²",
+            "label": "Auftrieb"
+          },
+          {
+            "value": "COF ≥0,65",
+            "label": "Rutschhemmung"
+          },
+          {
+            "value": "316L-Stahl",
+            "label": "Verankerung"
+          }
         ]
       },
       {
@@ -104,9 +125,18 @@
         "image": "/images/products/workboat-dock-1.webp",
         "alt": "Gewerbliches Arbeitsboot vertäut an einem modularen HDPE-Schwimmsteg im Hafenbecken",
         "stats": [
-          { "value": "700 kg/m²", "label": "Doppellagig" },
-          { "value": "50 kN", "label": "316L-Klampen" },
-          { "value": "Wellenflex", "label": "Bolzenverbindung" }
+          {
+            "value": "700 kg/m²",
+            "label": "Doppellagig"
+          },
+          {
+            "value": "50 kN",
+            "label": "316L-Klampen"
+          },
+          {
+            "value": "Wellenflex",
+            "label": "Bolzenverbindung"
+          }
         ]
       },
       {
@@ -118,9 +148,18 @@
         "image": "/images/solutions/floating-dock.webp",
         "alt": "Verriegelte modulare HDPE-Schwimmpontons als gerader Steg über ruhigem Küstengewässer",
         "stats": [
-          { "value": "50x50x40cm", "label": "Modulmaß" },
-          { "value": "350 kg/m²", "label": "Auftrieb" },
-          { "value": "UV15", "label": "Stabilisiert" }
+          {
+            "value": "50x50x40cm",
+            "label": "Modulmaß"
+          },
+          {
+            "value": "350 kg/m²",
+            "label": "Auftrieb"
+          },
+          {
+            "value": "UV15",
+            "label": "Stabilisiert"
+          }
         ]
       },
       {
@@ -132,9 +171,18 @@
         "image": "/images/products/fpv-inverter-1.webp",
         "alt": "Modulare HDPE-Schwimmplattform mit hohem Auftrieb für Wechselrichtertechnik auf einem Solarbecken",
         "stats": [
-          { "value": "1.000 kg/m²", "label": "Auftrieb" },
-          { "value": "4:1", "label": "Sicherheit" },
-          { "value": "UV15", "label": "Speichertauglich" }
+          {
+            "value": "1.000 kg/m²",
+            "label": "Auftrieb"
+          },
+          {
+            "value": "4:1",
+            "label": "Sicherheit"
+          },
+          {
+            "value": "UV15",
+            "label": "Speichertauglich"
+          }
         ]
       }
     ]
@@ -253,10 +301,22 @@
     "heading": "Zentrale Konstruktionsparameter im Überblick",
     "description": "Nachvollziehbare physikalische Kennwerte für jedes PontoonPro-System – chargenweise vor dem Exportversand geprüft.",
     "items": [
-      { "value": "350+ kg/m²", "label": "Einlagiger Auftrieb" },
-      { "value": "700 kg/m²", "label": "Doppellagige Tragkraft" },
-      { "value": "-40°C / +80°C", "label": "Einsatztemperatur" },
-      { "value": "316L-Stahl", "label": "Marine-Verankerung" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Einlagiger Auftrieb"
+      },
+      {
+        "value": "700 kg/m²",
+        "label": "Doppellagige Tragkraft"
+      },
+      {
+        "value": "-40°C / +80°C",
+        "label": "Einsatztemperatur"
+      },
+      {
+        "value": "316L-Stahl",
+        "label": "Marine-Verankerung"
+      }
     ]
   },
   "deploymentProfiles": {
@@ -416,5 +476,11 @@
     "blogDesc": "Praxisbeiträge zu Verankerungslasten, UV15-HMWHDPE-Stabilisierung, FPV-O&M-Zugängen und der Materialwahl im Stegbau.",
     "readArticle": "Artikel lesen",
     "backToBlog": "Zurück zu den Fachartikeln"
+  },
+  "internalLinks": {
+    "relatedSystems": "Verwandte Systeme: ",
+    "exploreSystems": "Entdecke unsere Schwimmsysteme: ",
+    "compareSystems": "Vergleiche mit verwandten Schwimmsystemen: ",
+    "seeAll": "Siehe alle Schwimmsysteme: "
   }
 }

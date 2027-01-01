@@ -7,6 +7,8 @@ import {
   getProductBySlug,
   getProductsByCategory,
   getRelatedProducts,
+  getSiblingProducts,
+  getProductById,
   productCategories,
 } from "@/config/products"
 import { siteConfig } from "@/config/site"
@@ -71,6 +73,16 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
             </div>
           </div>
 
+          <p className="text-white/55 leading-relaxed max-w-5xl mx-auto mb-10 text-center">
+            {m.internalLinks.compareSystems}
+            {catProducts.map((product) => (
+              <Link key={product.id} href={localePath(locale, `/products/${product.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                {product.name}
+              </Link>
+            ))}
+            .
+          </p>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
             {catProducts.map((product) => (
               <div key={product.id} className="card-cq">
@@ -120,6 +132,7 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
   const rawCat = productCategories.find((c) => c.id === product.categoryId)
   const category = rawCat ? getLocalizedCategory(rawCat, locale) : undefined
   const related = getRelatedProducts(product.id).map((rp) => getLocalizedProduct(rp, locale))
+  const siblings = getSiblingProducts(product.id).map((sp) => getLocalizedProduct(sp, locale))
 
   const breadcrumbs = [
     { name: m.nav.home, href: localePath(locale, "/") },
@@ -198,7 +211,25 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
             </div>
 
             <h1 className="text-2xl md:text-4xl font-bold tracking-tight mb-4">{product.name}</h1>
-            <p className="text-white/60 leading-relaxed mb-8">{product.description}</p>
+            <p className="text-white/60 leading-relaxed mb-8">
+          {product.description}
+          {" "}
+          {category && (
+            <Link href={localePath(locale, `/products/${category.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              {m.internalLinks.seeAll}
+            </Link>
+          )}
+          {siblings.length > 0 && (
+            <>
+              {siblings.map((sp) => (
+                <Link key={sp.id} href={localePath(locale, `/products/${sp.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                  {sp.name}
+                </Link>
+              ))}
+              .
+            </>
+          )}
+        </p>
 
             <div className="space-y-3 mb-8">
               {product.features.map((feature) => (
@@ -230,7 +261,19 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
               <Link href={localePath(locale, "/about")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
                 about our floating dock company
               </Link>
-              .
+              {" "}
+              {related.length > 0 && (
+                <>
+                  {" "}
+                  {m.internalLinks.relatedSystems}
+                  {related.map((rp) => (
+                    <Link key={rp.id} href={localePath(locale, `/products/${rp.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                      {rp.name}
+                    </Link>
+                  ))}
+                  .
+                </>
+              )}
             </p>
 
             <div className="flex flex-wrap gap-3 mb-8">

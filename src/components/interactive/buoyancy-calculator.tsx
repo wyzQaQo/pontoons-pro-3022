@@ -16,6 +16,7 @@ export function BuoyancyCalculator({ locale = "en" }: { locale?: Locale }) {
   const [dockType, setDockType] = useState<DockProfile>("fpv")
 
   const c = getMessages(locale).calculator
+  const m = getMessages(locale)
 
   const results = useMemo(() => {
     const l = Math.max(0, parseFloat(length) || 0)
@@ -62,6 +63,26 @@ export function BuoyancyCalculator({ locale = "en" }: { locale?: Locale }) {
       <div className="absolute inset-0 ocean-bottom pointer-events-none" />
       <div className="max-w-[1400px] mx-auto px-4 md:px-8">
         <SectionHeading eyebrow={c.eyebrow} heading={c.heading} description={c.description} />
+
+        <p className="mt-8 text-white/55 leading-relaxed max-w-5xl mx-auto text-center">
+          {m.internalLinks.exploreSystems}
+          <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Modular Floating Docks
+          </Link>
+          ,{" "}
+          <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            HDPE Modular Pontoon Cube PP-5050
+          </Link>
+          ,{" "}
+          <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            FPV O&M Modular Floating Walkway FW-500
+          </Link>
+          ,{" "}
+          <Link href={localePath(locale, "/products/workboat-berthing-dock-wb700")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+            Commercial Workboat Floating Dock WB-700
+          </Link>
+          .
+        </p>
 
         <div className="mt-14 grid grid-cols-1 lg:grid-cols-5 gap-8 max-w-5xl mx-auto">
           <div className="lg:col-span-2 glass-card p-6 md:p-8 space-y-6">
