@@ -11,9 +11,9 @@
     "factoryTitle": "Fabrication et Soufflage HMWHDPE | PontoonPro",
     "factoryDesc": "Découvrez notre procédé de moulage par soufflage HMWHDPE vierge, les essais de flottabilité par lot, le contrôle UV15 et le colisage maritime.",
     "qualityTitle": "Contrôle Qualité et Essais Matériaux PEHD",
-    "qualityDesc": "Protocoles de vérification HMWHDPE\u202f: vieillissement UV ASTM G154, brouillard salin ASTM B117, contrôle résine ISO 1183 et essais de charge par lot.",
+    "qualityDesc": "Protocoles de vérification HMWHDPE : vieillissement UV ASTM G154, brouillard salin ASTM B117, contrôle résine ISO 1183 et essais de charge par lot.",
     "certificatesTitle": "Normes d'Ingénierie et Référentiels d'Essais",
-    "certificatesDesc": "Références techniques pour polymères et visserie marine\u202f: gestion qualité ISO 9001, résistance UV ASTM G154, ASTM B117 et conformité RoHS/REACH.",
+    "certificatesDesc": "Références techniques pour polymères et visserie marine : gestion qualité ISO 9001, résistance UV ASTM G154, ASTM B117 et conformité RoHS/REACH.",
     "resourcesTitle": "Ressources d'Ingénierie Marine et Flottabilité",
     "resourcesDesc": "Accédez au calculateur de flottabilité, aux guides d'ancrage solaire flottant et aux manuels de montage pour bureaux d'études et EPC.",
     "calculatorTitle": "Calculateur de Flottabilité Pontons PEHD",
@@ -69,10 +69,22 @@
       "floatingDock": "Quais de Marina"
     },
     "specs": [
-      { "value": "350+ kg/m²", "label": "Flottabilité Simple Couche" },
-      { "value": "UV15", "label": "HMWHDPE Marin/Réservoir" },
-      { "value": "Inox 316L", "label": "Ancrage et Visserie" },
-      { "value": "4:1", "label": "Coefficient de Sécurité" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Flottabilité Simple Couche"
+      },
+      {
+        "value": "UV15",
+        "label": "HMWHDPE Marin/Réservoir"
+      },
+      {
+        "value": "Inox 316L",
+        "label": "Ancrage et Visserie"
+      },
+      {
+        "value": "4:1",
+        "label": "Coefficient de Sécurité"
+      }
     ]
   },
   "coreSolutions": {
@@ -90,9 +102,18 @@
         "image": "/images/products/fpv-walkway-1.webp",
         "alt": "Passerelle flottante modulaire en PEHD dédiée à la maintenance d'une centrale solaire flottante sur réservoir",
         "stats": [
-          { "value": "350 kg/m²", "label": "Flottabilité" },
-          { "value": "COF ≥0,65", "label": "Antidérapant" },
-          { "value": "Inox 316L", "label": "Ancrage" }
+          {
+            "value": "350 kg/m²",
+            "label": "Flottabilité"
+          },
+          {
+            "value": "COF ≥0,65",
+            "label": "Antidérapant"
+          },
+          {
+            "value": "Inox 316L",
+            "label": "Ancrage"
+          }
         ]
       },
       {
@@ -104,9 +125,18 @@
         "image": "/images/products/workboat-dock-1.webp",
         "alt": "Bateau de travail commercial amarré le long d'un quai flottant modulaire en PEHD en zone portuaire",
         "stats": [
-          { "value": "700 kg/m²", "label": "Double Couche" },
-          { "value": "50 kN", "label": "Taquets 316L" },
-          { "value": "Souple", "label": "Liaison Anti-Houle" }
+          {
+            "value": "700 kg/m²",
+            "label": "Double Couche"
+          },
+          {
+            "value": "50 kN",
+            "label": "Taquets 316L"
+          },
+          {
+            "value": "Souple",
+            "label": "Liaison Anti-Houle"
+          }
         ]
       },
       {
@@ -118,9 +148,18 @@
         "image": "/images/solutions/floating-dock.webp",
         "alt": "Cubes pontons modulaires en PEHD assemblés en passerelle rectiligne sur une eau côtière calme",
         "stats": [
-          { "value": "50x50x40cm", "label": "Format" },
-          { "value": "350 kg/m²", "label": "Flottabilité" },
-          { "value": "UV15", "label": "Stabilisé" }
+          {
+            "value": "50x50x40cm",
+            "label": "Format"
+          },
+          {
+            "value": "350 kg/m²",
+            "label": "Flottabilité"
+          },
+          {
+            "value": "UV15",
+            "label": "Stabilisé"
+          }
         ]
       },
       {
@@ -132,9 +171,18 @@
         "image": "/images/products/fpv-inverter-1.webp",
         "alt": "Plateforme ponton modulaire en PEHD haute flottabilité supportant des équipements photovoltaïques flottants",
         "stats": [
-          { "value": "1 000 kg/m²", "label": "Flottabilité" },
-          { "value": "4:1", "label": "Sécurité" },
-          { "value": "UV15", "label": "Réservoir Sûr" }
+          {
+            "value": "1 000 kg/m²",
+            "label": "Flottabilité"
+          },
+          {
+            "value": "4:1",
+            "label": "Sécurité"
+          },
+          {
+            "value": "UV15",
+            "label": "Réservoir Sûr"
+          }
         ]
       }
     ]
@@ -253,10 +301,22 @@
     "heading": "Paramètres Clés d'Ingénierie",
     "description": "Caractéristiques physiques vérifiables sur chaque système modulaire PontoonPro, contrôlées par lot avant expédition.",
     "items": [
-      { "value": "350+ kg/m²", "label": "Flottabilité Simple Couche" },
-      { "value": "700 kg/m²", "label": "Capacité Double Couche" },
-      { "value": "-40°C / +80°C", "label": "Plage Thermique d'Emploi" },
-      { "value": "Inox 316L", "label": "Nuance d'Ancrage Marin" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Flottabilité Simple Couche"
+      },
+      {
+        "value": "700 kg/m²",
+        "label": "Capacité Double Couche"
+      },
+      {
+        "value": "-40°C / +80°C",
+        "label": "Plage Thermique d'Emploi"
+      },
+      {
+        "value": "Inox 316L",
+        "label": "Nuance d'Ancrage Marin"
+      }
     ]
   },
   "deploymentProfiles": {
@@ -293,17 +353,17 @@
     ]
   },
   "cta": {
-    "heading": "Prêt à Spécifier Votre Système Flottant\u202f?",
+    "heading": "Prêt à Spécifier Votre Système Flottant ?",
     "description": "Transmettez-nous vos dimensions, votre marnage et vos charges d'exploitation pour recevoir un plan préliminaire, une nomenclature et un devis CIF/FOB sous 24 heures.",
     "primary": "Demander un Devis Technique",
     "whatsapp": "WhatsApp +1 (786) 408-2951",
-    "directEmailPrefix": "Ou écrivez directement à notre bureau d'études\u202f:"
+    "directEmailPrefix": "Ou écrivez directement à notre bureau d'études :"
   },
   "popover": {
     "triggerLabel": "Devis Rapide",
     "triggerAria": "Ouvrir la carte de demande rapide",
     "badge": "Bureau d'Études · Réponse Directe",
-    "title": "Besoin d'un Devis Quai ou Passerelle FPV\u202f?",
+    "title": "Besoin d'un Devis Quai ou Passerelle FPV ?",
     "subtitle": "Précisez les dimensions, l'usage (O&M FPV, bateau de travail, marina) et le port de destination.",
     "emailLabel": "E-mail Ventes Techniques",
     "whatsappLabel": "Discuter sur WhatsApp",
@@ -416,5 +476,11 @@
     "blogDesc": "Guides pratiques sur les charges d'ancrage, la stabilisation UV15 du HMWHDPE, les passerelles O&M FPV et le choix des matériaux de quai.",
     "readArticle": "Lire l'article",
     "backToBlog": "Retour aux Articles Techniques"
+  },
+  "internalLinks": {
+    "relatedSystems": "Systèmes connexes: ",
+    "exploreSystems": "Découvrez nos systèmes flottants: ",
+    "compareSystems": "Compare avec des systèmes flotants connexes: ",
+    "seeAll": "Voir tous les systèmes flottants: "
   }
 }

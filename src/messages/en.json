@@ -69,10 +69,22 @@
       "floatingDock": "Marina Docks"
     },
     "specs": [
-      { "value": "350+ kg/m²", "label": "Single-Layer Buoyancy" },
-      { "value": "UV15", "label": "Food/Marine HMWHDPE" },
-      { "value": "316L SS", "label": "Marine Mooring Hardware" },
-      { "value": "4:1", "label": "Design Safety Factor" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Single-Layer Buoyancy"
+      },
+      {
+        "value": "UV15",
+        "label": "Food/Marine HMWHDPE"
+      },
+      {
+        "value": "316L SS",
+        "label": "Marine Mooring Hardware"
+      },
+      {
+        "value": "4:1",
+        "label": "Design Safety Factor"
+      }
     ]
   },
   "coreSolutions": {
@@ -90,9 +102,18 @@
         "image": "/images/products/fpv-walkway-1.webp",
         "alt": "Modular HDPE floating solar FPV O&M maintenance walkway spanning across a water reservoir",
         "stats": [
-          { "value": "350 kg/m²", "label": "Buoyancy" },
-          { "value": "COF ≥0.65", "label": "Wet Anti-Slip" },
-          { "value": "316L SS", "label": "Anchoring" }
+          {
+            "value": "350 kg/m²",
+            "label": "Buoyancy"
+          },
+          {
+            "value": "COF ≥0.65",
+            "label": "Wet Anti-Slip"
+          },
+          {
+            "value": "316L SS",
+            "label": "Anchoring"
+          }
         ]
       },
       {
@@ -104,9 +125,18 @@
         "image": "/images/products/workboat-dock-1.webp",
         "alt": "Commercial workboat moored alongside a modular HDPE floating dock in harbor waters",
         "stats": [
-          { "value": "700 kg/m²", "label": "Double-Layer" },
-          { "value": "50 kN", "label": "316L Cleats" },
-          { "value": "Wave-Flex", "label": "Pin Joints" }
+          {
+            "value": "700 kg/m²",
+            "label": "Double-Layer"
+          },
+          {
+            "value": "50 kN",
+            "label": "316L Cleats"
+          },
+          {
+            "value": "Wave-Flex",
+            "label": "Pin Joints"
+          }
         ]
       },
       {
@@ -118,9 +148,18 @@
         "image": "/images/solutions/floating-dock.webp",
         "alt": "Interlocking modular HDPE pontoon cubes forming a straight floating walkway across calm coastal water",
         "stats": [
-          { "value": "50x50x40cm", "label": "Module Size" },
-          { "value": "350 kg/m²", "label": "Buoyancy" },
-          { "value": "UV15", "label": "Stabilized" }
+          {
+            "value": "50x50x40cm",
+            "label": "Module Size"
+          },
+          {
+            "value": "350 kg/m²",
+            "label": "Buoyancy"
+          },
+          {
+            "value": "UV15",
+            "label": "Stabilized"
+          }
         ]
       },
       {
@@ -132,9 +171,18 @@
         "image": "/images/products/fpv-inverter-1.webp",
         "alt": "High-buoyancy modular HDPE pontoon platform supporting floating solar power equipment on a reservoir",
         "stats": [
-          { "value": "1,000 kg/m²", "label": "Buoyancy" },
-          { "value": "4:1", "label": "Safety Factor" },
-          { "value": "UV15", "label": "Reservoir Safe" }
+          {
+            "value": "1,000 kg/m²",
+            "label": "Buoyancy"
+          },
+          {
+            "value": "4:1",
+            "label": "Safety Factor"
+          },
+          {
+            "value": "UV15",
+            "label": "Reservoir Safe"
+          }
         ]
       }
     ]
@@ -253,10 +301,22 @@
     "heading": "Core Engineering Specifications at a Glance",
     "description": "Verifiable physical parameters behind every PontoonPro modular system—tested at batch level before export dispatch.",
     "items": [
-      { "value": "350+ kg/m²", "label": "Single-Layer Reserve Buoyancy" },
-      { "value": "700 kg/m²", "label": "Double-Layer Workboat Capacity" },
-      { "value": "-40°C / +80°C", "label": "Operating Temperature Range" },
-      { "value": "316L SS", "label": "Marine Mooring & Fastener Grade" }
+      {
+        "value": "350+ kg/m²",
+        "label": "Single-Layer Reserve Buoyancy"
+      },
+      {
+        "value": "700 kg/m²",
+        "label": "Double-Layer Workboat Capacity"
+      },
+      {
+        "value": "-40°C / +80°C",
+        "label": "Operating Temperature Range"
+      },
+      {
+        "value": "316L SS",
+        "label": "Marine Mooring & Fastener Grade"
+      }
     ]
   },
   "deploymentProfiles": {
@@ -416,5 +476,11 @@
     "blogDesc": "Practical guides on mooring loads, HMWHDPE UV15 stabilization, floating solar O&M access, and dock material selection.",
     "readArticle": "Read article",
     "backToBlog": "Back to Technical Articles"
+  },
+  "internalLinks": {
+    "relatedSystems": "Related systems: ",
+    "exploreSystems": "Explore our floating systems: ",
+    "compareSystems": "Compare with related floating systems: ",
+    "seeAll": "See all floating systems: "
   }
 }

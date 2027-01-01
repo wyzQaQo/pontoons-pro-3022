@@ -18,6 +18,7 @@ export function ProductsCatalogView({ locale }: { locale: Locale }) {
   const [activeCategory, setActiveCategory] = useState<string>("all")
   const [searchQuery, setSearchQuery] = useState("")
   const m = getMessages(locale).productsPage
+  const il = getMessages(locale).internalLinks
 
   const localizedCategories = useMemo(
     () => productCategories.map((c) => getLocalizedCategory(c, locale)),
@@ -56,7 +57,19 @@ export function ProductsCatalogView({ locale }: { locale: Locale }) {
             {m.eyebrow}
           </p>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{m.heading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{m.description}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {m.description}
+            {" "}
+            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+              {il.exploreSystems}
+            </Link>
+            {localizedProducts.slice(0, 4).map((product) => (
+              <Link key={product.id} href={localePath(locale, `/products/${product.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                {product.name}
+              </Link>
+            ))}
+            .
+          </p>
         </motion.div>
 
         <div className="flex flex-col md:flex-row gap-4 mb-12 max-w-4xl mx-auto">

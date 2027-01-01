@@ -1366,6 +1366,16 @@ export function getLocalizedProduct(product: Product, locale: Locale) {
   }
 }
 
+export function getProductById(id: string): Product | undefined {
+  return products.find((p) => p.id === id)
+}
+
+export function getSiblingProducts(productId: string): Product[] {
+  const product = products.find((p) => p.id === productId)
+  if (!product) return []
+  return getProductsByCategory(product.categoryId).filter((p) => p.id !== productId)
+}
+
 export function getProductsByCategory(categoryId: string): Product[] {
   return products.filter((p) => p.categoryId === categoryId).sort((a, b) => a.order - b.order)
 }
