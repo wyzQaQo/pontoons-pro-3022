@@ -4,7 +4,7 @@ import ReactMarkdown from "react-markdown"
 import type { Components } from "react-markdown"
 import remarkGfm from "remark-gfm"
 import { Calendar, ArrowLeft, Tag } from "lucide-react"
-import { getArticleBySlug, type Article } from "@/lib/articles"
+import { getArticleBySlug, getArticleContent, type Article } from "@/lib/articles"
 import { siteConfig } from "@/config/site"
 import { absoluteLocaleUrl, localePath, type Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
@@ -118,6 +118,8 @@ export function BlogDetailView({ slug, locale }: { slug: string; locale: Locale 
   const article = getArticleBySlug(slug)
   if (!article) notFound()
 
+  // 按 locale 重写正文内链路径，使同一篇 MDX 在 4 个语言版本中都指向正确的本地化页面。
+  const content = getArticleContent(slug, locale) ?? article.content
   const m = getMessages(locale)
   const breadcrumbs = [
     { name: m.nav.home, href: localePath(locale, "/") },
@@ -170,7 +172,7 @@ export function BlogDetailView({ slug, locale }: { slug: string; locale: Locale 
 
         <article>
           <ReactMarkdown remarkPlugins={[remarkGfm]} components={mdComponents}>
-            {article.content}
+            {content}
           </ReactMarkdown>
         </article>
 
