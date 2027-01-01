@@ -93,23 +93,13 @@ export function MainNav({ locale }: { locale: Locale }) {
     >
       <div className="max-w-[1400px] mx-auto px-4 md:px-8 flex items-center justify-between gap-4">
         <Link href={localePath(locale, "/")} className="flex items-center gap-2.5 group shrink-0">
-          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center group-hover:shadow-lg group-hover:shadow-primary/20 transition-shadow">
-            <svg
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="white"
-              strokeWidth="2.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M12 2L2 7l10 5 10-5-10-5z" />
-              <path d="M2 17l10 5 10-5" />
-              <path d="M2 12l10 5 10-5" />
-            </svg>
-          </div>
+          <img
+            src="/logo.svg"
+            alt="100Pontoon modular floating dock logo"
+            width={36}
+            height={36}
+            className="w-9 h-9 shrink-0"
+          />
           <span className="text-lg font-bold tracking-tight">
             {siteConfig.name}
             <span className="text-primary">.</span>

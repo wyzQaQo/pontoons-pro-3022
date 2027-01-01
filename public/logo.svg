@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="100pontoon Modular Floating Dock Logo">
+  <polygon points="8,6 56,6 60,14 60,50 56,58 8,58 4,50 4,14" fill="#0A1F33" stroke="#0284C7" stroke-width="2.4"/>
+  <polygon points="32,13 46,20 32,27 18,20" fill="#38BDF8"/>
+  <polygon points="17,24 30,31 17,38 10,31" fill="#F97316"/>
+  <polygon points="47,24 54,31 47,38 34,31" fill="#0EA5E9"/>
+  <polygon points="32,31 46,38 32,45 18,38" fill="#E0F2FE"/>
+  <path d="M12 50 Q22 45 32 50 T52 50" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+</svg>
