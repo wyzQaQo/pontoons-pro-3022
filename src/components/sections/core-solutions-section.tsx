@@ -27,14 +27,14 @@ export function CoreSolutionsSection({ locale = "en" }: { locale?: Locale }) {
     <section className="relative -mt-12 pb-16 md:pb-24 z-20">
       <div className="max-w-[1400px] mx-auto px-4 md:px-8">
         <div className="text-center mb-12">
-          <motion.p
+          <motion.span
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3"
+            className="block text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3"
           >
             {cs.eyebrow}
-          </motion.p>
+          </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}

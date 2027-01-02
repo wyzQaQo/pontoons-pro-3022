@@ -5,6 +5,7 @@ import Link from "next/link"
 import { motion, AnimatePresence } from "motion/react"
 import { Calculator, Anchor, Ship, Sun, Boxes, Ruler, ArrowRight } from "lucide-react"
 import { SectionHeading } from "@/components/ui/section-heading"
+import { ExploreLinks } from "@/components/ui/explore-links"
 import { localePath, type Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
 
@@ -16,7 +17,6 @@ export function BuoyancyCalculator({ locale = "en" }: { locale?: Locale }) {
   const [dockType, setDockType] = useState<DockProfile>("fpv")
 
   const c = getMessages(locale).calculator
-  const m = getMessages(locale)
 
   const results = useMemo(() => {
     const l = Math.max(0, parseFloat(length) || 0)
@@ -62,26 +62,24 @@ export function BuoyancyCalculator({ locale = "en" }: { locale?: Locale }) {
     <section className="section-padding relative cv-auto">
       <div className="absolute inset-0 ocean-bottom pointer-events-none" />
       <div className="max-w-[1400px] mx-auto px-4 md:px-8">
-        <SectionHeading eyebrow={c.eyebrow} heading={c.heading} description={c.description} />
+        <SectionHeading
+          eyebrow={c.eyebrow}
+          heading={c.heading}
+          description={c.description}
+          descriptionExtra={<ExploreLinks locale={locale} slugs={["standard-modular-pontoon-pp5050", "fpv-om-walkway-fw500", "workboat-berthing-dock-wb700"]} />}
+        />
 
         <p className="mt-8 text-white/55 leading-relaxed max-w-5xl mx-auto text-center">
-          {m.internalLinks.exploreSystems}
-          <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-            Modular Floating Docks
-          </Link>
-          ,{" "}
-          <Link href={localePath(locale, "/products/standard-modular-pontoon-pp5050")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-            HDPE Modular Pontoon Cube PP-5050
-          </Link>
-          ,{" "}
-          <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-            FPV O&M Modular Floating Walkway FW-500
-          </Link>
-          ,{" "}
-          <Link href={localePath(locale, "/products/workboat-berthing-dock-wb700")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-            Commercial Workboat Floating Dock WB-700
-          </Link>
-          .
+          <ExploreLinks
+            locale={locale}
+            slugs={[
+              "standard-modular-pontoon-pp5050",
+              "fpv-om-walkway-fw500",
+              "workboat-berthing-dock-wb700",
+              "short-pin-connector-ps100",
+              "side-bolt-fastening-kit-sb200",
+            ]}
+          />
         </p>
 
         <div className="mt-14 grid grid-cols-1 lg:grid-cols-5 gap-8 max-w-5xl mx-auto">

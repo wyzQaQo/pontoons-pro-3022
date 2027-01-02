@@ -13,12 +13,12 @@ import { localePath, type Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
 import { Search, ArrowRight } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
+import { ExploreLinks } from "@/components/ui/explore-links"
 
 export function ProductsCatalogView({ locale }: { locale: Locale }) {
   const [activeCategory, setActiveCategory] = useState<string>("all")
   const [searchQuery, setSearchQuery] = useState("")
   const m = getMessages(locale).productsPage
-  const il = getMessages(locale).internalLinks
 
   const localizedCategories = useMemo(
     () => productCategories.map((c) => getLocalizedCategory(c, locale)),
@@ -53,24 +53,20 @@ export function ProductsCatalogView({ locale }: { locale: Locale }) {
           transition={{ duration: 0.45 }}
           className="text-center mb-14"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-primary mb-4">
+          <span className="block text-xs font-semibold uppercase tracking-[0.22em] text-primary mb-4">
             {m.eyebrow}
-          </p>
+          </span>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{m.heading}</h1>
           <p className="mt-4 text-white/55 max-w-2xl mx-auto">
             {m.description}
             {" "}
-            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-              {il.exploreSystems}
-            </Link>
-            {localizedProducts.slice(0, 4).map((product) => (
-              <Link key={product.id} href={localePath(locale, `/products/${product.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-                {product.name}
-              </Link>
-            ))}
-            .
+            <ExploreLinks locale={locale} slugs={localizedProducts.slice(0, 4).map((product) => product.slug)} />
           </p>
         </motion.div>
+
+        <p className="text-white/55 leading-relaxed max-w-3xl mx-auto text-center mb-12">
+          <ExploreLinks locale={locale} slugs={localizedProducts.map((product) => product.slug)} />
+        </p>
 
         <div className="flex flex-col md:flex-row gap-4 mb-12 max-w-4xl mx-auto">
           <div className="relative flex-1">

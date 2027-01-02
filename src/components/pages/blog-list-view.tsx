@@ -3,38 +3,30 @@ import { Calendar, ArrowRight } from "lucide-react"
 import { getAllArticles } from "@/lib/articles"
 import { localePath, type Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
+import { ExploreLinks } from "@/components/ui/explore-links"
 
 export function BlogListView({ locale }: { locale: Locale }) {
   const s = getMessages(locale).subPages
-  const m = getMessages(locale)
   const articles = getAllArticles()
 
   return (
     <div className="pt-28 pb-24">
       <div className="max-w-[1400px] mx-auto px-4 md:px-8">
         <div className="text-center mb-16">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-primary mb-4">
+          <span className="block text-xs font-semibold uppercase tracking-[0.22em] text-primary mb-4">
             {s.blogEyebrow}
-          </p>
+          </span>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{s.blogHeading}</h1>
           <p className="mt-4 text-white/55 max-w-2xl mx-auto">
             {s.blogDesc}
             {" "}
-            {m.internalLinks.exploreSystems}
-            <Link href={localePath(locale, "/products/floating-docks")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-              Modular Floating Docks
-            </Link>
-            ,{" "}
-            <Link href={localePath(locale, "/products/fpv-om-walkway-fw500")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-              FPV O&M Modular Floating Walkway FW-500
-            </Link>
-            ,{" "}
-            <Link href={localePath(locale, "/products/workboat-berthing-dock-wb700")} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-              Commercial Workboat Floating Dock WB-700
-            </Link>
-            .
+            <ExploreLinks locale={locale} slugs={["fpv-om-walkway-fw500", "workboat-berthing-dock-wb700", "standard-modular-pontoon-pp5050"]} />
           </p>
         </div>
+
+        <p className="text-white/55 leading-relaxed max-w-3xl mx-auto text-center mb-16">
+          <ExploreLinks locale={locale} slugs={["fpv-om-walkway-fw500", "workboat-berthing-dock-wb700", "standard-modular-pontoon-pp5050", "jet-ski-drive-on-dock-jd300", "heavy-duty-industrial-pontoon-pp1000", "floating-solar-pv-system-sp2000"]} />
+        </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {articles.map((post) => (

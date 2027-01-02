@@ -6,6 +6,7 @@ import { motion } from "motion/react"
 import { siteConfig } from "@/config/site"
 import type { Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
+import { ExploreLinks } from "@/components/ui/explore-links"
 import { Mail, MessageCircle, Clock, Send, ArrowRight, CheckCircle } from "lucide-react"
 
 function ContactFormCard({ locale }: { locale: Locale }) {
@@ -225,11 +226,28 @@ export function ContactView({ locale }: { locale: Locale }) {
           animate={{ opacity: 1, y: 0 }}
           className="text-center mb-16"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-primary mb-4">
+          <span className="block text-xs font-semibold uppercase tracking-[0.22em] text-primary mb-4">
             {c.eyebrow}
-          </p>
+          </span>
           <h1 className="text-3xl md:text-5xl font-bold tracking-tight">{c.heading}</h1>
-          <p className="mt-4 text-white/55 max-w-2xl mx-auto">{c.description}</p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            {c.description}
+            {" "}
+            <ExploreLinks locale={locale} slugs={["fpv-om-walkway-fw500", "workboat-berthing-dock-wb700", "standard-modular-pontoon-pp5050"]} />
+          </p>
+          <p className="mt-4 text-white/55 max-w-2xl mx-auto">
+            <ExploreLinks
+              locale={locale}
+              slugs={[
+                "standard-modular-pontoon-pp5050",
+                "fpv-om-walkway-fw500",
+                "fpv-inverter-transformer-platform-fp1200",
+                "workboat-berthing-dock-wb700",
+                "mooring-cleat-anchor-kit-mc500",
+                "aluminum-access-gangway-ag400",
+              ]}
+            />
+          </p>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 max-w-5xl mx-auto">
