@@ -6,6 +6,7 @@ import { motion } from "motion/react"
 import { ArrowRight } from "lucide-react"
 import { localePath, type Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
+import { ExploreLinks } from "@/components/ui/explore-links"
 
 export function HeroSection({ locale = "en" }: { locale?: Locale }) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -100,9 +101,9 @@ export function HeroSection({ locale = "en" }: { locale?: Locale }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         >
-          <p className="text-xs md:text-sm font-semibold uppercase tracking-[0.22em] text-primary mb-5">
+          <span className="block text-xs md:text-sm font-semibold uppercase tracking-[0.22em] text-primary mb-5">
             {h.eyebrow}
-          </p>
+          </span>
         </motion.div>
 
         <motion.h1
@@ -122,6 +123,32 @@ export function HeroSection({ locale = "en" }: { locale?: Locale }) {
           className="max-w-3xl mx-auto mt-6 text-base md:text-lg text-white/60 leading-relaxed"
         >
           {h.description}
+          {" "}
+          <ExploreLinks
+            locale={locale}
+            slugs={["fpv-om-walkway-fw500", "workboat-berthing-dock-wb700", "standard-modular-pontoon-pp5050"]}
+          />
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
+          className="max-w-3xl mx-auto mt-4 text-sm md:text-base text-white/55 leading-relaxed"
+        >
+          <ExploreLinks
+            locale={locale}
+            slugs={[
+              "fpv-om-walkway-fw500",
+              "workboat-berthing-dock-wb700",
+              "fpv-inverter-transformer-platform-fp1200",
+              "standard-modular-pontoon-pp5050",
+              "heavy-duty-industrial-pontoon-pp1000",
+              "jet-ski-drive-on-dock-jd300",
+              "floating-solar-pv-system-sp2000",
+              "mooring-cleat-anchor-kit-mc500",
+            ]}
+          />
         </motion.p>
 
         <motion.div

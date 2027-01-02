@@ -8,13 +8,13 @@ import {
   getProductsByCategory,
   getRelatedProducts,
   getSiblingProducts,
-  getProductById,
   productCategories,
 } from "@/config/products"
 import { siteConfig } from "@/config/site"
 import { absoluteLocaleUrl, localePath, type Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
 import { Badge } from "@/components/ui/badge"
+import { ExploreLinks } from "@/components/ui/explore-links"
 import { ProductSchema, FAQSchema, BreadcrumbSchema } from "@/components/structured-data"
 import { InternalLinkingSection } from "@/components/interactive/internal-linking"
 import { ArrowLeft, ArrowRight, FileText, Check, ChevronRight, Anchor, Compass } from "lucide-react"
@@ -54,7 +54,11 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
                 {catProducts.length} {pp.categoryCountSuffix}
               </Badge>
               <h1 className="text-3xl md:text-5xl font-bold tracking-tight mb-4">{category.name}</h1>
-              <p className="text-white/60 leading-relaxed mb-8">{category.description}</p>
+              <p className="text-white/60 leading-relaxed mb-8">
+                {category.description}
+                {" "}
+                <ExploreLinks locale={locale} slugs={catProducts.map((product) => product.slug)} />
+              </p>
               <div className="flex flex-wrap gap-3">
                 <Link href={localePath(locale, "/contact")} className="btn-primary !px-8">
                   {pp.requestQuote}
@@ -74,13 +78,7 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
           </div>
 
           <p className="text-white/55 leading-relaxed max-w-5xl mx-auto mb-10 text-center">
-            {m.internalLinks.compareSystems}
-            {catProducts.map((product) => (
-              <Link key={product.id} href={localePath(locale, `/products/${product.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-                {product.name}
-              </Link>
-            ))}
-            .
+            <ExploreLinks locale={locale} slugs={catProducts.map((product) => product.slug)} lead="compareSystems" />
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
@@ -212,23 +210,19 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
 
             <h1 className="text-2xl md:text-4xl font-bold tracking-tight mb-4">{product.name}</h1>
             <p className="text-white/60 leading-relaxed mb-8">
-          {product.description}
-          {" "}
-          {category && (
-            <Link href={localePath(locale, `/products/${category.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-              {m.internalLinks.seeAll}
-            </Link>
-          )}
-          {siblings.length > 0 && (
-            <>
-              {siblings.map((sp) => (
-                <Link key={sp.id} href={localePath(locale, `/products/${sp.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-                  {sp.name}
+              {product.description}
+              {" "}
+              {category && (
+                <Link href={localePath(locale, `/products/${category.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
+                  {m.internalLinks.seeAll}
                 </Link>
-              ))}
-              .
-            </>
-          )}
+              )}
+              {siblings.length > 0 && (
+                <>
+                  {" "}
+                  <ExploreLinks locale={locale} slugs={siblings.map((sp) => sp.slug)} />
+                </>
+              )}
         </p>
 
             <div className="space-y-3 mb-8">
@@ -263,16 +257,7 @@ export function ProductOrCategoryView({ slug, locale }: { slug: string; locale: 
               </Link>
               {" "}
               {related.length > 0 && (
-                <>
-                  {" "}
-                  {m.internalLinks.relatedSystems}
-                  {related.map((rp) => (
-                    <Link key={rp.id} href={localePath(locale, `/products/${rp.slug}`)} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
-                      {rp.name}
-                    </Link>
-                  ))}
-                  .
-                </>
+                <ExploreLinks locale={locale} slugs={related.map((rp) => rp.slug)} lead="relatedSystems" />
               )}
             </p>
 

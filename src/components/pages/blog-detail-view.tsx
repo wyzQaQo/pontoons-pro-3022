@@ -9,6 +9,7 @@ import { siteConfig } from "@/config/site"
 import { absoluteLocaleUrl, localePath, type Locale } from "@/lib/i18n"
 import { getMessages } from "@/lib/messages"
 import { BreadcrumbSchema } from "@/components/structured-data"
+import { ExploreLinks } from "@/components/ui/explore-links"
 
 function resolveImage(image?: string): string {
   if (!image) return siteConfig.ogImage
@@ -114,6 +115,38 @@ const mdComponents: Components = {
   strong: ({ children }) => <strong className="text-white font-semibold">{children}</strong>,
 }
 
+/**
+ * 每篇文章首段（header description 段）追加的产品内链：只影响渲染层，
+ * 不改 article.description（meta description / JSON-LD 仍为原文）。
+ */
+const ARTICLE_LEDE_PRODUCTS: Record<string, string[]> = {
+  "calculate-mooring-loads-floating-solar": [
+    "floating-solar-pv-system-sp2000",
+    "fpv-om-walkway-fw500",
+    "mooring-cleat-anchor-kit-mc500",
+  ],
+  "hdpe-vs-concrete-vs-wood-floating-dock-comparison": [
+    "standard-modular-pontoon-pp5050",
+    "heavy-duty-industrial-pontoon-pp1000",
+    "fpv-om-walkway-fw500",
+  ],
+  "jet-ski-drive-on-dock-installation-guide": [
+    "jet-ski-drive-on-dock-jd300",
+    "mooring-cleat-anchor-kit-mc500",
+    "short-pin-connector-ps100",
+  ],
+  "marina-design-standards-developer-guide": [
+    "workboat-berthing-dock-wb700",
+    "fpv-om-walkway-fw500",
+    "aluminum-access-gangway-ag400",
+  ],
+  "uv-degradation-marine-polymers-uv15-stabilization": [
+    "standard-modular-pontoon-pp5050",
+    "heavy-duty-industrial-pontoon-pp1000",
+    "workboat-berthing-dock-wb700",
+  ],
+}
+
 export function BlogDetailView({ slug, locale }: { slug: string; locale: Locale }) {
   const article = getArticleBySlug(slug)
   if (!article) notFound()
@@ -158,7 +191,15 @@ export function BlogDetailView({ slug, locale }: { slug: string; locale: Locale 
             {article.title}
           </h1>
           {article.description && (
-            <p className="text-white/55 leading-relaxed text-lg">{article.description}</p>
+            <p className="text-white/55 leading-relaxed text-lg">
+              {article.description}
+              {ARTICLE_LEDE_PRODUCTS[article.slug] && (
+                <>
+                  {" "}
+                  <ExploreLinks locale={locale} slugs={ARTICLE_LEDE_PRODUCTS[article.slug]} />
+                </>
+              )}
+            </p>
           )}
         </header>
 
